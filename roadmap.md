@@ -1,0 +1,24 @@
+# Roadmap
+- [x] Écoute invisible mains-libres, orbe réactif à la voix
+- [x] Traduction français → pulaar lue par la voix Cedar
+- [x] Phrases préparées, phrases de l’application, répétition syllabe par syllabe, sphère animée
+- [x] Relais vocal après l’arrêt de la lecture Cedar (5 janv. 2027)
+- [x] Phrases classées par thèmes (salutations, vie quotidienne…), sans niveaux
+- [x] Icône Compte 21,99 € 16+ à la place de l’espace parent
+- [x] Réponses vocales plus rapides (moins de délégation)
+- [x] Aucun paiement web externe (ni Stripe ni Paddle) : accès 21,99 € 16+ géré nativement par Google Play Billing
+- [x] Image à la demande vocale : « Montre-moi … » affiche une image réaliste au centre, expliquée à voix haute, effacée après la réponse ou sur « Ferme l’image », rien stocké
+- [x] Compatibilité kits mains-libres : MediaSession play/pause, déverrouillage audio tactile iOS, playsInline sur l'audio et la caméra
+- [x] Secours de reconnaissance vocale universel sur iOS Safari : message vocal transcrit (Whisper) puis réponse lue à voix haute, quand la conversation en direct n’est pas disponible
+- [ ] Test de l’écran vocal sur téléphone : phrase en pulaar, écoute de Cedar, traduction français → pulaar, sans toucher aucune barre ni bouton
+- [x] Page Auteurs : une fiche par écrivain (vie, œuvres, citations sourcées), traduite à la demande
+- [x] Traductions par variante régionale dans les réponses vocales (ex. « viens manger » en Pular de Guinée) avec prononciation
+- [x] Achat des formules par Google Play Billing dans le panneau Compte (code prêt, vérification serveur)
+- [ ] Google Play : créer l’application Android (Play Console), les produits pulaar_explorer_mensuel et pulaar_explorer_annuel, puis fournir GOOGLE_PLAY_SERVICE_ACCOUNT_JSON et GOOGLE_PLAY_PACKAGE_NAME — attend la fondatrice ; achat réel non testé
+- [ ] Faire relire les formes régionales (src/lib/pulaar-variants.ts) par des locuteurs
+- [x] Échange vocal direct : supprimer « Attends, je réfléchis… » et toute phrase d’attente
+- [x] Configuration Android (PWABuilder) : manifeste, Service Worker, icônes 192/512, lien manifest, enregistrement au démarrage
+- [x] Paquet Android (.aab) généré avec PWABuilder, Google Play Billing activé (paquet app.pulaarexplorer.twa) ; assetlinks.json rempli
+- [ ] Après envoi sur Google Play : ajouter à assetlinks.json l’empreinte de la clé de signature Google Play (Play Console) — attend la fondatrice ; republier
+- [x] Manifeste et Service Worker vérifiés sur le site publié
+- [ ] Installation sur le téléphone et affichage sans barre d’adresse : à faire par la fondatrice après publication
