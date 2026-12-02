@@ -58,5 +58,5 @@
 - [ ] Publier.
 
 - [x] Minuteur d’essai masqué (seul « Essai terminé · S’abonner » apparaît à la fin)
-- [ ] Page admin : abonnements, bannis, crédits (avant publication)
+- [ ] Page admin créée (/admin) — admin auto pour l’e-mail de la fondatrice après confirmation
 - [x] Accès mondial : aucun blocage par pays

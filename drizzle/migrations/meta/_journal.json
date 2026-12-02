@@ -36,6 +36,13 @@
       "when": 1796149386838,
       "tag": "0004_permanent_account_ban",
       "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "7",
+      "when": 1796183435534,
+      "tag": "0005_admin_roles_tools",
+      "breakpoints": true
     }
   ]
 }
