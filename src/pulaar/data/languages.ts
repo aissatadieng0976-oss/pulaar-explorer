@@ -226,7 +226,7 @@ export const CORE_NAV_LABELS: Record<UILanguage, CoreNavLabels> = {
     accessibility: 'Newaare & Teelte',
     subscriptions: 'Winnditaare',
     settings: 'Teelte',
-    mainSpaces: 'Nokkuuji PULAAR',
+    mainSpaces: 'Nokkuuji Pulaagu',
     comfortAccount: 'Newaare & Konte',
     themeLight: 'Mbaadi laaɓndi',
     themeDark: 'Mbaadi niɓɓiri',

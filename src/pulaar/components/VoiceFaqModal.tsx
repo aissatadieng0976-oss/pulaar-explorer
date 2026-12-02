@@ -86,9 +86,9 @@ const VOICE_FAQ_ITEMS: VoiceFaqItem[] = [
     questionFr: 'Que faire si le microphone ne capte rien ou est bloqué ?',
     questionFf: 'Hol ko waɗetee so mikroo oo nanngaani walla uddaama ?',
     answerFr:
-      'Assurez-vous d’ouvrir PULAAR via une connexion sécurisée HTTPS et d’avoir autorisé le microphone dans les paramètres du navigateur (icône cadenas ou réglages à gauche de la barre d’adresse). Utilisez le bouton « Tester le micro » dans la discussion pour vérifier la capture audio.',
+      'Assurez-vous d’ouvrir Pulaagu via une connexion sécurisée HTTPS et d’avoir autorisé le microphone dans les paramètres du navigateur (icône cadenas ou réglages à gauche de la barre d’adresse). Utilisez le bouton « Tester le micro » dans la discussion pour vérifier la capture audio.',
     answerFf:
-      'Ƴeewto so a udditii PULAAR e jokkondiral kisnal HTTPS kadi a yamirii mikroo e jaynirgal ngal. Huutoro butoŋ « Ƴeewto mikroo » e nder yeewtere ndee ngam tabitinde.',
+      'Ƴeewto so a udditii Pulaagu e jokkondiral kisnal HTTPS kadi a yamirii mikroo e jaynirgal ngal. Huutoro butoŋ « Ƴeewto mikroo » e nder yeewtere ndee ngam tabitinde.',
     tipFr: 'Coupez les autres applications qui utilisent déjà le micro (appels, enregistreurs).',
     tipFf: 'Dartin jaaɓnirɗe goɗɗe kuutortooɗe mikroo oo (noddaali, nanngirɗe daande).',
   },
@@ -101,8 +101,8 @@ const VOICE_FAQ_ITEMS: VoiceFaqItem[] = [
       'La reconnaissance vocale du Pulaar assistée par IA reste expérimentale. Après chaque dictée, vous pouvez ajuster rapidement les lettres spéciales grâce à la barre (ɓ, ɗ, ŋ, ɲ, ñ, ƴ) sous la zone de saisie, puis contribuer au Corpus natif ou enregistrer votre voix authentique.',
     answerFf:
       'Winndugol daande Pulaar e IA ko eɓɓoore tawo. Caggal kala haala, aɗa waawi feewnude harfeeje keertiiɗe e baar (ɓ, ɗ, ŋ, ɲ, ñ, ƴ) les nokku binndol oo, kadi mbaawaa ɓeydude e deftere konnguɗi.',
-    tipFr: 'Chaque phrase validée par un locuteur natif améliore durablement PULAAR.',
-    tipFf: 'Kala konngol ngol haaloowo Pulaar tabitini ina ɓeyda ganndal PULAAR.',
+    tipFr: 'Chaque phrase validée par un locuteur natif améliore durablement Pulaagu.',
+    tipFf: 'Kala konngol ngol haaloowo Pulaar tabitini ina ɓeyda ganndal Pulaagu.',
   },
 ];
 

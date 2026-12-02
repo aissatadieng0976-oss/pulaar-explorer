@@ -81,15 +81,15 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1, viewport-fit=cover" },
-      { title: "PULAAR — Langue, Apprentissage & Patrimoine Peuls" },
-      { name: "description", content: "PULAAR : langue, traduction, apprentissage et patrimoine peuls." },
+      { title: "Pulaagu — Langue, Apprentissage & Patrimoine Peuls" },
+      { name: "description", content: "Pulaagu : langue, traduction, apprentissage et patrimoine peuls." },
       { name: "author", content: "Aissata Yaya Haajii Konte" },
       { name: "theme-color", content: "#071F17" },
       { name: "apple-mobile-web-app-capable", content: "yes" },
       { name: "apple-mobile-web-app-status-bar-style", content: "black-translucent" },
-      { name: "apple-mobile-web-app-title", content: "PULAAR" },
-      { property: "og:title", content: "PULAAR" },
-      { property: "og:description", content: "PULAAR : langue, traduction, apprentissage et patrimoine peuls." },
+      { name: "apple-mobile-web-app-title", content: "Pulaagu" },
+      { property: "og:title", content: "Pulaagu" },
+      { property: "og:description", content: "Pulaagu : langue, traduction, apprentissage et patrimoine peuls." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
           ],
@@ -101,7 +101,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { rel: "icon", href: "/favicon.ico", type: "image/x-icon" },
       { rel: "icon", href: "/icon-192.png", type: "image/png", sizes: "192x192" },
       { rel: "apple-touch-icon", href: "/icon-512.png" },
-      { rel: "manifest", href: "/manifest.json" },
+      { rel: "manifest", href: "/manifest.webmanifest" },
       { rel: "preconnect", href: "https://fonts.googleapis.com" },
       { rel: "preconnect", href: "https://fonts.gstatic.com", crossOrigin: "anonymous" },
       {
@@ -132,6 +132,9 @@ function RootShell({ children }: { children: ReactNode }) {
 
 function RootComponent() {
   const { queryClient } = Route.useRouteContext();
+  useEffect(() => {
+    void import("@/pulaar/lib/registerSW").then((m) => m.registerAppServiceWorker());
+  }, []);
 
   return (
     <QueryClientProvider client={queryClient}>

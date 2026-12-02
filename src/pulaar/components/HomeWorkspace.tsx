@@ -381,14 +381,14 @@ export const HomeWorkspace: React.FC<HomeWorkspaceProps> = ({
     <div className="w-full min-h-full flex flex-col bg-[#0B1F17]">
       {/* 1. ROYAL, UNOBSTRUCTED SUNSET RIVER HERO BANNER */}
       <section
-        aria-label="Accueil PULAAR"
+        aria-label="Accueil Pulaagu"
         className="relative overflow-hidden bg-[#06261C] text-[#FAF5EA] min-h-[430px] sm:min-h-[500px] lg:min-h-[540px] flex flex-col justify-between"
       >
         {/* Preserved Sunset River Landscape Photo */}
         {!failedImages.hero ? (
           <img
             src={heroSahelImg}
-            alt="PULAAR — Paysage du fleuve au coucher du soleil"
+            alt="Pulaagu — Paysage du fleuve au coucher du soleil"
             referrerPolicy="no-referrer"
             onError={() => markImageFailed('hero')}
             className="absolute inset-0 w-full h-full object-cover object-center"
@@ -464,7 +464,7 @@ export const HomeWorkspace: React.FC<HomeWorkspaceProps> = ({
         <div className="relative z-10 max-w-3xl mx-auto w-full px-3 min-[400px]:px-5 sm:px-8 py-8 sm:py-12 flex flex-col items-center text-center space-y-5 sm:space-y-6">
           <div className="space-y-3.5">
             <h1 className="font-display text-5xl sm:text-7xl font-bold tracking-[0.06em] text-transparent bg-clip-text bg-gradient-to-b from-[#FFF8E3] via-[#EED285] to-[#C89C42] leading-none drop-shadow-[0_4px_24px_rgba(4,20,14,0.65)]">
-              PULAAR
+              Pulaagu
             </h1>
 
             <GoldDiamondDivider />
@@ -586,7 +586,7 @@ export const HomeWorkspace: React.FC<HomeWorkspaceProps> = ({
       <div className="flex-1 bg-[#FAF5EA] dark:bg-[#0B1F17] border-t border-[#D4B059]/25 pt-7 pb-10">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
           {/* Clean Horizontal Strip of HD Photographic Tiles (Title Only — Zero Paragraphs) */}
-          <section aria-label={isFf ? 'Daɗɗi PULAAR' : 'Explorer PULAAR'} className="space-y-4">
+          <section aria-label={isFf ? 'Daɗɗi Pulaagu' : 'Explorer Pulaagu'} className="space-y-4">
             <div className="grid grid-cols-2 items-start gap-3 sm:gap-4">
               {exploreCards.map((card) => (
                 <div

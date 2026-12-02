@@ -420,7 +420,7 @@ function extractKeywordsForSigning(text: string): string[] {
     }
     if (unique.length >= 6) break;
   }
-  return unique.length > 0 ? unique : ['PULAAR'];
+  return unique.length > 0 ? unique : ['Pulaagu'];
 }
 
 function pickPoseForWord(word: string, idx: number): SignPose {
@@ -638,7 +638,7 @@ interface GlobalAccessibilityLiveLayerProps {
 
 const TAB_SPOKEN_TITLES: Record<UILanguage, Record<string, string>> = {
   fr: {
-    home: 'Accueil PULAAR. Choisissez Discuter, Traduire, Apprendre, Patrimoine ou Quiz.',
+    home: 'Accueil Pulaagu. Choisissez Discuter, Traduire, Apprendre, Patrimoine ou Quiz.',
     chat: 'Espace Discuter. Parlez ou écrivez dans votre langue.',
     translate: 'Espace Traduire en Pulaar et langues du monde.',
     learn: 'Espace Apprendre le Pulaar : alphabet, chiffres et leçons.',
@@ -649,7 +649,7 @@ const TAB_SPOKEN_TITLES: Record<UILanguage, Record<string, string>> = {
     museum: 'Atelier et Galerie de Papa Malick Dieng.',
   },
   ff: {
-    home: 'Jaɓɓorgo PULAAR. Suɓo Yeewtidde, Firo, Janngude, Pinal walla Ƴeewndo.',
+    home: 'Jaɓɓorgo Pulaagu. Suɓo Yeewtidde, Firo, Janngude, Pinal walla Ƴeewndo.',
     chat: 'Nokku Yeewtidde. Haal walla winndu e ɗemngal maa.',
     translate: 'Nokku Firo e Pulaar e ɗemɗe winndere.',
     learn: 'Nokku Janngude Pulaar : alifba, limooje e jannde.',
@@ -660,7 +660,7 @@ const TAB_SPOKEN_TITLES: Record<UILanguage, Record<string, string>> = {
     museum: 'Galle naalankaagal Papa Malick Dieng.',
   },
   en: {
-    home: 'PULAAR Home. Choose Chat, Translate, Learn, Heritage, or Quiz.',
+    home: 'Pulaagu Home. Choose Chat, Translate, Learn, Heritage, or Quiz.',
     chat: 'Chat Space. Speak or write in your language.',
     translate: 'Translate Space in Pulaar and world languages.',
     learn: 'Learn Pulaar: alphabet, numbers, and lessons.',
@@ -671,7 +671,7 @@ const TAB_SPOKEN_TITLES: Record<UILanguage, Record<string, string>> = {
     museum: 'Papa Malick Dieng Workshop and Gallery.',
   },
   ar: {
-    home: 'الرئيسية في PULAAR.',
+    home: 'الرئيسية في Pulaagu.',
     chat: 'مساحة المحادثة.',
     translate: 'مساحة الترجمة.',
     learn: 'مساحة التعلّم.',
@@ -682,7 +682,7 @@ const TAB_SPOKEN_TITLES: Record<UILanguage, Record<string, string>> = {
     museum: 'معرض بابا مالك ديينغ.',
   },
   zh: {
-    home: 'PULAAR 首页。',
+    home: 'Pulaagu 首页。',
     chat: '对话空间。',
     translate: '翻译空间。',
     learn: '学习普拉尔语。',
@@ -693,7 +693,7 @@ const TAB_SPOKEN_TITLES: Record<UILanguage, Record<string, string>> = {
     museum: '帕帕·马利克·迪昂艺术馆。',
   },
   ru: {
-    home: 'Главная PULAAR.',
+    home: 'Главная Pulaagu.',
     chat: 'Пространство общения.',
     translate: 'Переводчик.',
     learn: 'Изучение пулаар.',

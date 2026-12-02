@@ -277,7 +277,7 @@ export const LiveEncyclopediaViewer: React.FC<LiveEncyclopediaViewerProps> = ({
                 <BookOpen className="w-3.5 h-3.5 shrink-0" />
                 <span>
                   {article?.description ||
-                    (isFf ? 'Ganndal aduna e Pulaar' : 'Encyclopédie Vivante PULAAR')}
+                    (isFf ? 'Ganndal aduna e Pulaar' : 'Encyclopédie Vivante Pulaagu')}
                 </span>
               </div>
               <h1 className="font-display text-3xl sm:text-5xl font-bold text-[#FAF5EA] leading-tight">

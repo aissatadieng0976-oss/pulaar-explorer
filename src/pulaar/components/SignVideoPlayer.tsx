@@ -253,8 +253,8 @@ export const SignVideoPlayer: React.FC<SignVideoPlayerProps> = ({
             </h3>
             <p className={`${mutedScale} text-[#475569] dark:text-[#9AB2A7]`}>
               {uiLanguage === 'ff'
-                ? 'PULAAR waɗataa firo fenaande. Aɗa waawi nanngude wideyoo maa e kameraa les ɗoo, walla cuɓo-ɗaa LSF ngam yiyde yeruuji maandeeji.'
-                : 'PULAAR ne substitue pas la LSF aux langues des signes africaines sans validation. Enregistrez une démonstration locale ci-dessous ou sélectionnez LSF, LSS, LSG ou LaSiMa pour visualiser les gestes disponibles.'}
+                ? 'Pulaagu waɗataa firo fenaande. Aɗa waawi nanngude wideyoo maa e kameraa les ɗoo, walla cuɓo-ɗaa LSF ngam yiyde yeruuji maandeeji.'
+                : 'Pulaagu ne substitue pas la LSF aux langues des signes africaines sans validation. Enregistrez une démonstration locale ci-dessous ou sélectionnez LSF, LSS, LSG ou LaSiMa pour visualiser les gestes disponibles.'}
             </p>
           </div>
         </div>

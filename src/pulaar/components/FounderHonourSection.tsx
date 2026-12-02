@@ -47,7 +47,7 @@ export function FounderHonourSection({ uiLanguage, expanded = false }: FounderHo
 
           <div className="min-w-0 space-y-6">
             <h2 id={`${id}-title`} className="font-display founder-gold text-3xl font-semibold leading-tight sm:text-4xl">
-              Aissata Yaya Haajii Konte — Fondatrice & Créatrice de PULAAR
+              Aissata Yaya Haajii Konte — Fondatrice & Créatrice de Pulaagu
             </h2>
             <blockquote className="founder-quote font-display text-2xl italic leading-relaxed" lang="fr">« {founderQuote} »</blockquote>
             <div className="flex flex-wrap gap-2" role="group" aria-label="Langue de la biographie">

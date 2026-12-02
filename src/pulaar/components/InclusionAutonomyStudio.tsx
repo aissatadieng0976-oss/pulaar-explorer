@@ -469,7 +469,7 @@ export const InclusionAutonomyStudio: React.FC<InclusionAutonomyStudioProps> = (
   };
 
   const buildPassportPlainText = () => {
-    const lines = ['=== MON PASSEPORT DE COMMUNICATION — PULAAR ==='];
+    const lines = ['=== MON PASSEPORT DE COMMUNICATION — Pulaagu ==='];
     for (const f of PASSPORT_FIELDS) {
       const val = passport[f.key].trim();
       if (val) {
@@ -508,7 +508,7 @@ export const InclusionAutonomyStudio: React.FC<InclusionAutonomyStudioProps> = (
           messageId: `accessibility_report_${Date.now()}`,
           reason: reportReason,
           messageExcerpt: reportDetails.trim().slice(0, 1500),
-          promptExcerpt: 'Signalement depuis l’espace Accessibilité & Inclusion PULAAR',
+          promptExcerpt: 'Signalement depuis l’espace Accessibilité & Inclusion Pulaagu',
           details: reportDetails.trim().slice(0, 600),
           variantId: 'fuuta_tooro',
           uiLanguage,
@@ -517,7 +517,7 @@ export const InclusionAutonomyStudio: React.FC<InclusionAutonomyStudioProps> = (
       const data = await resp.json();
       if (!resp.ok) throw new Error(data.error || 'Envoi impossible.');
       setReportResult(
-        `Signalement transmis avec succès (référence ${data.reportId}). Merci de contribuer à la sécurité de PULAAR.`
+        `Signalement transmis avec succès (référence ${data.reportId}). Merci de contribuer à la sécurité de Pulaagu.`
       );
       setReportDetails('');
     } catch (err) {
@@ -585,8 +585,8 @@ export const InclusionAutonomyStudio: React.FC<InclusionAutonomyStudioProps> = (
           <div className="space-y-1">
             <p className="text-[11px] font-bold uppercase tracking-wider text-[#9A7426] dark:text-[#EED285]">
               {isFf
-                ? 'PULAAR — En fof en ceertii, en fof en aadeeɓe'
-                : 'PULAAR — Tous différents, tous humains, tous essentiels'}
+                ? 'Pulaagu — En fof en ceertii, en fof en aadeeɓe'
+                : 'Pulaagu — Tous différents, tous humains, tous essentiels'}
             </p>
             <h2 className="font-display text-xl sm:text-2xl font-bold text-[#072B20] dark:text-[#FAF5EA]">
               {isFf
@@ -1198,7 +1198,7 @@ export const InclusionAutonomyStudio: React.FC<InclusionAutonomyStudioProps> = (
           <strong className="text-[#072B20] dark:text-[#EED285]">
             Sécurité, dignité et transparence :
           </strong>{' '}
-          PULAAR propose des outils pratiques de communication, de confort et d’autonomie au quotidien. Ces activités ne promettent aucune guérison et ne remplacent en aucun cas un suivi médical, l’orthophonie, l’ergothérapie ou la rééducation. Vos données personnelles et vos photos restent strictement privées sur votre appareil.
+          Pulaagu propose des outils pratiques de communication, de confort et d’autonomie au quotidien. Ces activités ne promettent aucune guérison et ne remplacent en aucun cas un suivi médical, l’orthophonie, l’ergothérapie ou la rééducation. Vos données personnelles et vos photos restent strictement privées sur votre appareil.
         </p>
       </div>
 
@@ -1289,7 +1289,7 @@ export const InclusionAutonomyStudio: React.FC<InclusionAutonomyStudioProps> = (
 
               <label className="block space-y-1">
                 <span className="text-xs font-bold text-[#072B20] dark:text-[#EED285]">
-                  Description (traitée côté serveur par la modération PULAAR)
+                  Description (traitée côté serveur par la modération Pulaagu)
                 </span>
                 <textarea
                   rows={3}

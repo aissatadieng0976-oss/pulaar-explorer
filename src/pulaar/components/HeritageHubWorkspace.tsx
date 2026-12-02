@@ -266,8 +266,8 @@ function buildHeritageDeepData(place: AfricaPlaceCard): DeepEncyclopediaData {
           url: place.img,
           thumbUrl: place.img,
           caption: place.caption,
-          author: 'Collection éditoriale PULAAR',
-          license: 'Patrimoine PULAAR',
+          author: 'Collection éditoriale Pulaagu',
+          license: 'Patrimoine Pulaagu',
           category: 'Paysage',
         },
       ]

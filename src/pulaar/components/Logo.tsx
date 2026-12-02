@@ -12,6 +12,6 @@ export const PulaarLogo: FC<LogoProps> = ({ className = '', size = 36 }) => (
     width={size}
     height={size}
     className={`shrink-0 object-contain ${className}`}
-    alt="Logo PULAAR — arbre doré et feuillage émeraude"
+    alt="Logo Pulaagu — arbre doré et feuillage émeraude"
   />
 );

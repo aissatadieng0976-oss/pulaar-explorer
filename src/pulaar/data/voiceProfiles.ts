@@ -22,11 +22,11 @@ export const TTS_VOICE_PRESETS: TtsVoicePreset[] = [
     descriptionFf:
       'Daande gorko mawɗo, deeƴnde, luggunde seeɗa e welnde, feewnaande ngam haalde Pulaar e ɗemɗe aduna fof no laaɓiri.',
     previewFr:
-      'Bienvenue sur PULAAR. Vous écoutez Charon, la voix masculine unique et naturelle de votre compagnon.',
+      'Bienvenue sur Pulaagu. Vous écoutez Charon, la voix masculine unique et naturelle de votre compagnon.',
     previewFf:
-      'Bisimilla e PULAAR. Aɗa heɗoo Charon, daande gorko deeƴnde e welnde. No mbadda ? Jam tan, a jaaraama sanne !',
+      'Bisimilla e Pulaagu. Aɗa heɗoo Charon, daande gorko deeƴnde e welnde. No mbadda ? Jam tan, a jaaraama sanne !',
     previewEn:
-      'Welcome to PULAAR. You are listening to Charon, the warm, calm, natural male voice.',
+      'Welcome to Pulaagu. You are listening to Charon, the warm, calm, natural male voice.',
   },
 ];
 
@@ -41,11 +41,11 @@ export const TTS_VOICE_PROFILES: TtsVoiceProfile[] = [
     descriptionFf:
       'Daande gorko mawɗo, deeƴnde, luggunde seeɗa e welnde ngam Pulaar e ɗemɗe aduna fof.',
     previewFr:
-      'Bienvenue sur PULAAR. Voici Charon, votre voix masculine naturelle et posée.',
+      'Bienvenue sur Pulaagu. Voici Charon, votre voix masculine naturelle et posée.',
     previewFf:
-      'Bisimilla. Ko miin woni Charon, daande gorko deeƴnde e welnde e PULAAR. No mbadda ?',
+      'Bisimilla. Ko miin woni Charon, daande gorko deeƴnde e welnde e Pulaagu. No mbadda ?',
     previewEn:
-      'Welcome to PULAAR. This is Charon, your warm, calm, slightly deep male voice.',
+      'Welcome to Pulaagu. This is Charon, your warm, calm, slightly deep male voice.',
   },
 ];
 

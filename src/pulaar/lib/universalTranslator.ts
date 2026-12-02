@@ -75,7 +75,7 @@ export function getCachedUniversalTranslation(langCode: string, sourceText: stri
 }
 
 const PROTECTED_EXACT = new Set([
-  'PULAAR',
+  'Pulaagu',
   'EEH',
   'Charon',
   'Aissata yaya haajii Konte',

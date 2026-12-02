@@ -66,7 +66,7 @@ export const CreatorSignatureCard: React.FC<CreatorSignatureCardProps> = ({
         <div className="flex items-center justify-center gap-2.5">
           <PulaarLogo size={isAbout ? 30 : 26} className="shrink-0" />
           <span className="font-display text-lg sm:text-xl font-semibold tracking-[0.22em] text-[#EED285]">
-            PULAAR
+            Pulaagu
           </span>
         </div>
 

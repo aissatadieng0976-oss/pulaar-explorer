@@ -151,7 +151,7 @@ function buildArticleDeepData(art: KnowledgeArticle): DeepEncyclopediaData {
   return {
     subjectId: `article-${art.id}`,
     title: art.titleFr,
-    regionLabel: `${art.subCategory} · Encyclopédie PULAAR`,
+    regionLabel: `${art.subCategory} · Encyclopédie Pulaagu`,
     historyParagraphs: [
       art.summaryFr,
       ...art.bodyParagraphsFr,
@@ -525,7 +525,7 @@ export const UniversalEncyclopediaWorkspace: React.FC<UniversalEncyclopediaWorks
                   : 'Encyclopédie Universelle & Savoirs du Monde · Accès libre et gratuit'}
               </p>
               <h1 className="font-display text-2xl sm:text-4xl font-bold text-[#FAF5EA]">
-                {isFf ? 'Gannde & Aduna PULAAR' : 'Savoirs, Peuples & Langues du Monde'}
+                {isFf ? 'Gannde & Aduna Pulaagu' : 'Savoirs, Peuples & Langues du Monde'}
               </h1>
               <p className="text-xs sm:text-sm text-[#FAF5EA]/88 leading-relaxed">
                 Des racines profondes, un monde infini à découvrir — pays, villes et villages, métiers, histoire, sciences, proverbes, Tiindi et langues vivantes de l’humanité.
@@ -1513,13 +1513,13 @@ export const UniversalEncyclopediaWorkspace: React.FC<UniversalEncyclopediaWorks
           </div>
         )}
 
-        {/* L'UNIVERS DE DÉCOUVERTES PULAAR */}
+        {/* L'UNIVERS DE DÉCOUVERTES Pulaagu */}
         {!activeLiveQuery && !activeArticle && section === 'dimensions' && (
           <div className="space-y-6">
             <ChapterHeroBanner
               imageKey="sahel"
               eyebrow="Grand Voyage Culturel"
-              title="L’Univers de Découvertes PULAAR"
+              title="L’Univers de Découvertes Pulaagu"
               subtitle="Au-delà des frontières, des générations et du temps — choisissez une porte illustrée pour explorer tous les savoirs."
               imageAlt="Horizon doré du Sahel au coucher du soleil"
             />

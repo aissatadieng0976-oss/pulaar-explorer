@@ -1376,7 +1376,7 @@ export const AccessibilityWorkspace: React.FC<AccessibilityWorkspaceProps> = ({
           </div>
 
           <div className="text-center text-xs sm:text-sm opacity-75">
-            PULAAR · {t.accAacTitle}
+            Pulaagu · {t.accAacTitle}
           </div>
         </div>
       )}

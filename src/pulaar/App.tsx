@@ -1706,13 +1706,13 @@ export default function App() {
           </div>
 
           <div className="flex items-center gap-2 shrink-0">
-            <Button asChild variant="ghost" size="icon" title="Mon compte PULAAR"><Link to="/auth" aria-label="Mon compte PULAAR"><UserRound /></Link></Button>
+            <Button asChild variant="ghost" size="icon" title="Mon compte Pulaagu"><Link to="/auth" aria-label="Mon compte Pulaagu"><UserRound /></Link></Button>
             {/* Discreet Owner Admin button — ONLY rendered when Owner is authenticated */}
             {adminToken && (
               <button
                 type="button"
                 onClick={() => setOwnerAdminOpen(true)}
-                title="Espace Propriétaire PULAAR (accès Premium illimité actif)"
+                title="Espace Propriétaire Pulaagu (accès Premium illimité actif)"
                 className="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-xl text-[11px] font-semibold bg-[#0D3B2E] text-[#EED285] border border-[#D4B059]/60 hover:bg-[#14503E] transition-colors whitespace-nowrap min-h-[36px] shrink-0"
               >
                 <Shield className="w-3.5 h-3.5 shrink-0" />

@@ -764,7 +764,7 @@ export const COMFORT_ENCOURAGEMENTS_FR: string[] = [
   'Ne jamais confondre une difficulté d’expression avec une absence de pensée.',
   'Chaque petit pas compte, sans comparaison et sans pression.',
   'Votre voix, votre manière de ressentir et votre présence sont précieuses.',
-  'PULAAR — Tous différents, tous humains, tous essentiels.',
+  'Pulaagu — Tous différents, tous humains, tous essentiels.',
 ];
 
 // ============================================================================

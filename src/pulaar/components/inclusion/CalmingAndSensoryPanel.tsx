@@ -546,7 +546,7 @@ export const CalmingAndSensoryPanel: React.FC<CalmingAndSensoryPanelProps> = ({
                 Langues des signes authentiques (LSF, ASL, LSF-Afrique, ISL)
               </p>
               <p>
-                Par respect pour les communautés sourdes, PULAAR n’invente jamais de signes automatiques par ordinateur. Les vidéos authentiques en langues des signes seront intégrées progressivement uniquement lorsqu’elles auront été enregistrées et validées par des signeurs natifs et des interprètes diplômés. En attendant, tous nos contenus sonores disposent de sous-titres visuels complets.
+                Par respect pour les communautés sourdes, Pulaagu n’invente jamais de signes automatiques par ordinateur. Les vidéos authentiques en langues des signes seront intégrées progressivement uniquement lorsqu’elles auront été enregistrées et validées par des signeurs natifs et des interprètes diplômés. En attendant, tous nos contenus sonores disposent de sous-titres visuels complets.
               </p>
             </div>
           </div>

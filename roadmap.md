@@ -60,3 +60,19 @@
 - [x] Minuteur d’essai masqué (seul « Essai terminé · S’abonner » apparaît à la fin)
 - [ ] Page admin créée (/admin) — admin auto pour l’e-mail de la fondatrice après confirmation
 - [x] Accès mondial : aucun blocage par pays
+- [ ] Paiement réel : reporté par l’utilisatrice (« Pas maintenant ») ; Paddle recommandé
+- Fichier Android (TWA) vers pulaar-voice-heritage.lovable.app : préparé ; envoi Google Play à faire par l'utilisatrice
+
+# Renommage « Pulaagu »
+- [x] Nom retenu et confirmé par l'utilisatrice : Pulaagu.
+- [x] Renommer l'application en Pulaagu : titre de page, en-tête, écrans d'accueil, manifeste (name + short_name).
+- [x] Garder intacts le logo baobab doré, les icônes et public/.well-known/assetlinks.json.
+- [x] Vérifier le renommage : titre de page, en-tête, écrans, manifestes (aperçu 390 px, typecheck, 26 tests).
+- [x] Prévenir l'utilisatrice que deux phrases de sa biographie et le titre « Fondatrice & Créatrice de… » portent désormais le nouveau nom (texte restaurable).
+
+# Redéploiement Vercel pour les testeurs
+- [ ] Pousser la version sans minuteur vers pulaar-explorer (branche main) pour que Vercel se redéploie.
+  - [x] Diff calculé : 67 fichiers à pousser, 1 à supprimer (public/sw.js) ; payload prêt dans /tmp/tree_payload.json.
+  - [ ] Envoi refusé par l'utilisatrice (autorisation GitHub non accordée) — attendre son accord ou passer par Publier dans Lovable.
+- [x] Comparer l'URL servie par Vercel avec celle attendue par Google Play (TWA) et dire laquelle les testeurs ouvrent.
+  - [x] pulaar-explorer-eight.vercel.app et pulaar-voice-heritage.lovable.app servent tous deux l'ancienne version (titre « PULAAR ») et le même assetlinks.json (package app.vercel.pulaar_explorer_eight.twa).

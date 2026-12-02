@@ -28,7 +28,7 @@ export const FREE_DISCOVERY_PLAN: SubscriptionPlan = {
   mottoFr:
     '« 20 minutes par jour d’exploration libre, et toutes les cartes vitales d’accessibilité handicap gratuites à vie. »',
   mottoFf:
-    '« Hojomaaji 20 ñalnde kala ngam yiytude PULAAR, e kaarte ballal weeyo fof ko meere haa abada. »',
+    '« Hojomaaji 20 ñalnde kala ngam yiytude Pulaagu, e kaarte ballal weeyo fof ko meere haa abada. »',
   commitmentFr: '0 € · Sans carte bancaire · Décompte silencieux renouvelé chaque jour à minuit.',
   commitmentFf: '0 € · Alaa kartal banke · Hesɗitinaa ñalnde kala hakkunde jamma.',
   monthlyPriceEur: 0,
@@ -43,7 +43,7 @@ export const FREE_DISCOVERY_PLAN: SubscriptionPlan = {
     'Accès immédiat à la voix d’homme Charon, au calcul mental et aux quiz.',
   ],
   featuresFf: [
-    'Hojomaaji 20 ñalnde kala ngam yiytude PULAAR e deeƴre (alaa uddol e sahaa ƴeewndo Google Play).',
+    'Hojomaaji 20 ñalnde kala ngam yiytude Pulaagu e deeƴre (alaa uddol e sahaa ƴeewndo Google Play).',
     'Kaarte ballal weeyo fof ko meere haa abada (CAA, Ɓe njiyataa e Ɓe nanataa).',
     'Yiytugol Ɓataake EEH, Teddungal Papa Malick Dieng e leyɗeele 195.',
     'Daande gorko Charon, hiisa hakkille e ƴeewndooji.',
@@ -56,9 +56,9 @@ export const INTEGRAL_SUBSCRIPTION_PLAN: SubscriptionPlan = {
   nameFr: 'Accès Intégral Illimité',
   nameFf: 'Naatgol Timmungol Alaa Keeri',
   mottoFr:
-    '« Un seul abonnement unique pour débloquer 100 % de PULAAR en illimité, sur tous vos appareils. »',
+    '« Un seul abonnement unique pour débloquer 100 % de Pulaagu en illimité, sur tous vos appareils. »',
   mottoFf:
-    '« Abonee gooto tan ngam udditde 100 % PULAAR tawa alaa keeri, e kaɓirɗe maa fof. »',
+    '« Abonee gooto tan ngam udditde 100 % Pulaagu tawa alaa keeri, e kaɓirɗe maa fof. »',
   commitmentFr: '29,90 € / mois · Abonnement mensuel sans engagement, résiliable à tout moment.',
   commitmentFf: '29,90 € / lewru · Waawi dartineede sahaa kala.',
   monthlyPriceEur: 29.90,

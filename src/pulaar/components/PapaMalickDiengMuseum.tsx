@@ -138,7 +138,7 @@ export const PapaMalickDiengMuseum: React.FC<PapaMalickDiengMuseumProps> = ({
       ? `${window.location.origin}/?artiste=${PAPA_MALICK_DIENG_SLUG}`
       : `/?artiste=${PAPA_MALICK_DIENG_SLUG}`;
 
-  const shareMessage = `Découvrez les sculptures, peintures et l’atelier de ${profile.fullName} — ${profile.titleFr} (Kaolack & Tambacounda, Sénégal) sur PULAAR : ${shareUrl}`;
+  const shareMessage = `Découvrez les sculptures, peintures et l’atelier de ${profile.fullName} — ${profile.titleFr} (Kaolack & Tambacounda, Sénégal) sur Pulaagu : ${shareUrl}`;
 
   const handleCopyShareLink = async () => {
     try {
@@ -246,8 +246,8 @@ export const PapaMalickDiengMuseum: React.FC<PapaMalickDiengMuseumProps> = ({
               <div className="space-y-2">
                 <p className="text-xs font-semibold uppercase tracking-[0.12em] text-[#E5C675]">
                   {isFf
-                    ? 'Musee PULAAR · Naalanke Mawɗo Teddinaaɗo · Kaolack & Tambacounda'
-                    : 'Musée Virtuel PULAAR · Artiste Pionnier d’Honneur · Sénégal'}
+                    ? 'Musee Pulaagu · Naalanke Mawɗo Teddinaaɗo · Kaolack & Tambacounda'
+                    : 'Musée Virtuel Pulaagu · Artiste Pionnier d’Honneur · Sénégal'}
                 </p>
                 <h1 className="font-display text-3xl sm:text-5xl font-bold tracking-tight text-transparent bg-clip-text bg-gradient-to-b from-[#FFF6DC] via-[#E8C97A] to-[#C89C42] leading-[1.08]">
                   {profile.fullName}
@@ -749,7 +749,7 @@ export const PapaMalickDiengMuseum: React.FC<PapaMalickDiengMuseumProps> = ({
                 Les 13 métiers et savoir-faire reliés à Papa Malick Dieng
               </h2>
               <p className="text-sm text-[#53635C] dark:text-[#9DB2A8]">
-                Chaque fiche métier de l’encyclopédie PULAAR renvoie vers ce musée vivant. Cliquez sur un métier pour ouvrir sa fiche complète.
+                Chaque fiche métier de l’encyclopédie Pulaagu renvoie vers ce musée vivant. Cliquez sur un métier pour ouvrir sa fiche complète.
               </p>
             </div>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3.5">

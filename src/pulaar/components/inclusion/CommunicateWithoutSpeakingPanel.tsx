@@ -81,7 +81,7 @@ export const CommunicateWithoutSpeakingPanel: React.FC<CommunicateWithoutSpeakin
               Exprimer l’essentiel en un geste
             </h4>
             <p className="text-xs text-[#475569] dark:text-[#A4B8AF]">
-              Touchez une carte : PULAAR la prononce doucement et peut l’afficher en plein écran pour votre interlocuteur.
+              Touchez une carte : Pulaagu la prononce doucement et peut l’afficher en plein écran pour votre interlocuteur.
             </p>
           </div>
           <button

@@ -85,17 +85,17 @@ export function AppHelpAssistant() {
         <button
           type="button"
           onClick={() => setOpen(true)}
-          aria-label="Guide PULAAR : questions sur l'application"
+          aria-label="Guide Pulaagu : questions sur l'application"
           className="fixed z-[60] right-2 bottom-[148px] lg:bottom-6 h-11 w-11 lg:w-auto lg:px-4 justify-center rounded-full inline-flex items-center gap-2 text-sm font-semibold bg-gradient-to-br from-[#F3DC96] via-[#D4B059] to-[#B98E34] text-[#06261C] shadow-lg"
         >
           <HelpCircle className="w-5 h-5" /> <span className="hidden lg:inline">Guide</span>
         </button>
       )}
       {open && (
-        <div role="dialog" aria-label="Guide PULAAR" className="fixed z-[60] inset-x-2 bottom-[84px] lg:bottom-6 lg:left-auto lg:right-6 lg:w-[380px] max-h-[70vh] flex flex-col rounded-2xl bg-[#071F17] border border-[#D4B059]/60 shadow-2xl text-[#FAF5EA]">
+        <div role="dialog" aria-label="Guide Pulaagu" className="fixed z-[60] inset-x-2 bottom-[84px] lg:bottom-6 lg:left-auto lg:right-6 lg:w-[380px] max-h-[70vh] flex flex-col rounded-2xl bg-[#071F17] border border-[#D4B059]/60 shadow-2xl text-[#FAF5EA]">
           <div className="flex items-center justify-between px-4 py-3 border-b border-[#D4B059]/30">
             <div>
-              <p className="font-display text-lg font-bold text-[#F4DA8E] leading-tight">Guide PULAAR</p>
+              <p className="font-display text-lg font-bold text-[#F4DA8E] leading-tight">Guide Pulaagu</p>
               <p className="text-[11px] text-[#FAF5EA]/70">{lang === 'ff' ? 'Naamne e jaaɓnirgal, Pulaar e pinal' : "L'application, la langue et la culture"}</p>
             </div>
             <div role="group" aria-label="Langue des réponses" className="ml-auto mr-1 flex rounded-full border border-[#D4B059]/50 p-0.5">

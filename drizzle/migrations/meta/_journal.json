@@ -43,6 +43,13 @@
       "when": 1796183435534,
       "tag": "0005_admin_roles_tools",
       "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "7",
+      "when": 1796183539985,
+      "tag": "0006_grant_founder_admin",
+      "breakpoints": true
     }
   ]
 }

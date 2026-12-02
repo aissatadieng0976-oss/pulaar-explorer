@@ -301,7 +301,7 @@ export async function fetchCharonAudioDataUrl(
     throw new Error(
       data.error ||
         data.reason ||
-        'La voix masculine PULAAR (Charon) est momentanément indisponible.'
+        'La voix masculine Pulaagu (Charon) est momentanément indisponible.'
     );
   }
 

@@ -88,7 +88,7 @@ export const FreeDiscoveryExpiredScreen: React.FC<{ featureLabel?: string }> = (
             {featureLabel
               ? `L’accès à « ${featureLabel} » reprendra demain à minuit en découverte gratuite.`
               : 'Vos 20 minutes gratuites se renouvellent automatiquement chaque jour à minuit.'}{' '}
-            Activez l’abonnement unique pour profiter de 100 % de PULAAR sans limite de temps.
+            Activez l’abonnement unique pour profiter de 100 % de Pulaagu sans limite de temps.
           </p>
         </div>
 
@@ -197,7 +197,7 @@ export const HeaderTierStatusChip: React.FC = () => {
     <button
       type="button"
       onClick={onOpenSubscriptions}
-      title="Voir votre formule et vos accès PULAAR"
+      title="Voir votre formule et vos accès Pulaagu"
       className={`inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-[11px] font-semibold border min-h-[34px] whitespace-nowrap transition-colors ${
         effectiveTier === 'premium'
           ? 'bg-[#06261C] text-[#EED285] border-[#D4B059]/60'

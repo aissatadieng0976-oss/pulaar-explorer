@@ -3,7 +3,7 @@ import { textViolationReason } from './textModeration';
 
 /** Message shown on the permanent lock screen. */
 export const BAN_LOCK_MESSAGE =
-  "Accès définitivement banni — Violation grave des règles de dignité et de respect de l'application PULAAR.";
+  "Accès définitivement banni — Violation grave des règles de dignité et de respect de l'application Pulaagu.";
 
 function backend() {
   const url = process.env['SUPABASE_URL'];
@@ -79,7 +79,7 @@ export async function classifyTextViolation(text: string): Promise<string | null
     const stream = await streamResponse({
       model: 'openai/gpt-6-astra',
       instructions:
-        "Tu es le modérateur de sécurité de PULAAR. Tu reçois un message écrit dans n'importe quelle langue. " +
+        "Tu es le modérateur de sécurité de Pulaagu. Tu reçois un message écrit dans n'importe quelle langue. " +
         'Réponds violation=true si le message contient : nudité ou parties intimes du corps, contenu sexuel ou sexuellement explicite, ' +
         'propos pervers ou pornographiques, insultes, propos racistes ou discriminatoires, menaces, harcèlement ou intention de nuire. ' +
         "Sinon violation=false. reason = trois mots maximum, en français, ou une chaîne vide. N'ajoute rien d'autre.",

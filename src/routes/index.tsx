@@ -6,13 +6,13 @@ const PulaarRoot = lazy(() => import("../pulaar/PulaarRoot"));
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "PULAAR — Langue, Apprentissage & Patrimoine Peuls" },
+      { title: "Pulaagu — Langue, Apprentissage & Patrimoine Peuls" },
       {
         name: "description",
         content:
-          "PULAAR : discussion, traduction, voix, apprentissage et patrimoine culturel de la langue pulaar. Une langue, une identité, un héritage.",
+          "Pulaagu : discussion, traduction, voix, apprentissage et patrimoine culturel de la langue pulaar. Une langue, une identité, un héritage.",
       },
-      { property: "og:title", content: "PULAAR — Langue, Apprentissage & Patrimoine Peuls" },
+      { property: "og:title", content: "Pulaagu — Langue, Apprentissage & Patrimoine Peuls" },
       {
         property: "og:description",
         content: "Une langue, une identité, un héritage. Par Aissata Yaya Haajii Konte.",
@@ -27,7 +27,7 @@ export const Route = createFileRoute("/")({
 function Splash() {
   return (
     <div className="flex min-h-screen items-center justify-center bg-[#0B1F17]">
-      <span className="font-display text-3xl tracking-[0.3em] text-[#D4B059]">PULAAR</span>
+      <span className="font-display text-3xl tracking-[0.3em] text-[#D4B059]">Pulaagu</span>
     </div>
   );
 }

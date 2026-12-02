@@ -126,7 +126,7 @@ export function usePushNotifications(uiLanguage: UILanguage) {
     if (!supported) {
       setError(
         uiLanguage === 'ff'
-          ? 'Ngal jaynirgal jaɓaani tintine. Aaf PULAAR e yaynirde jaɓɓorgo e iOS walla huutoro Chrome.'
+          ? 'Ngal jaynirgal jaɓaani tintine. Aaf Pulaagu e yaynirde jaɓɓorgo e iOS walla huutoro Chrome.'
           : 'Les notifications ne sont pas prises en charge sur ce navigateur (sur iOS, installez d’abord l’app sur l’écran d’accueil).'
       );
       return false;
@@ -296,8 +296,8 @@ export function usePushNotifications(uiLanguage: UILanguage) {
       // Fallback to immediate Service Worker notification
       await showLocalNotification(
         uiLanguage === 'ff'
-          ? 'PULAAR — Tintine ina golloo'
-          : 'PULAAR — Notifications actives',
+          ? 'Pulaagu — Tintine ina golloo'
+          : 'Pulaagu — Notifications actives',
         uiLanguage === 'ff'
           ? 'Maa a heɓ tintine so korpus oo hesɗitinaama walla so jaabawol IA arii.'
           : 'Vous serez alerté lors des mises à jour du corpus et des réponses de l’IA.',

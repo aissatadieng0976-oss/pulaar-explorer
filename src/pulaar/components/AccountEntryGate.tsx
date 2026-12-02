@@ -12,13 +12,13 @@ import { InstallGuide } from './InstallGuide';
 export function AccountEntryGate({children}:{children:ReactNode}){
  const {user,access,loading,error}=useAccount();const [view,setView]=useState('intro');
  if(loading)return <main className="account-entry min-h-dvh grid place-items-center"><p>Vérification de votre compte…</p></main>;
- if(access?.banned)return <main className="account-entry min-h-dvh grid place-items-center p-6"><p role="alert" className="max-w-xl font-display text-2xl text-center">Accès définitivement banni — Violation grave des règles de dignité et de respect de l'application PULAAR.</p></main>;
+ if(access?.banned)return <main className="account-entry min-h-dvh grid place-items-center p-6"><p role="alert" className="max-w-xl font-display text-2xl text-center">Accès définitivement banni — Violation grave des règles de dignité et de respect de l'application Pulaagu.</p></main>;
  const profile=access?.profile;const childWaiting=profile&&ageAt(profile.birth_date)<18&&!profile.parent_user_id;
  if(user&&profile&&!childWaiting&&!error)return children;
  return <main className="account-entry min-h-dvh pb-10">
-  <header className="mx-auto max-w-5xl p-5 grid grid-cols-[minmax(0,1fr)_auto] gap-3 items-center"><Link to="/" className="flex items-center gap-3 min-w-0"><img src="/icon-192.png" width="48" height="48" alt="Baobab PULAAR"/><span className="font-display text-2xl founder-gold">PULAAR</span></Link><Button asChild className="sadel-action"><Link to="/auth">{user?'Mon compte':'Connexion'}</Link></Button></header>
+  <header className="mx-auto max-w-5xl p-5 grid grid-cols-[minmax(0,1fr)_auto] gap-3 items-center"><Link to="/" className="flex items-center gap-3 min-w-0"><img src="/icon-192.png" width="48" height="48" alt="Baobab Pulaagu"/><span className="font-display text-2xl founder-gold">Pulaagu</span></Link><Button asChild className="sadel-action"><Link to="/auth">{user?'Mon compte':'Connexion'}</Link></Button></header>
   <section className="mx-auto max-w-3xl px-5 py-8 text-center space-y-5">
-   <h1 className="font-display text-5xl founder-gold">PULAAR</h1><p className="font-display text-2xl">Une langue, une identité, un héritage.</p><p className="founder-signature text-xl">Aissata Yaya Haajii Konte</p>
+   <h1 className="font-display text-5xl founder-gold">Pulaagu</h1><p className="font-display text-2xl">Une langue, une identité, un héritage.</p><p className="founder-signature text-xl">Aissata Yaya Haajii Konte</p>
    <p>{childWaiting?'Un parent adulte doit confirmer votre compte et créer son PIN parental.':error||'À partir de 12 ans — votre compte protège votre accès personnel.'}</p>
    <Button asChild className="sadel-action min-h-12"><Link to="/auth">{user?'Compléter mon compte':'Connexion / Créer un compte'}</Link></Button>
    {user&&<AccountPanel />}

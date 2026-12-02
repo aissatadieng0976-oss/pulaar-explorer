@@ -963,10 +963,10 @@ export const UserSettingsModal: React.FC<UserSettingsModalProps> = ({
                     </div>
                     <p className="text-xs text-[#475569] dark:text-[#9AB2A7] leading-relaxed">
                       {isFf
-                        ? 'Hitoore clochette deeƴnde ina hita so PULAAR timminii jaabawol mum. Ina hormoo mbaydi deeyre kaɓirgal maa e Mbaydi Janngugol deeƴngol.'
+                        ? 'Hitoore clochette deeƴnde ina hita so Pulaagu timminii jaabawol mum. Ina hormoo mbaydi deeyre kaɓirgal maa e Mbaydi Janngugol deeƴngol.'
                         : uiLanguage === 'en'
-                        ? 'Plays a soft, elegant bell when PULAAR finishes its full reply. Automatically respects system silent mode and Calm Reading mode.'
-                        : 'Joue une douce clochette élégante lorsque PULAAR termine sa réponse complète. Respecte automatiquement le mode silencieux de votre appareil et le mode Lecture apaisée.'}
+                        ? 'Plays a soft, elegant bell when Pulaagu finishes its full reply. Automatically respects system silent mode and Calm Reading mode.'
+                        : 'Joue une douce clochette élégante lorsque Pulaagu termine sa réponse complète. Respecte automatiquement le mode silencieux de votre appareil et le mode Lecture apaisée.'}
                     </p>
                   </div>
 
@@ -1253,7 +1253,7 @@ export const UserSettingsModal: React.FC<UserSettingsModalProps> = ({
 
                 <p className="text-[11px] text-[#475569] dark:text-[#9AB2A7] leading-relaxed px-1">
                   {isFf
-                    ? 'Tesko : so konngol Pulaar ina jogii daande haaloowo ɗemngal tabitinaande e korpus, PULAAR ina janga nde ko adii daande IA.'
+                    ? 'Tesko : so konngol Pulaar ina jogii daande haaloowo ɗemngal tabitinaande e korpus, Pulaagu ina janga nde ko adii daande IA.'
                     : 'Note de transparence : lorsqu’une phrase Pulaar dispose d’un enregistrement validé par un locuteur natif dans le corpus, cette voix authentique reste toujours prioritaire.'}
                 </p>
 
@@ -1746,7 +1746,7 @@ export const UserSettingsModal: React.FC<UserSettingsModalProps> = ({
               </section>
 
               {/* Section À propos — Official Signature */}
-              <section aria-label={isFf ? 'Baɗte PULAAR' : 'À propos de PULAAR'}>
+              <section aria-label={isFf ? 'Baɗte Pulaagu' : 'À propos de Pulaagu'}>
                 <CreatorSignatureCard
                   variant="about"
                   onSecretOwnerTap={

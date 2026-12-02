@@ -5,7 +5,7 @@
  */
 
 export const EN_OVERRIDES = {
-  appTitle: 'PULAAR',
+  appTitle: 'Pulaagu',
   appSubtitle: 'Pulaar & Fulfulde Language, Learning & Heritage',
   navChat: 'Chat',
   navTranslate: 'Translator',
@@ -43,8 +43,8 @@ export const EN_OVERRIDES = {
   continuousSendNow: 'Send now',
   honestyBannerTitle: 'Linguistic honesty',
   honestyBannerBody:
-    'PULAAR never invents Pulaar words or regional equivalences. When a term is not yet verified, we tell you warmly and invite native-speaker verification.',
-  chatWelcomeTitle: 'A jaaraama — Welcome to PULAAR',
+    'Pulaagu never invents Pulaar words or regional equivalences. When a term is not yet verified, we tell you warmly and invite native-speaker verification.',
+  chatWelcomeTitle: 'A jaaraama — Welcome to Pulaagu',
   chatWelcomeSubtitle:
     'Ask any question in your language or in Pulaar. We respect regional variants and explain cultural nuances warmly.',
   chatPlaceholder: 'Write a message in your language or in Pulaar…',
@@ -76,7 +76,7 @@ export const EN_OVERRIDES = {
   wordLookupSourcePending: 'Pending verification',
   wordLookupSourceLexicon: 'Core lexicon',
   wordLookupEmpty: (word: string) =>
-    `“${word}” is not yet verified in the PULAAR corpus. We never invent translations — you can suggest a native-speaker verification.`,
+    `“${word}” is not yet verified in the Pulaagu corpus. We never invent translations — you can suggest a native-speaker verification.`,
   wordLookupAddToCorpus: 'Suggest for corpus',
   wordLookupMatchesCount: (n: number) => `${n} match${n > 1 ? 'es' : ''}`,
   headerSearchPlaceholder: 'Search a Pulaar or French word…',
@@ -166,12 +166,12 @@ export const EN_OVERRIDES = {
   calmReadingShort: 'Calm reading',
   calmReadingExit: 'Exit calm reading',
   calmReadingActiveBanner: 'Calm reading mode enabled',
-  subTitle: 'PULAAR — Accès intégral',
+  subTitle: 'Pulaagu — Accès intégral',
   subSubtitle: '« Un prix unique, un accès complet, une langue pour tous. »',
 };
 
 export const AR_OVERRIDES = {
-  appTitle: 'PULAAR',
+  appTitle: 'Pulaagu',
   appSubtitle: 'اللغة البولارية والتعلّم والتراث',
   navChat: 'المحادثة',
   navTranslate: 'المترجم',
@@ -209,8 +209,8 @@ export const AR_OVERRIDES = {
   continuousSendNow: 'إرسال الآن',
   honestyBannerTitle: 'الأمانة اللغوية',
   honestyBannerBody:
-    'لا يخترع PULAAR أي كلمة بولارية أو ترجمة غير مؤكدة. عندما تكون المعلومة قيد التحقق، نوضح ذلك بصدق ونقترح التأكد من متحدث أصلي.',
-  chatWelcomeTitle: 'A jaaraama — أهلاً بكم في PULAAR',
+    'لا يخترع Pulaagu أي كلمة بولارية أو ترجمة غير مؤكدة. عندما تكون المعلومة قيد التحقق، نوضح ذلك بصدق ونقترح التأكد من متحدث أصلي.',
+  chatWelcomeTitle: 'A jaaraama — أهلاً بكم في Pulaagu',
   chatWelcomeSubtitle:
     'اطرح سؤالك بالعربية أو بالبولارية. نحترم التنوع الإقليمي ونشرح الثقافة بوضوح ودفء.',
   chatPlaceholder: 'اكتب رسالتك بالعربية أو بالبولارية…',
@@ -240,11 +240,11 @@ export const AR_OVERRIDES = {
   wordLookupSourcePending: 'قيد التحقق',
   wordLookupSourceLexicon: 'المعجم الأساسي',
   wordLookupEmpty: (word: string) =>
-    `« ${word} » غير موثّقة بعد في مدوّنة PULAAR. نحن لا نخترع ترجمات، ويمكنك اقتراح التحقق منها.`,
+    `« ${word} » غير موثّقة بعد في مدوّنة Pulaagu. نحن لا نخترع ترجمات، ويمكنك اقتراح التحقق منها.`,
   wordLookupAddToCorpus: 'اقتراح للمدوّنة',
   wordLookupMatchesCount: (n: number) => `${n} نتيجة`,
   headerSearchPlaceholder: 'ابحث عن كلمة بالبولارية أو غيرها…',
-  headerSearchAria: 'البحث في مدوّنة PULAAR',
+  headerSearchAria: 'البحث في مدوّنة Pulaagu',
   headerSearchClear: 'مسح البحث',
   headerSearchSuggestionsTitle: 'عبارات موثّقة',
   headerSearchNoResults: (q: string) => `« ${q} » قيد التحقق حالياً — لا توجد ترجمة مخترعة.`,
@@ -265,7 +265,7 @@ export const AR_OVERRIDES = {
       prompt: 'كيف أقول « شكراً جزيلاً، وعليكم السلام » بالبولارية؟',
     },
   ],
-  translateTitle: 'مترجم PULAAR',
+  translateTitle: 'مترجم Pulaagu',
   translateSubtitle:
     'ترجمة دقيقة بين البولارية و5 لغات عالمية مع احترام اللهجات والأمانة اللغوية.',
   sourceLang: 'اللغة المصدر',
@@ -326,12 +326,12 @@ export const AR_OVERRIDES = {
   calmReadingShort: 'قراءة هادئة',
   calmReadingExit: 'إنهاء القراءة الهادئة',
   calmReadingActiveBanner: 'وضع القراءة الهادئة مفعّل',
-  subTitle: 'PULAAR — Accès intégral',
+  subTitle: 'Pulaagu — Accès intégral',
   subSubtitle: '« Un prix unique, un accès complet, une langue pour tous. »',
 };
 
 export const ZH_OVERRIDES = {
-  appTitle: 'PULAAR',
+  appTitle: 'Pulaagu',
   appSubtitle: '普拉尔语 · 学习与文化传承',
   navChat: '对话',
   navTranslate: '翻译',
@@ -369,8 +369,8 @@ export const ZH_OVERRIDES = {
   continuousSendNow: '立即发送',
   honestyBannerTitle: '语言诚实原则',
   honestyBannerBody:
-    'PULAAR 绝不编造普拉尔语词汇或未经核实的释义。遇到尚未核实的词条时，我们会诚实说明并邀请母语者共同确认。',
-  chatWelcomeTitle: 'A jaaraama — 欢迎来到 PULAAR',
+    'Pulaagu 绝不编造普拉尔语词汇或未经核实的释义。遇到尚未核实的词条时，我们会诚实说明并邀请母语者共同确认。',
+  chatWelcomeTitle: 'A jaaraama — 欢迎来到 Pulaagu',
   chatWelcomeSubtitle:
     '您可以用中文或普拉尔语自然提问。我们尊重各地区变体，并温和清晰地解释文化背景。',
   chatPlaceholder: '用中文或普拉尔语输入您的消息…',
@@ -400,11 +400,11 @@ export const ZH_OVERRIDES = {
   wordLookupSourcePending: '待核实',
   wordLookupSourceLexicon: '基础词库',
   wordLookupEmpty: (word: string) =>
-    `“${word}”在 PULAAR 语料库中尚在核实中。我们绝不编造翻译，欢迎提交母语核实建议。`,
+    `“${word}”在 Pulaagu 语料库中尚在核实中。我们绝不编造翻译，欢迎提交母语核实建议。`,
   wordLookupAddToCorpus: '提交至语料库',
   wordLookupMatchesCount: (n: number) => `${n} 条匹配`,
   headerSearchPlaceholder: '搜索普拉尔语或常用词…',
-  headerSearchAria: '搜索 PULAAR 语料库',
+  headerSearchAria: '搜索 Pulaagu 语料库',
   headerSearchClear: '清除搜索',
   headerSearchSuggestionsTitle: '已核实表达',
   headerSearchNoResults: (q: string) => `“${q}”正在核实中 — 绝不编造释义。`,
@@ -425,7 +425,7 @@ export const ZH_OVERRIDES = {
       prompt: '“非常感谢，愿平安与你同在”用普拉尔语怎么说？',
     },
   ],
-  translateTitle: 'PULAAR 翻译',
+  translateTitle: 'Pulaagu 翻译',
   translateSubtitle: '在普拉尔语与 5 种语言之间互译，坚持地区准确性与诚实原则。',
   sourceLang: '源语言',
   targetLang: '目标语言',
@@ -484,12 +484,12 @@ export const ZH_OVERRIDES = {
   calmReadingShort: '静心阅读',
   calmReadingExit: '退出静心阅读',
   calmReadingActiveBanner: '已开启静心阅读模式',
-  subTitle: 'PULAAR — Accès intégral',
+  subTitle: 'Pulaagu — Accès intégral',
   subSubtitle: '« Un prix unique, un accès complet, une langue pour tous. »',
 };
 
 export const RU_OVERRIDES = {
-  appTitle: 'PULAAR',
+  appTitle: 'Pulaagu',
   appSubtitle: 'Язык пулаар · Обучение и культурное наследие',
   navChat: 'Беседа',
   navTranslate: 'Переводчик',
@@ -527,8 +527,8 @@ export const RU_OVERRIDES = {
   continuousSendNow: 'Отправить сейчас',
   honestyBannerTitle: 'Языковая честность',
   honestyBannerBody:
-    'PULAAR никогда не придумывает слова пулаар и непроверенные переводы. Если термин ещё на проверке, мы честно сообщим об этом и предложим уточнить у носителя языка.',
-  chatWelcomeTitle: 'A jaaraama — Добро пожаловать в PULAAR',
+    'Pulaagu никогда не придумывает слова пулаар и непроверенные переводы. Если термин ещё на проверке, мы честно сообщим об этом и предложим уточнить у носителя языка.',
+  chatWelcomeTitle: 'A jaaraama — Добро пожаловать в Pulaagu',
   chatWelcomeSubtitle:
     'Задавайте вопросы на русском или пулаар. Мы уважаем региональные варианты и бережно объясняем культурный контекст.',
   chatPlaceholder: 'Напишите сообщение на русском или пулаар…',
@@ -558,11 +558,11 @@ export const RU_OVERRIDES = {
   wordLookupSourcePending: 'На проверке',
   wordLookupSourceLexicon: 'Базовый словарь',
   wordLookupEmpty: (word: string) =>
-    `«${word}» пока находится на проверке в корпусе PULAAR. Мы не выдумываем переводы — вы можете предложить проверку.`,
+    `«${word}» пока находится на проверке в корпусе Pulaagu. Мы не выдумываем переводы — вы можете предложить проверку.`,
   wordLookupAddToCorpus: 'Предложить в корпус',
   wordLookupMatchesCount: (n: number) => `Найдено: ${n}`,
   headerSearchPlaceholder: 'Поиск слова на пулаар…',
-  headerSearchAria: 'Поиск по корпусу PULAAR',
+  headerSearchAria: 'Поиск по корпусу Pulaagu',
   headerSearchClear: 'Очистить поиск',
   headerSearchSuggestionsTitle: 'Проверенные выражения',
   headerSearchNoResults: (q: string) => `«${q}» ещё проверяется — без выдуманного перевода.`,
@@ -583,7 +583,7 @@ export const RU_OVERRIDES = {
       prompt: 'Как сказать «Большое спасибо, мир вам» на пулаар?',
     },
   ],
-  translateTitle: 'Переводчик PULAAR',
+  translateTitle: 'Переводчик Pulaagu',
   translateSubtitle:
     'Перевод между пулаар и 5 международными языками с опорой на проверенный корпус.',
   sourceLang: 'Исходный язык',
@@ -643,6 +643,6 @@ export const RU_OVERRIDES = {
   calmReadingShort: 'Спокойное чтение',
   calmReadingExit: 'Выйти из режима чтения',
   calmReadingActiveBanner: 'Режим спокойного чтения активен',
-  subTitle: 'PULAAR — Accès intégral',
+  subTitle: 'Pulaagu — Accès intégral',
   subSubtitle: '« Un prix unique, un accès complet, une langue pour tous. »',
 };

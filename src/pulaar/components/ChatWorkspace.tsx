@@ -621,8 +621,8 @@ export const ChatWorkspace: React.FC<ChatWorkspaceProps> = ({
           emitVisualSignal(
             'info',
             uiLanguage === 'ff'
-              ? 'PULAAR jaabiima — Maale junngo e binndi mawɗi ina njahda'
-              : 'Nouvelle réponse PULAAR — Signes et sous-titres synchronisés'
+              ? 'Pulaagu jaabiima — Maale junngo e binndi mawɗi ina njahda'
+              : 'Nouvelle réponse Pulaagu — Signes et sous-titres synchronisés'
           );
         } else if (!continuousActiveRef.current) {
           // Skip chime if continuous live voice conversation is actively speaking
@@ -1475,7 +1475,7 @@ export const ChatWorkspace: React.FC<ChatWorkspaceProps> = ({
 
   const chatChrome = {
     fr: {
-      eyebrow: 'Conversation · PULAAR',
+      eyebrow: 'Conversation · Pulaagu',
       settingsBtn: 'Réglages',
       settingsTitle: 'Réglages de la conversation',
       settingsSubtitle: 'Langue, variante Pulaar, voix et micro',
@@ -1493,7 +1493,7 @@ export const ChatWorkspace: React.FC<ChatWorkspaceProps> = ({
       closeLabel: 'Fermer',
     },
     ff: {
-      eyebrow: 'Jeewtal · PULAAR',
+      eyebrow: 'Jeewtal · Pulaagu',
       settingsBtn: 'Teelte',
       settingsTitle: 'Teelte jeewtal',
       settingsSubtitle: 'Ɗemngal, caltal Pulaar, daande e mikoro',
@@ -1511,7 +1511,7 @@ export const ChatWorkspace: React.FC<ChatWorkspaceProps> = ({
       closeLabel: 'Uddu',
     },
     en: {
-      eyebrow: 'Conversation · PULAAR',
+      eyebrow: 'Conversation · Pulaagu',
       settingsBtn: 'Settings',
       settingsTitle: 'Conversation settings',
       settingsSubtitle: 'Language, Pulaar variant, voice & microphone',
@@ -1529,7 +1529,7 @@ export const ChatWorkspace: React.FC<ChatWorkspaceProps> = ({
       closeLabel: 'Close',
     },
     ar: {
-      eyebrow: 'محادثة · PULAAR',
+      eyebrow: 'محادثة · Pulaagu',
       settingsBtn: 'الإعدادات',
       settingsTitle: 'إعدادات المحادثة',
       settingsSubtitle: 'اللغة واللهجة البولارية والصوت والميكروفون',
@@ -1547,7 +1547,7 @@ export const ChatWorkspace: React.FC<ChatWorkspaceProps> = ({
       closeLabel: 'إغلاق',
     },
     zh: {
-      eyebrow: '对话 · PULAAR',
+      eyebrow: '对话 · Pulaagu',
       settingsBtn: '设置',
       settingsTitle: '对话设置',
       settingsSubtitle: '语言、普拉尔方言、语音与麦克风',
@@ -1565,7 +1565,7 @@ export const ChatWorkspace: React.FC<ChatWorkspaceProps> = ({
       closeLabel: '关闭',
     },
     ru: {
-      eyebrow: 'Беседа · PULAAR',
+      eyebrow: 'Беседа · Pulaagu',
       settingsBtn: 'Настройки',
       settingsTitle: 'Настройки беседы',
       settingsSubtitle: 'Язык, диалект пулаар, голос и микрофон',
@@ -2285,7 +2285,7 @@ export const ChatWorkspace: React.FC<ChatWorkspaceProps> = ({
                       <div className="flex items-center gap-1.5 mb-1.5 px-1">
                         <PulaarLogo size={20} className="shrink-0" />
                         <span className="text-[11px] font-semibold uppercase tracking-[0.14em] text-[#9A7426] dark:text-[#D4B059]">
-                          PULAAR
+                          Pulaagu
                         </span>
                       </div>
                     )}
@@ -2998,10 +2998,10 @@ export const ChatWorkspace: React.FC<ChatWorkspaceProps> = ({
                           ? 'You said (live captions)'
                           : 'Vous avez dit (sous-titres en direct)'
                         : uiLanguage === 'ff'
-                        ? 'PULAAR ina haala (binndi e sahaa gooto)'
+                        ? 'Pulaagu ina haala (binndi e sahaa gooto)'
                         : uiLanguage === 'en'
-                        ? 'PULAAR speaking (synchronized captions)'
-                        : 'PULAAR répond à voix haute (texte synchronisé)'}
+                        ? 'Pulaagu speaking (synchronized captions)'
+                        : 'Pulaagu répond à voix haute (texte synchronisé)'}
                     </span>
                     {continuousLoopEnabled && (
                       <span className="text-[10px] uppercase tracking-wider text-[#A7F3D0]">

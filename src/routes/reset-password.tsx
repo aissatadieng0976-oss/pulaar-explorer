@@ -3,7 +3,7 @@ import { useEffect, useState } from 'react';
 import { supabase } from '@/integrations/supabase/client';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
-export const Route=createFileRoute('/reset-password')({head:()=>({meta:[{title:'Nouveau mot de passe — PULAAR'},{name:'description',content:'Récupérez votre compte PULAAR avec un nouveau mot de passe.'},{property:'og:title',content:'Nouveau mot de passe — PULAAR'},{property:'og:description',content:'Récupération sécurisée de votre compte PULAAR.'},{property:'og:type',content:'website'},{name:'twitter:card',content:'summary_large_image'}]}),component:Reset});
+export const Route=createFileRoute('/reset-password')({head:()=>({meta:[{title:'Nouveau mot de passe — Pulaagu'},{name:'description',content:'Récupérez votre compte Pulaagu avec un nouveau mot de passe.'},{property:'og:title',content:'Nouveau mot de passe — Pulaagu'},{property:'og:description',content:'Récupération sécurisée de votre compte Pulaagu.'},{property:'og:type',content:'website'},{name:'twitter:card',content:'summary_large_image'}]}),component:Reset});
 function Reset(){
   const [ready,setReady]=useState(false);const [password,setPassword]=useState('');const [message,setMessage]=useState('');const [busy,setBusy]=useState(false);
   useEffect(()=>{const recovery=new URLSearchParams(window.location.hash.slice(1)).get('type')==='recovery';void supabase.auth.getSession().then(({data})=>setReady(recovery&&Boolean(data.session)));const {data}=supabase.auth.onAuthStateChange(event=>{if(event==='PASSWORD_RECOVERY')setReady(true);});return()=>data.subscription.unsubscribe();},[]);

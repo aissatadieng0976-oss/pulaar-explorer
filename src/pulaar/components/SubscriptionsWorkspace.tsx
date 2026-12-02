@@ -299,7 +299,7 @@ export const SubscriptionsWorkspace: React.FC<SubscriptionsWorkspaceProps> = ({
         const data = await resp.json();
         const fallbackMsg =
           platform === 'android_app' && !playBillingAvailable
-            ? `Google Play Billing est prêt pour la référence officielle ${targetSku}. Ouvrez PULAAR depuis votre installation Google Play Android pour finaliser l’abonnement.`
+            ? `Google Play Billing est prêt pour la référence officielle ${targetSku}. Ouvrez Pulaagu depuis votre installation Google Play Android pour finaliser l’abonnement.`
             : data.error ||
               `Google Play Billing est configuré pour ${targetSku} et attend l’activation de votre compte de service Play Console.`;
         setCheckoutResponse({
@@ -373,7 +373,7 @@ export const SubscriptionsWorkspace: React.FC<SubscriptionsWorkspaceProps> = ({
           setRestoreFeedback(
             isFf
               ? 'Google Play Billing woodaani tawo e ndee yamre Android.'
-              : 'Google Play Billing n’est pas présent dans cette session. Ouvrez PULAAR installé depuis Google Play pour restaurer vos achats.'
+              : 'Google Play Billing n’est pas présent dans cette session. Ouvrez Pulaagu installé depuis Google Play pour restaurer vos achats.'
           );
           return;
         }
@@ -595,13 +595,13 @@ export const SubscriptionsWorkspace: React.FC<SubscriptionsWorkspaceProps> = ({
           </p>
           <h1 className="font-display text-2xl sm:text-4xl font-bold text-[#FAF5EA]">
             {isFf
-              ? 'PULAAR · Naatgol Timmungol Alaa Keeri'
-              : 'PULAAR · Accès Intégral Illimité'}
+              ? 'Pulaagu · Naatgol Timmungol Alaa Keeri'
+              : 'Pulaagu · Accès Intégral Illimité'}
           </h1>
           <p className="text-xs sm:text-sm text-[#FAF5EA]/85 leading-relaxed">
             {isFf
-              ? 'Hojomaaji 20 ñalnde kala ko meere, e kaarte ballal weeyo fof ko meere haa abada. Abonee gooto 29,90 € / lewru ina uddita 100 % PULAAR tawa alaa keeri.'
-              : 'Profitez de 20 minutes gratuites par jour et de toutes les cartes vitales d’accessibilité handicap gratuites à vie. Passez à l’abonnement unique à 29,90 € / mois (sans engagement, résiliable à tout moment) pour débloquer 100 % de PULAAR en illimité.'}
+              ? 'Hojomaaji 20 ñalnde kala ko meere, e kaarte ballal weeyo fof ko meere haa abada. Abonee gooto 29,90 € / lewru ina uddita 100 % Pulaagu tawa alaa keeri.'
+              : 'Profitez de 20 minutes gratuites par jour et de toutes les cartes vitales d’accessibilité handicap gratuites à vie. Passez à l’abonnement unique à 29,90 € / mois (sans engagement, résiliable à tout moment) pour débloquer 100 % de Pulaagu en illimité.'}
           </p>
         </div>
 

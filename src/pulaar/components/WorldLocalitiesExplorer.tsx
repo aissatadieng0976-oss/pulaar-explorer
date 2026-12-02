@@ -503,7 +503,7 @@ export const WorldLocalitiesExplorer: React.FC<WorldLocalitiesExplorerProps> = (
                 Source authentique : {sourceLabelFr(selectedPlace.source)}
               </p>
               <p>
-                Charte d’honnêteté PULAAR : seules les données réellement présentes dans GeoNames sont affichées ; les informations manquantes ne sont jamais inventées.
+                Charte d’honnêteté Pulaagu : seules les données réellement présentes dans GeoNames sont affichées ; les informations manquantes ne sont jamais inventées.
               </p>
             </div>
             <div className="flex flex-wrap items-center gap-2 shrink-0">
@@ -540,7 +540,7 @@ export const WorldLocalitiesExplorer: React.FC<WorldLocalitiesExplorerProps> = (
       aria-label="Base mondiale GeoNames — Villes, villages et petites communautés"
       className="rounded-2xl overflow-hidden border border-[#DFC996] dark:border-[#2A4A3D] bg-white dark:bg-[#0E201A] shadow-sm"
     >
-      {/* Emerald & Sahel Gold Illustrated Banner matching PULAAR's permanent artistic direction */}
+      {/* Emerald & Sahel Gold Illustrated Banner matching Pulaagu's permanent artistic direction */}
       <div className="relative overflow-hidden text-[#FAF5EA] p-5 sm:p-6 space-y-4 border-b border-[#D4B059]/40">
         <img
           src={djenneSahelImg}
@@ -660,7 +660,7 @@ export const WorldLocalitiesExplorer: React.FC<WorldLocalitiesExplorerProps> = (
               Aucune localité trouvée pour « {query.trim()} ».
             </p>
             <p className="text-xs">
-              Essayez une orthographe locale proche (sans accent ou avec le filtre « Monde entier »). PULAAR n’invente jamais une fiche inexistante.
+              Essayez une orthographe locale proche (sans accent ou avec le filtre « Monde entier »). Pulaagu n’invente jamais une fiche inexistante.
             </p>
           </div>
         )}

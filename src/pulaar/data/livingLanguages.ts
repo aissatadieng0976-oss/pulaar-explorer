@@ -186,10 +186,10 @@ export const LIVING_LANGUAGES: LivingLanguageEntry[] = [
       authenticity: 'locuteur_natif',
     },
     historyAndHeritageFr:
-      'Cœur vivant de l’application PULAAR. Langue à classes nominales remarquable, porteuse d’une immense littérature orale (tiindi, proverbes, poésie pastorale, récits du Fuuta Tooro, du Fouta-Djalon, du Macina et de l’Adamaoua).',
+      'Cœur vivant de l’application Pulaagu. Langue à classes nominales remarquable, porteuse d’une immense littérature orale (tiindi, proverbes, poésie pastorale, récits du Fuuta Tooro, du Fouta-Djalon, du Macina et de l’Adamaoua).',
     preservationNoteFr:
       'Toutes les variantes régionales sont honorées avec la même dignité, avec corpus collaboratif de locuteurs natifs.',
-    sourceLabel: 'Corpus PULAAR & Ethnologue / ISO 639-3',
+    sourceLabel: 'Corpus Pulaagu & Ethnologue / ISO 639-3',
   },
   {
     id: 'wolof',
@@ -409,7 +409,7 @@ export const LIVING_LANGUAGES: LivingLanguageEntry[] = [
       authenticity: 'reference_verifiee',
     },
     historyAndHeritageFr: 'Langue internationale reliant de nombreux pays africains et la diaspora mondiale.',
-    preservationNoteFr: 'Interface active dans PULAAR.',
+    preservationNoteFr: 'Interface active dans Pulaagu.',
     sourceLabel: 'ISO 639-3',
   },
   {
@@ -431,7 +431,7 @@ export const LIVING_LANGUAGES: LivingLanguageEntry[] = [
       authenticity: 'reference_verifiee',
     },
     historyAndHeritageFr: 'Langue majeure écrite en alphabet cyrillique.',
-    preservationNoteFr: 'Interface active dans PULAAR.',
+    preservationNoteFr: 'Interface active dans Pulaagu.',
     sourceLabel: 'ISO 639-3',
   },
   {
@@ -501,7 +501,7 @@ export const LIVING_LANGUAGES: LivingLanguageEntry[] = [
     },
     historyAndHeritageFr:
       'Langue d’une immense tradition scientifique, poétique et philosophique, historiquement reliée au Sahel et aux manuscrits de Tombouctou et de Chinguetti.',
-    preservationNoteFr: 'Interface RTL complète active dans PULAAR.',
+    preservationNoteFr: 'Interface RTL complète active dans Pulaagu.',
     sourceLabel: 'ISO 639-3 / UNESCO',
   },
   {
@@ -547,7 +547,7 @@ export const LIVING_LANGUAGES: LivingLanguageEntry[] = [
       authenticity: 'reference_verifiee',
     },
     historyAndHeritageFr: 'L’une des plus anciennes traditions littéraires et philosophiques continues au monde.',
-    preservationNoteFr: 'Interface active dans PULAAR.',
+    preservationNoteFr: 'Interface active dans Pulaagu.',
     sourceLabel: 'ISO 639-3',
   },
   {
@@ -745,7 +745,7 @@ export const LIVING_LANGUAGES: LivingLanguageEntry[] = [
     historyAndHeritageFr:
       'Langue des communautés bassari du Sénégal oriental et de Guinée, porteuse de traditions agraires, musicales et écologiques inscrites au patrimoine mondial de l’UNESCO (Pays bassari).',
     preservationNoteFr:
-      'Langue minoritaire à transmission principalement orale. PULAAR n’invente aucun mot : les expressions ne seront publiées qu’après enregistrement et validation par des locuteurs natifs.',
+      'Langue minoritaire à transmission principalement orale. Pulaagu n’invente aucun mot : les expressions ne seront publiées qu’après enregistrement et validation par des locuteurs natifs.',
     sourceLabel: 'UNESCO Atlas & Patrimoine mondial',
   },
   {
@@ -802,10 +802,10 @@ export const LIVING_LANGUAGES: LivingLanguageEntry[] = [
     vitality: 'vivante',
     pulaarSupport: 'interface_active',
     historyAndHeritageFr:
-      'Langue naturelle complète dotée de sa propre grammaire spatiale et faciale. Déjà reliée à l’espace Accessibilité gratuit de PULAAR.',
+      'Langue naturelle complète dotée de sa propre grammaire spatiale et faciale. Déjà reliée à l’espace Accessibilité gratuit de Pulaagu.',
     preservationNoteFr:
-      'PULAAR respecte l’authenticité de chaque signe : aucun geste n’est inventé automatiquement.',
-    sourceLabel: 'Espace Accessibilité PULAAR / ISO 639-3',
+      'Pulaagu respecte l’authenticité de chaque signe : aucun geste n’est inventé automatiquement.',
+    sourceLabel: 'Espace Accessibilité Pulaagu / ISO 639-3',
   },
   {
     id: 'lss-senegal',
@@ -824,7 +824,7 @@ export const LIVING_LANGUAGES: LivingLanguageEntry[] = [
       'L’Afrique possède une grande diversité de langues des signes, dont la LSS au Sénégal et des langues des signes villageoises historiques comme celle d’Adamorobe au Ghana.',
     preservationNoteFr:
       'Les signes spécifiques doivent impérativement être filmés et validés par des signeurs sourds natifs.',
-    sourceLabel: 'Espace Accessibilité PULAAR / Communautés sourdes d’Afrique',
+    sourceLabel: 'Espace Accessibilité Pulaagu / Communautés sourdes d’Afrique',
   },
 ];
 

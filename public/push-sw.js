@@ -1,8 +1,8 @@
 /* PULAAR — Web Push & Notification Click Handlers */
 self.addEventListener('push', function (event) {
   var payload = {
-    title: 'PULAAR',
-    body: 'Nouvelle mise à jour disponible sur PULAAR.',
+    title: 'Pulaagu',
+    body: 'Nouvelle mise à jour disponible sur Pulaagu.',
     url: '/',
     tag: 'pulaar-general',
   };

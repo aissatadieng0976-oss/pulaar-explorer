@@ -3,7 +3,7 @@ import { createNamedLanguage, getUniversalLanguageByCode, UNIVERSAL_LANGUAGE_OPT
 import { WORLD_LANGUAGES } from './worldLanguages';
 
 describe('universal language selection', () => {
-  it('offers each world language already listed by PULAAR', () => {
+  it('offers each world language already listed by Pulaagu', () => {
     for (const name of WORLD_LANGUAGES) expect(UNIVERSAL_LANGUAGE_OPTIONS.some(option => option.frenchName === name)).toBe(true);
   });
   it('preserves the six existing regional Pulaar choices', () => {

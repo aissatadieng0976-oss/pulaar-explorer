@@ -6,7 +6,7 @@ import { Input } from '@/components/ui/input';
 import { listAdminAccounts, grantAccessDays, banAccount } from '@/lib/admin.functions';
 
 export const Route = createFileRoute('/admin')({
-  head: () => ({ meta: [{ title: 'Administration — PULAAR' }, { name: 'robots', content: 'noindex' }] }),
+  head: () => ({ meta: [{ title: 'Administration — Pulaagu' }, { name: 'robots', content: 'noindex' }] }),
   component: AdminPage,
 });
 
@@ -40,12 +40,12 @@ function AdminPage() {
   const counts = useMemo(() => ({ Abonné: accounts.filter(a => status(a) === 'Abonné').length, Essai: accounts.filter(a => status(a) === 'Essai').length, Banni: accounts.filter(a => status(a) === 'Banni').length }), [accounts]);
 
   if (state === 'loading') return <main className="account-entry min-h-dvh p-6"><p>Chargement…</p></main>;
-  if (state === 'denied') return <main className="account-entry min-h-dvh p-6 space-y-4"><Link to="/">← PULAAR</Link><h1 className="font-display founder-gold text-3xl">Accès réservé</h1><p>Cette page est réservée à l’administration de PULAAR. Connectez-vous avec le compte administrateur.</p><Button asChild className="sadel-action"><Link to="/auth">Se connecter</Link></Button></main>;
+  if (state === 'denied') return <main className="account-entry min-h-dvh p-6 space-y-4"><Link to="/">← Pulaagu</Link><h1 className="font-display founder-gold text-3xl">Accès réservé</h1><p>Cette page est réservée à l’administration de Pulaagu. Connectez-vous avec le compte administrateur.</p><Button asChild className="sadel-action"><Link to="/auth">Se connecter</Link></Button></main>;
 
   return (
     <main className="account-entry min-h-dvh p-4 sm:p-6">
       <section className="max-w-4xl mx-auto space-y-6">
-        <Link to="/">← PULAAR</Link>
+        <Link to="/">← Pulaagu</Link>
         <h1 className="font-display founder-gold text-3xl">Administration</h1>
         <div className="grid grid-cols-3 gap-3">
           {(['Abonné', 'Essai', 'Banni'] as const).map(k => <button key={k} onClick={() => setFilter(filter === k ? 'Tous' : k)} className={`rounded-xl border border-[#D4AF37]/50 p-3 text-left ${filter === k ? 'bg-[#D4AF37]/20' : ''}`}><span className="block text-2xl font-bold">{counts[k]}</span><span className="text-sm">{k === 'Abonné' ? 'Abonnés' : k === 'Essai' ? 'En essai' : 'Bannis'}</span></button>)}

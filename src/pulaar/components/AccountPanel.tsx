@@ -9,7 +9,7 @@ export function AccountPanel() {
   const {user,access,error,refresh}=useAccount();
   const [busy,setBusy]=useState(false);
   return <section className="space-y-3 border-b border-border pb-5">
-    <h2 className="font-display text-2xl text-foreground">Mon compte PULAAR</h2>
+    <h2 className="font-display text-2xl text-foreground">Mon compte Pulaagu</h2>
     {user ? <>
       <p className="break-words text-sm text-muted-foreground" data-no-translate="true">{user.email}</p>
       <p className="text-sm">{access?.active?'Abonnement mensuel actif — accès illimité': 'Abonnement mensuel : 29,90 € / mois'}</p>

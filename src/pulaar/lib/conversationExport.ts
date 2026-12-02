@@ -59,7 +59,7 @@ export function exportConversationAsText(
 
   const lines: string[] = [
     '============================================================',
-    'PULAAR — ' + (isFf ? 'Daartol yeewtere' : 'Export de conversation'),
+    'Pulaagu — ' + (isFf ? 'Daartol yeewtere' : 'Export de conversation'),
     '============================================================',
     `${isFf ? 'Tiitoonde' : 'Titre'}       : ${conv.title}`,
     `${isFf ? 'Calɗi Pulaar' : 'Variante'}    : ${variantLabel}`,
@@ -73,7 +73,7 @@ export function exportConversationAsText(
     lines.push(isFf ? '(Alaa ɓatakuure e ndee yeewtere.)' : '(Aucun message dans cette conversation.)');
   } else {
     conv.messages.forEach((msg, index) => {
-      const sender = msg.role === 'user' ? (isFf ? 'Aan (Kuutoro)' : 'Vous') : 'PULAAR';
+      const sender = msg.role === 'user' ? (isFf ? 'Aan (Kuutoro)' : 'Vous') : 'Pulaagu';
       const time = formatDateTime(msg.createdAt, uiLanguage);
       lines.push(`[${index + 1}] ${sender} — ${time}`);
       lines.push(msg.content.trim());
@@ -92,8 +92,8 @@ export function exportConversationAsText(
 
   lines.push(
     isFf
-      ? 'Yaltinaama e PULAAR · Ɗemngal e Pinal Fulɓe.'
-      : 'Exporté depuis PULAAR · Langue & Culture Peules.'
+      ? 'Yaltinaama e Pulaagu · Ɗemngal e Pinal Fulɓe.'
+      : 'Exporté depuis Pulaagu · Langue & Culture Peules.'
   );
 
   // Prefix UTF-8 BOM so all text editors properly render ɓ, ɗ, ŋ, ɲ, ñ, ƴ
@@ -133,7 +133,7 @@ export function exportConversationsAsJson(
   );
 
   const payload = {
-    app: 'PULAAR',
+    app: 'Pulaagu',
     formatVersion: 1,
     exportedAt: new Date().toISOString(),
     scope: options?.singleConversation ? 'active_conversation' : 'all_conversations',
@@ -396,7 +396,7 @@ export async function exportConversationAsPdf(
       // Brand name
       ctx.fillStyle = '#FDE047';
       ctx.font = `700 20px ${FONT_FAMILY}`;
-      ctx.fillText('PULAAR', MARGIN_X, 54);
+      ctx.fillText('Pulaagu', MARGIN_X, 54);
 
       // Conversation title (clamped to 1-2 lines)
       ctx.fillStyle = '#FFFFFF';
@@ -426,7 +426,7 @@ export async function exportConversationAsPdf(
 
     ctx.fillStyle = '#FDE047';
     ctx.font = `700 18px ${FONT_FAMILY}`;
-    ctx.fillText('PULAAR', MARGIN_X, 46);
+    ctx.fillText('Pulaagu', MARGIN_X, 46);
 
     ctx.fillStyle = 'rgba(255, 255, 255, 0.9)';
     ctx.font = `600 18px ${FONT_FAMILY}`;
@@ -457,7 +457,7 @@ export async function exportConversationAsPdf(
 
     for (const msg of conv.messages) {
       const isUser = msg.role === 'user';
-      const sender = isUser ? (isFf ? 'Aan' : 'Vous') : 'PULAAR';
+      const sender = isUser ? (isFf ? 'Aan' : 'Vous') : 'Pulaagu';
       const time = formatDateTime(msg.createdAt, uiLanguage);
 
       ctx.font = `400 22px ${FONT_FAMILY}`;
@@ -553,8 +553,8 @@ export async function exportConversationAsPdf(
     pageCtx.font = `500 16px ${FONT_FAMILY}`;
     pageCtx.fillText(
       isFf
-        ? 'PULAAR · Ɗemngal e Pinal Fulɓe'
-        : 'PULAAR · Langue & Culture Peules',
+        ? 'Pulaagu · Ɗemngal e Pinal Fulɓe'
+        : 'Pulaagu · Langue & Culture Peules',
       MARGIN_X,
       footerY
     );

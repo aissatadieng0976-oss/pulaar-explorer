@@ -44,3 +44,4 @@ use the editor.
 - The 195-country registry is source-controlled reference data from mledoze/countries, with Wikipedia summaries and curated fallback; why: Atlas and related screens cannot depend on the missing original Express country endpoints.
 - Account access is read through an authenticated server function and a read-only per-user access row initialized by a constrained RPC; why: clients must not extend trials or grant themselves paid access.
 - Admin tools use SECURITY DEFINER RPCs gated by public.has_role(auth.uid(),'admin') with roles in public.user_roles; why: no service-role key in app code and no client-side admin checks.
+- Founder admin email is granted the admin role by a trigger on email confirmation; why: her account did not exist yet and an unconfirmed sign-up must not gain admin.

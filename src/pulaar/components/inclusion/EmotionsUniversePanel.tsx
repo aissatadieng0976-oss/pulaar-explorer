@@ -115,7 +115,7 @@ export const EmotionsUniversePanel: React.FC<EmotionsUniversePanelProps> = ({
         <Shield className="w-4 h-4 text-[#9A7426] dark:text-[#EED285] shrink-0 mt-0.5" />
         <p className="text-xs text-[#334155] dark:text-[#C8DBD2] leading-relaxed">
           <strong className="text-[#072B20] dark:text-[#EED285]">Respect total de votre vérité :</strong>{' '}
-          PULAAR n’analyse jamais votre visage ni votre voix pour deviner vos émotions. Vous seul choisissez ce que vous ressentez et ce que vous souhaitez partager.
+          Pulaagu n’analyse jamais votre visage ni votre voix pour deviner vos émotions. Vous seul choisissez ce que vous ressentez et ce que vous souhaitez partager.
         </p>
       </div>
 

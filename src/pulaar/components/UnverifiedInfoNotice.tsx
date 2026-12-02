@@ -28,42 +28,42 @@ const UNVERIFIED_COPY: Record<
     titleWithTerm: (term) => `« ${term} » est en cours de vérification`,
     titleDefault: 'Information en cours de vérification',
     bodyDefault:
-      'Ce terme ou cette information n’est pas encore vérifié dans le corpus PULAAR. Par respect pour la langue, nous n’inventons aucune traduction : vous pouvez la confirmer auprès d’un locuteur natif ou proposer une contribution vérifiée.',
+      'Ce terme ou cette information n’est pas encore vérifié dans le corpus Pulaagu. Par respect pour la langue, nous n’inventons aucune traduction : vous pouvez la confirmer auprès d’un locuteur natif ou proposer une contribution vérifiée.',
     ctaLabel: 'Proposer une vérification au corpus',
   },
   ff: {
     titleWithTerm: (term) => `« ${term} » nana e ƴeewto`,
     titleDefault: 'Kabaaru oo nana e ƴeewto',
     bodyDefault:
-      'Ndii helmere walla kabaaru tabitinaaka tawo e nder finnde PULAAR. Min cosataa firo : eɗen mbaawi ƴeewtindaade ɗum e haaloowo ɗemngal jibinannde walla ɓeydude ɗum so tabitinaama.',
+      'Ndii helmere walla kabaaru tabitinaaka tawo e nder finnde Pulaagu. Min cosataa firo : eɗen mbaawi ƴeewtindaade ɗum e haaloowo ɗemngal jibinannde walla ɓeydude ɗum so tabitinaama.',
     ctaLabel: 'Ɓeydu walla tabitin e finnde',
   },
   en: {
     titleWithTerm: (term) => `“${term}” is currently under verification`,
     titleDefault: 'Information under verification',
     bodyDefault:
-      'This term or cultural detail has not yet been verified in the PULAAR corpus. Out of respect for the language, we never invent translations — you may confirm it with a native speaker or suggest a verified contribution.',
+      'This term or cultural detail has not yet been verified in the Pulaagu corpus. Out of respect for the language, we never invent translations — you may confirm it with a native speaker or suggest a verified contribution.',
     ctaLabel: 'Suggest a corpus verification',
   },
   ar: {
     titleWithTerm: (term) => `« ${term} » قيد التحقق حالياً`,
     titleDefault: 'هذه المعلومة قيد التحقق',
     bodyDefault:
-      'لم يتم التحقق بعد من هذا المصطلح أو هذه المعلومة في مدوّنة PULAAR. احتراماً للغة البولارية، لا نخترع أي ترجمة غير مؤكدة؛ يمكنك التأكد من متحدث أصلي أو اقتراح إضافة موثّقة.',
+      'لم يتم التحقق بعد من هذا المصطلح أو هذه المعلومة في مدوّنة Pulaagu. احتراماً للغة البولارية، لا نخترع أي ترجمة غير مؤكدة؛ يمكنك التأكد من متحدث أصلي أو اقتراح إضافة موثّقة.',
     ctaLabel: 'اقتراح تحقق في المدوّنة',
   },
   zh: {
     titleWithTerm: (term) => `“${term}”正在核实中`,
     titleDefault: '信息正在核实中',
     bodyDefault:
-      '该词语或文化信息尚未在 PULAAR 语料库中得到核实。出于对普拉尔语的尊重，我们绝不编造翻译；欢迎向母语者求证，或提交经核实的补充内容。',
+      '该词语或文化信息尚未在 Pulaagu 语料库中得到核实。出于对普拉尔语的尊重，我们绝不编造翻译；欢迎向母语者求证，或提交经核实的补充内容。',
     ctaLabel: '向语料库提交核实建议',
   },
   ru: {
     titleWithTerm: (term) => `«${term}» находится на проверке`,
     titleDefault: 'Информация на проверке',
     bodyDefault:
-      'Этот термин или сведение ещё не подтверждены в корпусе PULAAR. Из уважения к языку мы никогда не выдумываем переводы — вы можете уточнить его у носителя языка или предложить проверенную запись.',
+      'Этот термин или сведение ещё не подтверждены в корпусе Pulaagu. Из уважения к языку мы никогда не выдумываем переводы — вы можете уточнить его у носителя языка или предложить проверенную запись.',
     ctaLabel: 'Предложить проверку в корпус',
   },
 };

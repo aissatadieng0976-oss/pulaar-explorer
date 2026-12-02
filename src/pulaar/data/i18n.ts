@@ -465,7 +465,7 @@ export interface UIStringsMap {
 
 const CORE_UI_STRINGS: Record<'fr' | 'ff', UIStringsMap> = {
   fr: {
-    appTitle: 'PULAAR',
+    appTitle: 'Pulaagu',
     appSubtitle: 'Assistant IA · Variantes Pulaar & Fulfulde',
     navChat: 'Discussion',
     navTranslate: 'Traducteur',
@@ -476,7 +476,7 @@ const CORE_UI_STRINGS: Record<'fr' | 'ff', UIStringsMap> = {
     navFavorites: 'Favoris',
     navAccessibility: 'Accessibilité',
     navSubscriptions: 'Abonnement',
-    subTitle: 'PULAAR — Accès intégral',
+    subTitle: 'Pulaagu — Accès intégral',
     subSubtitle: '« Un prix unique, un accès complet, une langue pour tous. »',
     subMonthlyBtn: 'Abonnement mensuel',
     subAnnualBtn: 'Paiement annuel',
@@ -535,12 +535,12 @@ const CORE_UI_STRINGS: Record<'fr' | 'ff', UIStringsMap> = {
     micPermissionDenied: 'Autorisation micro requise dans le navigateur',
     micPermissionPrompt: 'Appuyez sur le micro pour autoriser',
     micInsecureContext:
-      'Le microphone nécessite une connexion sécurisée HTTPS (ou localhost). Ouvrez PULAAR via HTTPS.',
+      'Le microphone nécessite une connexion sécurisée HTTPS (ou localhost). Ouvrez Pulaagu via HTTPS.',
     micNotFound: 'Aucun microphone détecté sur cet appareil.',
     micBusyError: 'Le microphone est déjà utilisé par une autre application.',
     micPromptTitle: 'Autoriser l’accès au microphone',
     micPromptBody:
-      'Pour écouter vos questions en Pulaar, français ou anglais, PULAAR doit accéder à votre microphone.',
+      'Pour écouter vos questions en Pulaar, français ou anglais, Pulaagu doit accéder à votre microphone.',
     micPromptAllowBtn: 'Autoriser le micro',
     micPromptCancelBtn: 'Plus tard',
     micDeniedHelp:
@@ -549,7 +549,7 @@ const CORE_UI_STRINGS: Record<'fr' | 'ff', UIStringsMap> = {
     micTestBtn: 'Tester le micro',
     micOpenInNewTab: 'Ouvrir en onglet HTTPS',
     micIframeBlocked:
-      'Le microphone est bloqué par la fenêtre intégrée (iframe). Ouvrez PULAAR directement dans un nouvel onglet HTTPS Chrome pour autoriser le micro.',
+      'Le microphone est bloqué par la fenêtre intégrée (iframe). Ouvrez Pulaagu directement dans un nouvel onglet HTTPS Chrome pour autoriser le micro.',
     micUnsupportedBrowser:
       'Votre navigateur ne prend pas en charge l’enregistrement audio (MediaRecorder). La reconnaissance vocale native du navigateur ne supporte pas le Pulaar ; utilisez Chrome sur Android ou un navigateur récent en HTTPS.',
     micTranscriptExperimental:
@@ -564,7 +564,7 @@ const CORE_UI_STRINGS: Record<'fr' | 'ff', UIStringsMap> = {
     honestyBannerTitle: 'Transparence linguistique',
     honestyBannerBody:
       'L’IA ne maîtrise pas encore toutes les variantes du Pulaar. Elle signale ses incertitudes, privilégie les voix validées par des locuteurs natifs et n’utilise jamais une voix française pour simuler le Pulaar.',
-    chatWelcomeTitle: 'A jaaraama e PULAAR',
+    chatWelcomeTitle: 'A jaaraama e Pulaagu',
     chatWelcomeSubtitle:
       'Parlez ou écrivez en Pulaar (Fuuta Tooro, Fuuta Jallon…), français ou anglais. Choisissez la langue de réponse et activez le mode vocal continu pour dialoguer librement.',
     chatPlaceholder: 'Écrivez ou dictez en Pulaar, français ou anglais…',
@@ -622,9 +622,9 @@ const CORE_UI_STRINGS: Record<'fr' | 'ff', UIStringsMap> = {
     wordLookupClose: 'Fermer la définition',
     wordLookupSourceValidated: 'Corpus validé',
     wordLookupSourcePending: 'Corpus (en révision)',
-    wordLookupSourceLexicon: 'Lexique PULAAR',
+    wordLookupSourceLexicon: 'Lexique Pulaagu',
     wordLookupEmpty: (word: string) =>
-      `Ce mot (« ${word} ») est encore en cours de vérification dans notre corpus. Par respect pour la langue pulaar, PULAAR n’invente aucune traduction : vous pouvez le proposer pour validation par un locuteur natif.`,
+      `Ce mot (« ${word} ») est encore en cours de vérification dans notre corpus. Par respect pour la langue pulaar, Pulaagu n’invente aucune traduction : vous pouvez le proposer pour validation par un locuteur natif.`,
     wordLookupAddToCorpus: 'Ajouter au corpus',
     wordLookupMatchesCount: (n: number) => `${n} entrée${n > 1 ? 's' : ''} trouvée${n > 1 ? 's' : ''}`,
     wordLookupSaveFavorite: 'Favori',
@@ -797,7 +797,7 @@ const CORE_UI_STRINGS: Record<'fr' | 'ff', UIStringsMap> = {
       'La dictée automatique mains-libres nécessite la Web Speech API (Chrome / Edge / Safari). Utilisez la Conversation Vocale Continue sur ce navigateur.',
     corpusTitle: 'Corpus & Voix validées par des locuteurs natifs',
     corpusSubtitle:
-      'Chaque phrase et chaque enregistrement vocal validé ici améliore directement la compréhension et la prononciation authentique de PULAAR.',
+      'Chaque phrase et chaque enregistrement vocal validé ici améliore directement la compréhension et la prononciation authentique de Pulaagu.',
     corpusAddTitle: 'Proposer une expression ou correction',
     corpusValidatedCount: 'Entrées validées',
     corpusPendingCount: 'En attente de revue',
@@ -814,7 +814,7 @@ const CORE_UI_STRINGS: Record<'fr' | 'ff', UIStringsMap> = {
     corpusValidatedTag: 'Validé',
     corpusPendingTag: 'À vérifier',
     corpusEmpty:
-      'Aucune entrée vérifiée ne correspond encore à ce filtre. Vous pouvez enrichir PULAAR en proposant une expression ci-dessus.',
+      'Aucune entrée vérifiée ne correspond encore à ce filtre. Vous pouvez enrichir Pulaagu en proposant une expression ci-dessus.',
     corpusSearchPlaceholder: 'Rechercher un mot Pulaar, une traduction, une note ou une catégorie…',
     corpusCategoryAll: 'Toutes les catégories',
     corpusCategories: {
@@ -829,12 +829,12 @@ const CORE_UI_STRINGS: Record<'fr' | 'ff', UIStringsMap> = {
     corpusResetFilters: 'Réinitialiser',
     nativeVoicesSectionTitle: 'Banque de voix natives',
     nativeVoicesSectionSubtitle:
-      'Lorsqu’une phrase correspond à un enregistrement validé ci-dessous, PULAAR diffuse la voix authentique du locuteur natif en priorité.',
+      'Lorsqu’une phrase correspond à un enregistrement validé ci-dessous, Pulaagu diffuse la voix authentique du locuteur natif en priorité.',
     nativeVoicesEmpty: 'Aucune voix native enregistrée pour l’instant. Utilisez le bouton « Enregistrer ma voix native » dans le chat.',
     voiceSortLabel: 'Trier les voix natives',
     voiceSortRecent: 'Plus récentes',
     voiceSortPopular: 'Plus populaires',
-    modalTitle: 'Améliorer PULAAR — Contribution native',
+    modalTitle: 'Améliorer Pulaagu — Contribution native',
     modalCancel: 'Annuler',
     modalSaveSuccess: 'Merci ! Votre contribution a été ajoutée au corpus.',
     languageSwitchLabel: 'Langue de l’interface',
@@ -846,17 +846,17 @@ const CORE_UI_STRINGS: Record<'fr' | 'ff', UIStringsMap> = {
     fullscreenExitShort: 'Quitter',
     pwaInstallBtn: 'Installer l’app',
     pwaInstallIosBtn: 'Installer sur iOS',
-    pwaIosModalTitle: 'Installer PULAAR sur iPhone / iPad',
+    pwaIosModalTitle: 'Installer Pulaagu sur iPhone / iPad',
     pwaIosStep1: 'Appuyez sur le bouton Partager dans la barre Safari',
     pwaIosStep2: 'Faites défiler puis appuyez sur « Sur l’écran d’accueil ».',
     pwaIosClose: 'Compris',
     pwaOfflineNotice: 'Mode hors ligne — les contenus locaux restent accessibles.',
-    pwaWelcomeTitle: 'Installez PULAAR sur votre appareil',
+    pwaWelcomeTitle: 'Installez Pulaagu sur votre appareil',
     pwaWelcomeSubtitle:
       'Ajoutez l’application à votre écran d’accueil via le menu du navigateur pour un accès direct en plein écran.',
     pwaWelcomeLater: 'Plus tard',
     pwaWelcomeGuideBtn: 'Voir les étapes',
-    pwaGuideModalTitle: 'Installer PULAAR en application',
+    pwaGuideModalTitle: 'Installer Pulaagu en application',
     pwaTabAndroid: 'Android',
     pwaTabIos: 'iPhone / iPad',
     pwaTabDesktop: 'Ordinateur',
@@ -865,16 +865,16 @@ const CORE_UI_STRINGS: Record<'fr' | 'ff', UIStringsMap> = {
       'Appuyez sur « Installer l’application » ou « Ajouter à l’écran d’accueil », puis confirmez.',
     pwaDesktopStep1:
       'Cliquez sur l’icône d’installation dans la barre d’adresse ou ouvrez le menu ⋮ du navigateur.',
-    pwaDesktopStep2: 'Sélectionnez « Installer PULAAR » pour l’ouvrir comme une application native.',
+    pwaDesktopStep2: 'Sélectionnez « Installer Pulaagu » pour l’ouvrir comme une application native.',
     pwaInstallNowBtn: 'Installer maintenant',
     shareBtn: 'Partager',
-    shareTitle: 'PULAAR — Langue & Culture Peules',
+    shareTitle: 'Pulaagu — Langue & Culture Peules',
     shareText:
-      'Découvrez PULAAR, l’application dédiée pour discuter, traduire et apprendre le Pulaar et ses variantes régionales.',
+      'Découvrez Pulaagu, l’application dédiée pour discuter, traduire et apprendre le Pulaar et ses variantes régionales.',
     shareCopied: 'Lien copié !',
     shareSuccess: 'Partagé !',
     pushBtnLabel: 'Notifications',
-    pushModalTitle: 'Notifications push PULAAR',
+    pushModalTitle: 'Notifications push Pulaagu',
     pushModalSubtitle:
       'Recevez une alerte lorsque le corpus natif est enrichi ou lorsqu’une réponse de l’IA arrive en arrière-plan.',
     pushEnableBtn: 'Activer les notifications',
@@ -887,7 +887,7 @@ const CORE_UI_STRINGS: Record<'fr' | 'ff', UIStringsMap> = {
     pushPrefAiDesc: 'Prévenir lorsqu’une réponse arrive pendant que l’onglet est en arrière-plan.',
     pushPrefCorpusTitle: 'Mises à jour du corpus natif',
     pushPrefCorpusDesc: 'Prévenir lorsqu’une expression Pulaar est ajoutée ou validée.',
-    pushNotifAiTitle: 'PULAAR a répondu',
+    pushNotifAiTitle: 'Pulaagu a répondu',
     pushNotifCorpusAddedTitle: 'Nouvelle expression dans le corpus',
     pushNotifCorpusValidatedTitle: 'Expression validée dans le corpus',
     accTitle: 'Espace Accessibilité & Langues des Signes',
@@ -895,7 +895,7 @@ const CORE_UI_STRINGS: Record<'fr' | 'ff', UIStringsMap> = {
       'Conçu pour les personnes sourdes, malentendantes et non oralisantes : LSF, langues des signes africaines, démonstrations visuelles, avatar honnête et communication directe.',
     accHonestyTitle: 'Transparence sur les langues des signes',
     accHonestyBody:
-      'PULAAR ne simule jamais une langue des signes qu’il ne maîtrise pas. L’avatar anime uniquement les signes documentés et validés, et la reconnaissance automatique signes → texte reste désactivée tant qu’aucun modèle fiable certifié n’est disponible.',
+      'Pulaagu ne simule jamais une langue des signes qu’il ne maîtrise pas. L’avatar anime uniquement les signes documentés et validés, et la reconnaissance automatique signes → texte reste désactivée tant qu’aucun modèle fiable certifié n’est disponible.',
     accLargeTextToggle: 'Grand texte',
     accLangSelectorLabel: 'Choisir une langue des signes',
     accTabAvatar: 'Avatar · Texte → Signes',
@@ -928,7 +928,7 @@ const CORE_UI_STRINGS: Record<'fr' | 'ff', UIStringsMap> = {
     accSignToTextTitle: 'Conversion Signes → Texte',
     accSignToTextHonestyTitle: 'Reconnaissance automatique non activée (honnêteté technologique)',
     accSignToTextHonestyBody:
-      'Les technologies grand public actuelles ne reconnaissent pas avec une fiabilité suffisante la grammaire spatiale et les expressions faciales de la LSF ni des langues des signes africaines. PULAAR refuse d’afficher de fausses traductions et prépare ici le cadrage caméra pour de futurs modèles certifiés.',
+      'Les technologies grand public actuelles ne reconnaissent pas avec une fiabilité suffisante la grammaire spatiale et les expressions faciales de la LSF ni des langues des signes africaines. Pulaagu refuse d’afficher de fausses traductions et prépare ici le cadrage caméra pour de futurs modèles certifiés.',
     accCameraTestBtn: 'Tester le cadrage caméra',
     accCameraStopBtn: 'Couper la caméra',
     accAacTitle: 'Communication directe (personnes non oralisantes)',
@@ -957,7 +957,7 @@ const CORE_UI_STRINGS: Record<'fr' | 'ff', UIStringsMap> = {
     favClearAll: 'Tout vider',
     visionTitle: 'Reconnaissance d’images en Pulaar',
     visionSubtitle:
-      'Sélectionnez une photo depuis votre galerie ou prenez-en une avec votre caméra : PULAAR l’analyse automatiquement en Pulaar et en français.',
+      'Sélectionnez une photo depuis votre galerie ou prenez-en une avec votre caméra : Pulaagu l’analyse automatiquement en Pulaar et en français.',
     visionPickGalleryBtn: 'Prendre une photo',
     visionPickGalleryDesc: 'Sélectionner une image depuis la galerie du téléphone',
     visionOpenCameraBtn: 'Ouvrir la caméra',
@@ -989,7 +989,7 @@ const CORE_UI_STRINGS: Record<'fr' | 'ff', UIStringsMap> = {
     visionInvalidFileError: 'Veuillez sélectionner un fichier image valide (JPG, PNG ou WebP).',
   },
   ff: {
-    appTitle: 'PULAAR',
+    appTitle: 'Pulaagu',
     appSubtitle: 'Ballitoowo IA · Calɗi Pulaar & Fulfulde',
     navChat: 'Yeewtere',
     navTranslate: 'Firo',
@@ -1000,7 +1000,7 @@ const CORE_UI_STRINGS: Record<'fr' | 'ff', UIStringsMap> = {
     navFavorites: 'Cuɓaaɗi',
     navAccessibility: 'Ballal / Maandeeji',
     navSubscriptions: 'Coggital',
-    subTitle: 'PULAAR — Naatgol Timmungol',
+    subTitle: 'Pulaagu — Naatgol Timmungol',
     subSubtitle: '« Coggu gooto, naatgol timmungol, ɗemngal wonande yimɓe fof. »',
     subMonthlyBtn: 'Yoɓde lewru kala',
     subAnnualBtn: 'Yoɓde hitaande kala',
@@ -1059,12 +1059,12 @@ const CORE_UI_STRINGS: Record<'fr' | 'ff', UIStringsMap> = {
     micPermissionDenied: 'Yamiroore mikroo ina haani e jaynirgal',
     micPermissionPrompt: 'Ɗoɓɓu mikroo ngam yamirde',
     micInsecureContext:
-      'Mikroo ina naamnii jokkondiral kisnal HTTPS. Uddit PULAAR e HTTPS.',
+      'Mikroo ina naamnii jokkondiral kisnal HTTPS. Uddit Pulaagu e HTTPS.',
     micNotFound: 'Alaa mikroo yiytaa e ndee kaɓirgal.',
     micBusyError: 'Mikroo oo ina huutoree e junngo goɗɗo jooni.',
     micPromptTitle: 'Yamir naatgol mikroo',
     micPromptBody:
-      'Ngam heɗaade naamne maa e Pulaar, Farayse walla Engele, PULAAR ina haani yamireede mikroo maa.',
+      'Ngam heɗaade naamne maa e Pulaar, Farayse walla Engele, Pulaagu ina haani yamireede mikroo maa.',
     micPromptAllowBtn: 'Yamir mikroo',
     micPromptCancelBtn: 'Caggal',
     micDeniedHelp:
@@ -1073,7 +1073,7 @@ const CORE_UI_STRINGS: Record<'fr' | 'ff', UIStringsMap> = {
     micTestBtn: 'Ƴeewto mikroo',
     micOpenInNewTab: 'Uddit e lowre HTTPS',
     micIframeBlocked:
-      'Henorde ndee (iframe) ina uddi mikroo oo. Uddit PULAAR e lowre hesere HTTPS e Chrome ngam yamirde mikroo.',
+      'Henorde ndee (iframe) ina uddi mikroo oo. Uddit Pulaagu e lowre hesere HTTPS e Chrome ngam yamirde mikroo.',
     micUnsupportedBrowser:
       'Ngal jaynirgal waawaa nanngude daande (MediaRecorder). Jaynirgal ngal alaa faamgol Pulaar e koye mum ; huutoro Chrome e Android walla jaynirgal kesal e HTTPS.',
     micTranscriptExperimental:
@@ -1088,7 +1088,7 @@ const CORE_UI_STRINGS: Record<'fr' | 'ff', UIStringsMap> = {
     honestyBannerTitle: 'Goonga e keeri ganndal',
     honestyBannerBody:
       'IA oo anndaa tawo calɗi Pulaar fof no haanirta. Omo hollita ko o laaɓtaani heen, omo huutoroo daaɗe haalooɓe ɗemngal ngal tabitini so woodii.',
-    chatWelcomeTitle: 'A jaaraama e PULAAR',
+    chatWelcomeTitle: 'A jaaraama e Pulaagu',
     chatWelcomeSubtitle:
       'Haal walla winndu e Pulaar (Fuuta Tooro, Fuuta Jaloo…), Farayse walla Engele. Suɓo ɗemngal jaabawol, mbaawaa huutoraade yeewtere daande jokkondirnde.',
     chatPlaceholder: 'Winndu walla haal e Pulaar, Farayse walla Engele…',
@@ -1146,9 +1146,9 @@ const CORE_UI_STRINGS: Record<'fr' | 'ff', UIStringsMap> = {
     wordLookupClose: 'Uddu firo ngoo',
     wordLookupSourceValidated: 'Korpus tabitinaaɗo',
     wordLookupSourcePending: 'Korpus (nana ƴeewtee)',
-    wordLookupSourceLexicon: 'Deftere PULAAR',
+    wordLookupSourceLexicon: 'Deftere Pulaagu',
     wordLookupEmpty: (word: string) =>
-      `Ndee helmere (« ${word} ») nana e ƴeewto tawo, nde tabitinaaka e korpus men. PULAAR sosataa firo : aɗa waawi ɓeydude nde ngam haaloowo ɗemngal tabitina nde.`,
+      `Ndee helmere (« ${word} ») nana e ƴeewto tawo, nde tabitinaaka e korpus men. Pulaagu sosataa firo : aɗa waawi ɓeydude nde ngam haaloowo ɗemngal tabitina nde.`,
     wordLookupAddToCorpus: 'Ɓeydu e korpus',
     wordLookupMatchesCount: (n: number) => `Konnguɗi ${n} njiiyaama`,
     wordLookupSaveFavorite: 'Cuɓaaɗo',
@@ -1160,7 +1160,7 @@ const CORE_UI_STRINGS: Record<'fr' | 'ff', UIStringsMap> = {
     headerSearchClear: 'Momtu njiylawu',
     headerSearchSuggestionsTitle: 'Konnguɗi korpus oo',
     headerSearchNoResults: (q: string) =>
-      `Ndee helmere (« ${q} ») nana e ƴeewto tawo e korpus men. PULAAR sosataa firo : aɗa waawi hollirde nde les ɗoo.`,
+      `Ndee helmere (« ${q} ») nana e ƴeewto tawo e korpus men. Pulaagu sosataa firo : aɗa waawi hollirde nde les ɗoo.`,
     headerSearchCopy: 'Natto',
     headerSearchCopied: 'Nattaama',
     headerSearchOpenCorpus: 'Uddit korpus',
@@ -1321,7 +1321,7 @@ const CORE_UI_STRINGS: Record<'fr' | 'ff', UIStringsMap> = {
       'Huɓɓitde mikroo e hoore mum ina naamnii Web Speech API (Chrome / Edge / Safari). Huutoro Yeewtere Daande Jokkondirnde e ngal jaynirgal.',
     corpusTitle: 'Deftere konnguɗi e daaɗe tabitinaaɗe',
     corpusSubtitle:
-      'Konngol kala e daande kala tabitinaande ɗoo ina wallita PULAAR ɓeydaade faamde e janngude Pulaar e goonga.',
+      'Konngol kala e daande kala tabitinaande ɗoo ina wallita Pulaagu ɓeydaade faamde e janngude Pulaar e goonga.',
     corpusAddTitle: 'Ɓeydu konngol walla feewnugol',
     corpusValidatedCount: 'Tabitinaaɗi',
     corpusPendingCount: 'Nana fadi ƴeewto',
@@ -1338,7 +1338,7 @@ const CORE_UI_STRINGS: Record<'fr' | 'ff', UIStringsMap> = {
     corpusValidatedTag: 'Tabitinaama',
     corpusPendingTag: 'Nana fadi',
     corpusEmpty:
-      'Alaa konngol tabitinaangol yiytaa e ngol cuɓol tawo. Aɗa waawi ɓeydude konngol e PULAAR dow ɗoo.',
+      'Alaa konngol tabitinaangol yiytaa e ngol cuɓol tawo. Aɗa waawi ɓeydude konngol e Pulaagu dow ɗoo.',
     corpusSearchPlaceholder: 'Yiylo helmere Pulaar, firo, faamgol walla fannu…',
     corpusCategoryAll: 'Fannuuji fof',
     corpusCategories: {
@@ -1352,12 +1352,12 @@ const CORE_UI_STRINGS: Record<'fr' | 'ff', UIStringsMap> = {
     corpusResetFilters: 'Fuɗɗito',
     nativeVoicesSectionTitle: 'Daaɗe haalooɓe Pulaar',
     nativeVoicesSectionSubtitle:
-      'So konngol ina jogii daande tabitinaande ɗoo, PULAAR ina janga nde ko adii.',
+      'So konngol ina jogii daande tabitinaande ɗoo, Pulaagu ina janga nde ko adii.',
     nativeVoicesEmpty: 'Alaa daande nanngaande tawo. Huutoro « Nanngu daande am » e nder yeewtere ndee.',
     voiceSortLabel: 'Leelno daaɗe',
     voiceSortRecent: 'Ɓurɗe hesɗude',
     voiceSortPopular: 'Ɓurɗe yiɗeede',
-    modalTitle: 'Ɓeydu ganndal PULAAR — Ballal haaloowo',
+    modalTitle: 'Ɓeydu ganndal Pulaagu — Ballal haaloowo',
     modalCancel: 'Boppu',
     modalSaveSuccess: 'A jaaraama ! Ballal maa ɓeydaama e deftere ndee.',
     languageSwitchLabel: 'Ɗemngal jaynirgal',
@@ -1369,17 +1369,17 @@ const CORE_UI_STRINGS: Record<'fr' | 'ff', UIStringsMap> = {
     fullscreenExitShort: 'Yaltu',
     pwaInstallBtn: 'Aaf lowre ndee',
     pwaInstallIosBtn: 'Aaf e iOS',
-    pwaIosModalTitle: 'Aaf PULAAR e iPhone / iPad',
+    pwaIosModalTitle: 'Aaf Pulaagu e iPhone / iPad',
     pwaIosStep1: 'Ɗoɓɓu e butoŋ Lollinde (Partager) e nder Safari',
     pwaIosStep2: 'Yetto les, cuɓo-ɗaa « Sur l’écran d’accueil » (E yaynirde jaɓɓorgo).',
     pwaIosClose: 'Mi faami',
     pwaOfflineNotice: 'Alaa jokkondiral — binndanɗe nokku ina mbaawi janngude.',
-    pwaWelcomeTitle: 'Aaf PULAAR e kaɓirgal maa',
+    pwaWelcomeTitle: 'Aaf Pulaagu e kaɓirgal maa',
     pwaWelcomeSubtitle:
-      'Ɓeydu PULAAR e yaynirde jaɓɓorgo rewrude e doggol jaynirgal ngam huutoraade ɗum no jaaɓnirgal goongawal.',
+      'Ɓeydu Pulaagu e yaynirde jaɓɓorgo rewrude e doggol jaynirgal ngam huutoraade ɗum no jaaɓnirgal goongawal.',
     pwaWelcomeLater: 'Caggal ɗuum',
     pwaWelcomeGuideBtn: 'Yiy daawe ɗee',
-    pwaGuideModalTitle: 'Hol no PULAAR aafirtee',
+    pwaGuideModalTitle: 'Hol no Pulaagu aafirtee',
     pwaTabAndroid: 'Android',
     pwaTabIos: 'iPhone / iPad',
     pwaTabDesktop: 'Ordiinateer',
@@ -1388,16 +1388,16 @@ const CORE_UI_STRINGS: Record<'fr' | 'ff', UIStringsMap> = {
       'Ɗoɓɓu e « Installer l’application » walla « Ajouter à l’écran d’accueil », caggal ɗuum tabitin.',
     pwaDesktopStep1:
       'Ɗoɓɓu e maande aafgol e nder baar ñiiɓirde walla uddit doggol ⋮ jaynirgal ngal.',
-    pwaDesktopStep2: 'Suɓo « Installer PULAAR » ngam udditde ɗum no jaaɓnirgal goongawal.',
+    pwaDesktopStep2: 'Suɓo « Installer Pulaagu » ngam udditde ɗum no jaaɓnirgal goongawal.',
     pwaInstallNowBtn: 'Aaf jooni',
     shareBtn: 'Lollinde',
-    shareTitle: 'PULAAR — Ɗemngal e Pinal Fulɓe',
+    shareTitle: 'Pulaagu — Ɗemngal e Pinal Fulɓe',
     shareText:
-      'Yiytu PULAAR, jaaɓnirgal ngam yeewtidde, firde e janngude Pulaar e calɗi mum.',
+      'Yiytu Pulaagu, jaaɓnirgal ngam yeewtidde, firde e janngude Pulaar e calɗi mum.',
     shareCopied: 'Nattaama !',
     shareSuccess: 'Lollinaama !',
     pushBtnLabel: 'Tintine',
-    pushModalTitle: 'Tintine push PULAAR',
+    pushModalTitle: 'Tintine push Pulaagu',
     pushModalSubtitle:
       'Heɓ tintinol so konngol kesol ɓeydaama e korpus walla so jaabawol IA arii tawa aɗa huutoroo lowre woɗnde.',
     pushEnableBtn: 'Huɓɓu tintine',
@@ -1410,7 +1410,7 @@ const CORE_UI_STRINGS: Record<'fr' | 'ff', UIStringsMap> = {
     pushPrefAiDesc: 'Tintin so jaabawol arii tawa jaynirgal ngal woni ko caggal.',
     pushPrefCorpusTitle: 'Kesɗitingol korpus',
     pushPrefCorpusDesc: 'Tintin so konngol Pulaar ɓeydaama walla tabitinaama.',
-    pushNotifAiTitle: 'PULAAR jaabiima',
+    pushNotifAiTitle: 'Pulaagu jaabiima',
     pushNotifCorpusAddedTitle: 'Konngol kesol e korpus oo',
     pushNotifCorpusValidatedTitle: 'Konngol tabitinaama e korpus oo',
     accTitle: 'Nokku Ballal & Ɗemɗe Maandeeji',
@@ -1418,7 +1418,7 @@ const CORE_UI_STRINGS: Record<'fr' | 'ff', UIStringsMap> = {
       'Heblanaama yimɓe muumɓe e waasɓe haalde : LSF, ɗemɗe maandeeji Afrik, kollirɗe wideyoo, awataar goongaaɗo e jokkondiral yaawngal.',
     accHonestyTitle: 'Goonga e ɗemɗe maandeeji',
     accHonestyBody:
-      'PULAAR waɗataa firo maandeeji fenaande. Awataar oo hollitta tan ko maandeeji tabitinaaɗi, kadi firgol maandeeji haa binndol ina ñifaama haa karallaagal hoolningal heɓoo.',
+      'Pulaagu waɗataa firo maandeeji fenaande. Awataar oo hollitta tan ko maandeeji tabitinaaɗi, kadi firgol maandeeji haa binndol ina ñifaama haa karallaagal hoolningal heɓoo.',
     accLargeTextToggle: 'Binndi mawɗi',
     accLangSelectorLabel: 'Suɓo ɗemngal maandeeji',
     accTabAvatar: 'Awataar · Binndol → Maandeeji',
@@ -1451,7 +1451,7 @@ const CORE_UI_STRINGS: Record<'fr' | 'ff', UIStringsMap> = {
     accSignToTextTitle: 'Firgol Maandeeji → Binndol',
     accSignToTextHonestyTitle: 'Annditgol e koye mum ñifaama (goonga karallaagal)',
     accSignToTextHonestyBody:
-      'Karallaagal hannde ngal waawaa tawo annditude LSF walla ɗemɗe maandeeji Afrik tawa juumataa. PULAAR saliima waɗde firo fenaande, omo hebla tan kamera ngam karallaagal hoolningal garoowal.',
+      'Karallaagal hannde ngal waawaa tawo annditude LSF walla ɗemɗe maandeeji Afrik tawa juumataa. Pulaagu saliima waɗde firo fenaande, omo hebla tan kamera ngam karallaagal hoolningal garoowal.',
     accCameraTestBtn: 'Ƴeewto kamera',
     accCameraStopBtn: 'Ñif kamera',
     accAacTitle: 'Jokkondiral yaawngal (waasɓe haalde)',
@@ -1480,7 +1480,7 @@ const CORE_UI_STRINGS: Record<'fr' | 'ff', UIStringsMap> = {
     favClearAll: 'Momtu fof',
     visionTitle: 'Annditgol natal e Pulaar',
     visionSubtitle:
-      'Suɓo natal e galleeri telefon maa walla nanngu natal e kamera : PULAAR ina ƴeewtoo ɗum e koye mum e Pulaar e Farayse.',
+      'Suɓo natal e galleeri telefon maa walla nanngu natal e kamera : Pulaagu ina ƴeewtoo ɗum e koye mum e Pulaar e Farayse.',
     visionPickGalleryBtn: 'Prendre une photo',
     visionPickGalleryDesc: 'Suɓo natal e galleeri telefon maa (galerie)',
     visionOpenCameraBtn: 'Ouvrir la caméra',

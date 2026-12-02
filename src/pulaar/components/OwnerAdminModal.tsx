@@ -547,7 +547,7 @@ export const OwnerAdminModal: React.FC<OwnerAdminModalProps> = ({
       setNewNotes('');
       setFeedback({
         type: 'success',
-        text: 'Connaissance validée ajoutée au corpus PULAAR et active dans les réponses IA.',
+        text: 'Connaissance validée ajoutée au corpus Pulaagu et active dans les réponses IA.',
       });
       onCorpusChanged?.();
     } catch (err) {
@@ -607,7 +607,7 @@ export const OwnerAdminModal: React.FC<OwnerAdminModalProps> = ({
     <div
       role="dialog"
       aria-modal="true"
-      aria-label="Espace Propriétaire & Administrateur PULAAR"
+      aria-label="Espace Propriétaire & Administrateur Pulaagu"
       className="fixed inset-0 z-[80] flex items-center justify-center p-3 sm:p-5 bg-black/60 backdrop-blur-xs"
     >
       <div className="w-full max-w-3xl max-h-[90dvh] flex flex-col rounded-2xl overflow-hidden bg-[#FAF7F0] dark:bg-[#0B1713] border border-[#D4B059]/45 shadow-2xl">
@@ -619,7 +619,7 @@ export const OwnerAdminModal: React.FC<OwnerAdminModalProps> = ({
             </div>
             <div className="min-w-0">
               <h2 className="font-display text-base sm:text-lg font-semibold text-[#FAF7F0] truncate">
-                Espace Propriétaire — PULAAR
+                Espace Propriétaire — Pulaagu
               </h2>
               <p className="text-[11px] text-[#EED285]/90 truncate">
                 {adminToken && ownerEmail
@@ -770,7 +770,7 @@ export const OwnerAdminModal: React.FC<OwnerAdminModalProps> = ({
                       icon: <Flag className="w-3.5 h-3.5" />,
                     },
                     { id: 'settings', label: 'IA & Offres', icon: <Sliders className="w-3.5 h-3.5" /> },
-                    { id: 'knowledge', label: 'Enrichir PULAAR', icon: <BookOpen className="w-3.5 h-3.5" /> },
+                    { id: 'knowledge', label: 'Enrichir Pulaagu', icon: <BookOpen className="w-3.5 h-3.5" /> },
                   ] as const
                 ).map((tab) => (
                   <button
@@ -821,7 +821,7 @@ export const OwnerAdminModal: React.FC<OwnerAdminModalProps> = ({
                 <div className="flex items-center gap-2.5 text-xs">
                   <Crown className="w-4 h-4 text-[#EED285] shrink-0" />
                   <span>
-                    <strong className="text-[#EED285]">Accès Propriétaire illimité actif</strong> : toutes les fonctionnalités de l’Accès Intégral Illimité PULAAR sont débloquées gratuitement sans limite quotidienne de 20 minutes.
+                    <strong className="text-[#EED285]">Accès Propriétaire illimité actif</strong> : toutes les fonctionnalités de l’Accès Intégral Illimité Pulaagu sont débloquées gratuitement sans limite quotidienne de 20 minutes.
                   </span>
                 </div>
               </div>
@@ -1167,7 +1167,7 @@ export const OwnerAdminModal: React.FC<OwnerAdminModalProps> = ({
 
                     <div className="space-y-1">
                       <label className="block text-xs font-semibold text-[#0D3B2E] dark:text-[#F3EFE6]">
-                        Directives linguistiques & culturelles complémentaires (appliquées en direct à PULAAR)
+                        Directives linguistiques & culturelles complémentaires (appliquées en direct à Pulaagu)
                       </label>
                       <textarea
                         rows={3}

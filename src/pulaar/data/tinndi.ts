@@ -247,12 +247,12 @@ export const TINNDI_STORIES: TinndiStory[] = [
     titleFr: 'La vérité peut marcher lentement, mais elle arrive toujours',
     titleEn: 'Truth May Walk Slowly, Yet It Always Arrives',
     summary: {
-      fr: 'La parole juste vaut mieux que la précipitation : un enseignement ancien qui inspire aussi l’engagement d’honnêteté de PULAAR.',
+      fr: 'La parole juste vaut mieux que la précipitation : un enseignement ancien qui inspire aussi l’engagement d’honnêteté de Pulaagu.',
       ff: 'Konngol goonga ina ɓuri jaawgol fenaande : wasiya maamiraaɓe men gila ko ɓooyi.',
-      en: 'Honest speech outlasts haste—an ancestral lesson that also guides PULAAR’s commitment never to invent a word.',
-      ar: 'الكلمة الصادقة تدوم أكثر من العجلة؛ حكمة قديمة تلهم أيضًا التزام PULAAR بعدم اختلاق أي كلمة.',
-      zh: '真诚之言胜过仓促之辞：古老的先辈教诲，也呼应着 PULAAR 绝不编造词汇的承诺。',
-      ru: 'Правдивое слово долговечнее спешки: древнее наставление предков, отражающее принцип честности PULAAR.',
+      en: 'Honest speech outlasts haste—an ancestral lesson that also guides Pulaagu’s commitment never to invent a word.',
+      ar: 'الكلمة الصادقة تدوم أكثر من العجلة؛ حكمة قديمة تلهم أيضًا التزام Pulaagu بعدم اختلاق أي كلمة.',
+      zh: '真诚之言胜过仓促之辞：古老的先辈教诲，也呼应着 Pulaagu 绝不编造词汇的承诺。',
+      ru: 'Правдивое слово долговечнее спешки: древнее наставление предков, отражающее принцип честности Pulaagu.',
     },
     scenes: [
       {
@@ -298,6 +298,6 @@ export const TINNDI_STORIES: TinndiStory[] = [
     transmissionNoteFr:
       'Reflet vivant de l’éthique de parole (*goonga*) chère aux anciens et au cœur de notre charte linguistique.',
     transmissionNoteEn:
-      'A living reflection of the ethic of truthful speech (goonga) cherished by elders and central to PULAAR.',
+      'A living reflection of the ethic of truthful speech (goonga) cherished by elders and central to Pulaagu.',
   },
 ];

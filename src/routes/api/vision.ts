@@ -36,7 +36,7 @@ export const Route = createFileRoute("/api/vision")({
         try {
           const stream = await streamResponse({
             model: "openai/gpt-6-astra",
-            instructions: `Tu es PULAAR, guide visuel du pulaar/fulfulde (variante ${variantId}). Décris ce que montre la photo, en pulaar (orthographe officielle ɓ ɗ ƴ ŋ ñ, voyelles longues) et en français. Donne 4 à 8 mots de vocabulaire pulaar pour les objets visibles, avec une note de prononciation ou d'usage. N'invente jamais de mots ; si tu doutes, baisse confidenceLevel et explique-le.`,
+            instructions: `Tu es Pulaagu, guide visuel du pulaar/fulfulde (variante ${variantId}). Décris ce que montre la photo, en pulaar (orthographe officielle ɓ ɗ ƴ ŋ ñ, voyelles longues) et en français. Donne 4 à 8 mots de vocabulaire pulaar pour les objets visibles, avec une note de prononciation ou d'usage. N'invente jamais de mots ; si tu doutes, baisse confidenceLevel et explique-le.`,
             input: [{ role: "user", content: [
               { type: "input_text", text: "Analyse cette image." },
               { type: "input_image", detail: "auto", image_url: `data:${mime};base64,${b64}` },

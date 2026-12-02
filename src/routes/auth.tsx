@@ -10,7 +10,7 @@ import { supabase } from '@/integrations/supabase/client';
 import { lovable } from '@/integrations/lovable';
 
 export const Route = createFileRoute('/auth')({
-  head:()=>({meta:[{title:'Mon compte — PULAAR'},{name:'description',content:'Connexion et inscription PULAAR pour retrouver votre essai et votre abonnement.'},{property:'og:title',content:'Mon compte — PULAAR'},{property:'og:description',content:'Retrouvez votre accès personnel à PULAAR.'},{property:'og:type',content:'website'},{name:'twitter:card',content:'summary_large_image'}]}),
+  head:()=>({meta:[{title:'Mon compte — Pulaagu'},{name:'description',content:'Connexion et inscription Pulaagu pour retrouver votre essai et votre abonnement.'},{property:'og:title',content:'Mon compte — Pulaagu'},{property:'og:description',content:'Retrouvez votre accès personnel à Pulaagu.'},{property:'og:type',content:'website'},{name:'twitter:card',content:'summary_large_image'}]}),
   component:Auth,
 });
 function Auth(){
@@ -48,9 +48,9 @@ function Auth(){
     if(result.error){setMessage('Connexion indisponible. Réessayez.');setBusy(false);}else if(!result.redirected)await navigate({to:'/'});
   };
   return <main className="account-entry min-h-dvh px-5 py-10 flex items-center justify-center"><section className="w-full max-w-md space-y-6">
-    <Link to="/" className="text-sm text-muted-foreground">← Accueil PULAAR</Link>
-    <img src="/icon-192.png" width="80" height="80" alt="PULAAR" className="mx-auto" />
-    <h1 className="font-display founder-gold text-3xl text-center">{mode==='signup'?'Créer mon compte':mode==='forgot'?'Récupérer mon accès':'Mon compte PULAAR'}</h1>
+    <Link to="/" className="text-sm text-muted-foreground">← Accueil Pulaagu</Link>
+    <img src="/icon-192.png" width="80" height="80" alt="Pulaagu" className="mx-auto" />
+    <h1 className="font-display founder-gold text-3xl text-center">{mode==='signup'?'Créer mon compte':mode==='forgot'?'Récupérer mon accès':'Mon compte Pulaagu'}</h1>
     <form onSubmit={e=>void submit(e)} className="space-y-4">
       {(mode==='signup'||signedIn)&&<>
         <label className="block space-y-2"><span>Prénom</span><Input required maxLength={80} autoComplete="given-name" value={firstName} onChange={e=>setFirstName(e.target.value)}/></label>

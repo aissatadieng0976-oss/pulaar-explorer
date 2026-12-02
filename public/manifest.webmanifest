@@ -1,0 +1,42 @@
+{
+  "id": "/",
+  "name": "Pulaagu — Langue, Apprentissage & Patrimoine",
+  "short_name": "Pulaagu",
+  "description": "Application dédiée à la langue, à l'histoire et au patrimoine pulaar : discussion, traduction, voix, apprentissage et culture peule.",
+  "lang": "fr",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": [
+    "standalone",
+    "minimal-ui"
+  ],
+  "orientation": "portrait-primary",
+  "categories": [
+    "education",
+    "books",
+    "reference"
+  ],
+  "theme_color": "#071F17",
+  "background_color": "#071F17",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-maskable-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

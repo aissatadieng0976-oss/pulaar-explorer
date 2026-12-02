@@ -65,7 +65,7 @@ export const AccessibilityHubWorkspace: React.FC<
           <div className="space-y-1.5 max-w-2xl">
             <p className="text-xs font-semibold uppercase tracking-[0.12em] text-[#E5C675]">
               {isFf
-                ? 'Newaare & Teelte · PULAAR'
+                ? 'Newaare & Teelte · Pulaagu'
                 : 'Accessibilité & Confort universel'}
             </p>
             <h1 className="font-display text-2xl sm:text-3xl font-bold text-[#FAF5EA] tracking-tight">
@@ -189,7 +189,7 @@ export const AccessibilityHubWorkspace: React.FC<
             <div className="flex flex-wrap items-center gap-2">
               <span className="inline-flex items-center gap-1.5 text-xs text-[#FAF5EA]/85">
                 <Headphones className="w-3.5 h-3.5 text-[#E5C675]" aria-hidden="true" />
-                <span>{isFf ? 'Daande PULAAR :' : isFr ? 'Voix PULAAR :' : 'PULAAR Voice:'}</span>
+                <span>{isFf ? 'Daande Pulaagu :' : isFr ? 'Voix Pulaagu :' : 'Pulaagu Voice:'}</span>
               </span>
                 <span className="inline-flex items-center px-3 py-1.5 rounded-xl bg-[#EED285] text-[#06261C] text-xs font-semibold min-h-[34px] whitespace-nowrap">
                   {isFf
@@ -225,7 +225,7 @@ export const AccessibilityHubWorkspace: React.FC<
 
       {/* Rubrique « À propos » — Signature officielle */}
       <section
-        aria-label={isFf ? 'Baɗte PULAAR' : 'À propos de PULAAR'}
+        aria-label={isFf ? 'Baɗte Pulaagu' : 'À propos de Pulaagu'}
         className="max-w-5xl mx-auto px-4 sm:px-6 pt-6"
       >
         <CreatorSignatureCard variant="about" />
