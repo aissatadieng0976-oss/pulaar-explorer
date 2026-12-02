@@ -58,3 +58,5 @@
 - [ ] Publier.
 
 - [x] Minuteur d’essai masqué (seul « Essai terminé · S’abonner » apparaît à la fin)
+- [ ] Page admin : abonnements, bannis, crédits (avant publication)
+- [x] Accès mondial : aucun blocage par pays

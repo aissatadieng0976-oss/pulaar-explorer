@@ -158,12 +158,54 @@ export type Database = {
         }
         Relationships: []
       }
+      user_roles: {
+        Row: {
+          id: string
+          role: Database["public"]["Enums"]["app_role"]
+          user_id: string
+        }
+        ComputedFields: never
+        Insert: {
+          id?: string
+          role: Database["public"]["Enums"]["app_role"]
+          user_id: string
+        }
+        Update: {
+          id?: string
+          role?: Database["public"]["Enums"]["app_role"]
+          user_id?: string
+        }
+        Relationships: []
+      }
     }
     Views: {
       [_ in never]: never
     }
     Functions: {
       add_screen_seconds: { Args: { added: number }; Returns: undefined }
+      admin_ban_account: {
+        Args: { reason: string; target: string }
+        Returns: undefined
+      }
+      admin_grant_days: {
+        Args: { days: number; target: string }
+        Returns: string
+      }
+      admin_list_accounts: {
+        Args: Record<PropertyKey, never>
+        Returns: {
+          ban_reason: string
+          banned_at: string
+          created_at: string
+          email: string
+          first_name: string
+          last_name: string
+          paid_until: string
+          subscription_status: string
+          trial_ends_at: string
+          user_id: string
+        }[]
+      }
       change_parental_pin: {
         Args: { daily_minutes?: number; new_pin: string; old_pin: string }
         Returns: boolean
@@ -204,6 +246,13 @@ export type Database = {
           used_seconds: number
         }[]
       }
+      has_role: {
+        Args: {
+          _role: Database["public"]["Enums"]["app_role"]
+          _user_id: string
+        }
+        Returns: boolean
+      }
       permanently_ban_account: { Args: { reason: string }; Returns: undefined }
       register_pulaar_profile: {
         Args: {
@@ -217,7 +266,7 @@ export type Database = {
       verify_parental_pin: { Args: { pin: string }; Returns: boolean }
     }
     Enums: {
-      [_ in never]: never
+      app_role: "admin" | "moderator" | "user"
     }
     CompositeTypes: {
       [_ in never]: never
@@ -344,6 +393,8 @@ export type CompositeTypes<
 
 export const Constants = {
   public: {
-    Enums: {},
+    Enums: {
+      app_role: ["admin", "moderator", "user"],
+    },
   },
 } as const
