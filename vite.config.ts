@@ -9,33 +9,7 @@
 // You can pass additional config via defineConfig({ vite: { ... }, etc... }) if needed.
 import { defineConfig } from "@lovable.dev/vite-tanstack-config";
 
-import { VitePWA } from "vite-plugin-pwa";
-
-import { liveVoiceDev } from "./live-vite-plugin";
-
 export default defineConfig({
-  vite: {
-    plugins: [
-      liveVoiceDev(),
-      // Service Worker généré (/sw.js) ; public/manifest.webmanifest reste la source du manifeste.
-      VitePWA({
-        registerType: "autoUpdate",
-        injectRegister: null,
-        manifest: false,
-        filename: "sw.js",
-        outDir: "dist/client",
-        devOptions: { enabled: false },
-        workbox: {
-          navigateFallback: null,
-          globPatterns: ["**/*.{js,css,woff2}"],
-          runtimeCaching: [
-            { urlPattern: ({ request, url }) => request.mode === "navigate" && !url.pathname.startsWith("/~oauth"), handler: "NetworkFirst" },
-            { urlPattern: ({ sameOrigin, url }) => sameOrigin && url.pathname.startsWith("/assets/"), handler: "CacheFirst", options: { cacheName: "pulaar-assets" } },
-          ],
-        },
-      }),
-    ],
-  },
   tanstackStart: {
     // Redirect TanStack Start's bundled server entry to src/server.ts (our SSR error wrapper).
     // nitro/vite builds from this

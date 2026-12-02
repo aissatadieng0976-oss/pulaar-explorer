@@ -1,0 +1,6860 @@
+[
+  {
+    "cca2": "AF",
+    "cca3": "AFG",
+    "nameFr": "Afghanistan",
+    "nameOfficialFr": "République islamique d'Afghanistan",
+    "nameEn": "Afghanistan",
+    "nameNative": "افغانستان",
+    "namePulaar": null,
+    "capitalFr": "Kabul",
+    "capitalEn": "Kabul",
+    "continent": "Asie",
+    "subregionFr": "Southern Asia",
+    "population": null,
+    "areaKm2": 652230,
+    "currencies": [
+      {
+        "code": "AFN",
+        "name": "Afghan afghani",
+        "symbol": "؋"
+      }
+    ],
+    "languages": [
+      "Dari",
+      "Pashto",
+      "Turkmen"
+    ],
+    "flagEmoji": "🇦🇫",
+    "flagPngUrl": "https://flagcdn.com/w640/af.png",
+    "flagSvgUrl": "https://flagcdn.com/af.svg",
+    "wikiTitleFr": "Afghanistan",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      33,
+      65
+    ]
+  },
+  {
+    "cca2": "ZA",
+    "cca3": "ZAF",
+    "nameFr": "Afrique du Sud",
+    "nameOfficialFr": "République d'Afrique du Sud",
+    "nameEn": "South Africa",
+    "nameNative": "South Africa",
+    "namePulaar": null,
+    "capitalFr": "Pretoria, Bloemfontein, Cape Town",
+    "capitalEn": "Pretoria, Bloemfontein, Cape Town",
+    "continent": "Afrique",
+    "subregionFr": "Afrique australe",
+    "population": null,
+    "areaKm2": 1221037,
+    "currencies": [
+      {
+        "code": "ZAR",
+        "name": "South African rand",
+        "symbol": "R"
+      }
+    ],
+    "languages": [
+      "Afrikaans",
+      "English",
+      "Southern Ndebele",
+      "Northern Sotho",
+      "Southern Sotho",
+      "Swazi",
+      "Tswana",
+      "Tsonga",
+      "Venda",
+      "Xhosa",
+      "Zulu"
+    ],
+    "flagEmoji": "🇿🇦",
+    "flagPngUrl": "https://flagcdn.com/w640/za.png",
+    "flagSvgUrl": "https://flagcdn.com/za.svg",
+    "wikiTitleFr": "Afrique du Sud",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      -29,
+      24
+    ]
+  },
+  {
+    "cca2": "AL",
+    "cca3": "ALB",
+    "nameFr": "Albanie",
+    "nameOfficialFr": "République d'Albanie",
+    "nameEn": "Albania",
+    "nameNative": "Shqipëria",
+    "namePulaar": null,
+    "capitalFr": "Tirana",
+    "capitalEn": "Tirana",
+    "continent": "Europe",
+    "subregionFr": "Southeast Europe",
+    "population": null,
+    "areaKm2": 28748,
+    "currencies": [
+      {
+        "code": "ALL",
+        "name": "Albanian lek",
+        "symbol": "L"
+      }
+    ],
+    "languages": [
+      "Albanian"
+    ],
+    "flagEmoji": "🇦🇱",
+    "flagPngUrl": "https://flagcdn.com/w640/al.png",
+    "flagSvgUrl": "https://flagcdn.com/al.svg",
+    "wikiTitleFr": "Albanie",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      41,
+      20
+    ]
+  },
+  {
+    "cca2": "DZ",
+    "cca3": "DZA",
+    "nameFr": "Algérie",
+    "nameOfficialFr": "République démocratique et populaire d'Algérie",
+    "nameEn": "Algeria",
+    "nameNative": "الجزائر",
+    "namePulaar": null,
+    "capitalFr": "Algiers",
+    "capitalEn": "Algiers",
+    "continent": "Afrique",
+    "subregionFr": "Afrique du Nord",
+    "population": null,
+    "areaKm2": 2381741,
+    "currencies": [
+      {
+        "code": "DZD",
+        "name": "Algerian dinar",
+        "symbol": "د.ج"
+      }
+    ],
+    "languages": [
+      "Arabic"
+    ],
+    "flagEmoji": "🇩🇿",
+    "flagPngUrl": "https://flagcdn.com/w640/dz.png",
+    "flagSvgUrl": "https://flagcdn.com/dz.svg",
+    "wikiTitleFr": "Algérie",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      28,
+      3
+    ]
+  },
+  {
+    "cca2": "DE",
+    "cca3": "DEU",
+    "nameFr": "Allemagne",
+    "nameOfficialFr": "République fédérale d'Allemagne",
+    "nameEn": "Germany",
+    "nameNative": "Deutschland",
+    "namePulaar": null,
+    "capitalFr": "Berlin",
+    "capitalEn": "Berlin",
+    "continent": "Europe",
+    "subregionFr": "Western Europe",
+    "population": null,
+    "areaKm2": 357114,
+    "currencies": [
+      {
+        "code": "EUR",
+        "name": "Euro",
+        "symbol": "€"
+      }
+    ],
+    "languages": [
+      "German"
+    ],
+    "flagEmoji": "🇩🇪",
+    "flagPngUrl": "https://flagcdn.com/w640/de.png",
+    "flagSvgUrl": "https://flagcdn.com/de.svg",
+    "wikiTitleFr": "Allemagne",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      51,
+      9
+    ]
+  },
+  {
+    "cca2": "AD",
+    "cca3": "AND",
+    "nameFr": "Andorre",
+    "nameOfficialFr": "Principauté d'Andorre",
+    "nameEn": "Andorra",
+    "nameNative": "Andorra",
+    "namePulaar": null,
+    "capitalFr": "Andorra la Vella",
+    "capitalEn": "Andorra la Vella",
+    "continent": "Europe",
+    "subregionFr": "Southern Europe",
+    "population": null,
+    "areaKm2": 468,
+    "currencies": [
+      {
+        "code": "EUR",
+        "name": "Euro",
+        "symbol": "€"
+      }
+    ],
+    "languages": [
+      "Catalan"
+    ],
+    "flagEmoji": "🇦🇩",
+    "flagPngUrl": "https://flagcdn.com/w640/ad.png",
+    "flagSvgUrl": "https://flagcdn.com/ad.svg",
+    "wikiTitleFr": "Andorre",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      42.5,
+      1.5
+    ]
+  },
+  {
+    "cca2": "AO",
+    "cca3": "AGO",
+    "nameFr": "Angola",
+    "nameOfficialFr": "République d'Angola",
+    "nameEn": "Angola",
+    "nameNative": "Angola",
+    "namePulaar": null,
+    "capitalFr": "Luanda",
+    "capitalEn": "Luanda",
+    "continent": "Afrique",
+    "subregionFr": "Afrique centrale",
+    "population": null,
+    "areaKm2": 1246700,
+    "currencies": [
+      {
+        "code": "AOA",
+        "name": "Angolan kwanza",
+        "symbol": "Kz"
+      }
+    ],
+    "languages": [
+      "Portuguese"
+    ],
+    "flagEmoji": "🇦🇴",
+    "flagPngUrl": "https://flagcdn.com/w640/ao.png",
+    "flagSvgUrl": "https://flagcdn.com/ao.svg",
+    "wikiTitleFr": "Angola",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      -12.5,
+      18.5
+    ]
+  },
+  {
+    "cca2": "AG",
+    "cca3": "ATG",
+    "nameFr": "Antigua-et-Barbuda",
+    "nameOfficialFr": "Antigua -et-Barbuda",
+    "nameEn": "Antigua and Barbuda",
+    "nameNative": "Antigua and Barbuda",
+    "namePulaar": null,
+    "capitalFr": "Saint John's",
+    "capitalEn": "Saint John's",
+    "continent": "Amériques",
+    "subregionFr": "Caraïbes",
+    "population": null,
+    "areaKm2": 442,
+    "currencies": [
+      {
+        "code": "XCD",
+        "name": "Eastern Caribbean dollar",
+        "symbol": "$"
+      }
+    ],
+    "languages": [
+      "English"
+    ],
+    "flagEmoji": "🇦🇬",
+    "flagPngUrl": "https://flagcdn.com/w640/ag.png",
+    "flagSvgUrl": "https://flagcdn.com/ag.svg",
+    "wikiTitleFr": "Antigua-et-Barbuda",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      17.05,
+      -61.8
+    ]
+  },
+  {
+    "cca2": "SA",
+    "cca3": "SAU",
+    "nameFr": "Arabie Saoudite",
+    "nameOfficialFr": "Royaume d'Arabie Saoudite",
+    "nameEn": "Saudi Arabia",
+    "nameNative": "السعودية",
+    "namePulaar": null,
+    "capitalFr": "Riyadh",
+    "capitalEn": "Riyadh",
+    "continent": "Asie",
+    "subregionFr": "Western Asia",
+    "population": null,
+    "areaKm2": 2149690,
+    "currencies": [
+      {
+        "code": "SAR",
+        "name": "Saudi riyal",
+        "symbol": "ر.س"
+      }
+    ],
+    "languages": [
+      "Arabic"
+    ],
+    "flagEmoji": "🇸🇦",
+    "flagPngUrl": "https://flagcdn.com/w640/sa.png",
+    "flagSvgUrl": "https://flagcdn.com/sa.svg",
+    "wikiTitleFr": "Arabie Saoudite",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      25,
+      45
+    ]
+  },
+  {
+    "cca2": "AR",
+    "cca3": "ARG",
+    "nameFr": "Argentine",
+    "nameOfficialFr": "République argentine",
+    "nameEn": "Argentina",
+    "nameNative": "Argentina",
+    "namePulaar": null,
+    "capitalFr": "Buenos Aires",
+    "capitalEn": "Buenos Aires",
+    "continent": "Amériques",
+    "subregionFr": "Amérique du Sud",
+    "population": null,
+    "areaKm2": 2780400,
+    "currencies": [
+      {
+        "code": "ARS",
+        "name": "Argentine peso",
+        "symbol": "$"
+      }
+    ],
+    "languages": [
+      "Guaraní",
+      "Spanish"
+    ],
+    "flagEmoji": "🇦🇷",
+    "flagPngUrl": "https://flagcdn.com/w640/ar.png",
+    "flagSvgUrl": "https://flagcdn.com/ar.svg",
+    "wikiTitleFr": "Argentine",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      -34,
+      -64
+    ]
+  },
+  {
+    "cca2": "AM",
+    "cca3": "ARM",
+    "nameFr": "Arménie",
+    "nameOfficialFr": "République d'Arménie",
+    "nameEn": "Armenia",
+    "nameNative": "Հայաստան",
+    "namePulaar": null,
+    "capitalFr": "Yerevan",
+    "capitalEn": "Yerevan",
+    "continent": "Asie",
+    "subregionFr": "Western Asia",
+    "population": null,
+    "areaKm2": 29743,
+    "currencies": [
+      {
+        "code": "AMD",
+        "name": "Armenian dram",
+        "symbol": "֏"
+      }
+    ],
+    "languages": [
+      "Armenian"
+    ],
+    "flagEmoji": "🇦🇲",
+    "flagPngUrl": "https://flagcdn.com/w640/am.png",
+    "flagSvgUrl": "https://flagcdn.com/am.svg",
+    "wikiTitleFr": "Arménie",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      40,
+      45
+    ]
+  },
+  {
+    "cca2": "AU",
+    "cca3": "AUS",
+    "nameFr": "Australie",
+    "nameOfficialFr": "Australie",
+    "nameEn": "Australia",
+    "nameNative": "Australia",
+    "namePulaar": null,
+    "capitalFr": "Canberra",
+    "capitalEn": "Canberra",
+    "continent": "Océanie",
+    "subregionFr": "Australia and New Zealand",
+    "population": null,
+    "areaKm2": 7692024,
+    "currencies": [
+      {
+        "code": "AUD",
+        "name": "Australian dollar",
+        "symbol": "$"
+      }
+    ],
+    "languages": [
+      "English"
+    ],
+    "flagEmoji": "🇦🇺",
+    "flagPngUrl": "https://flagcdn.com/w640/au.png",
+    "flagSvgUrl": "https://flagcdn.com/au.svg",
+    "wikiTitleFr": "Australie",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      -27,
+      133
+    ]
+  },
+  {
+    "cca2": "AT",
+    "cca3": "AUT",
+    "nameFr": "Autriche",
+    "nameOfficialFr": "République d'Autriche",
+    "nameEn": "Austria",
+    "nameNative": "Österreich",
+    "namePulaar": null,
+    "capitalFr": "Vienna",
+    "capitalEn": "Vienna",
+    "continent": "Europe",
+    "subregionFr": "Central Europe",
+    "population": null,
+    "areaKm2": 83871,
+    "currencies": [
+      {
+        "code": "EUR",
+        "name": "Euro",
+        "symbol": "€"
+      }
+    ],
+    "languages": [
+      "Austro-Bavarian German"
+    ],
+    "flagEmoji": "🇦🇹",
+    "flagPngUrl": "https://flagcdn.com/w640/at.png",
+    "flagSvgUrl": "https://flagcdn.com/at.svg",
+    "wikiTitleFr": "Autriche",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      47.33333333,
+      13.33333333
+    ]
+  },
+  {
+    "cca2": "AZ",
+    "cca3": "AZE",
+    "nameFr": "Azerbaïdjan",
+    "nameOfficialFr": "République d'Azerbaïdjan",
+    "nameEn": "Azerbaijan",
+    "nameNative": "Azərbaycan",
+    "namePulaar": null,
+    "capitalFr": "Baku",
+    "capitalEn": "Baku",
+    "continent": "Asie",
+    "subregionFr": "Western Asia",
+    "population": null,
+    "areaKm2": 86600,
+    "currencies": [
+      {
+        "code": "AZN",
+        "name": "Azerbaijani manat",
+        "symbol": "₼"
+      }
+    ],
+    "languages": [
+      "Azerbaijani",
+      "Russian"
+    ],
+    "flagEmoji": "🇦🇿",
+    "flagPngUrl": "https://flagcdn.com/w640/az.png",
+    "flagSvgUrl": "https://flagcdn.com/az.svg",
+    "wikiTitleFr": "Azerbaïdjan",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      40.5,
+      47.5
+    ]
+  },
+  {
+    "cca2": "BS",
+    "cca3": "BHS",
+    "nameFr": "Bahamas",
+    "nameOfficialFr": "Commonwealth des Bahamas",
+    "nameEn": "Bahamas",
+    "nameNative": "Bahamas",
+    "namePulaar": null,
+    "capitalFr": "Nassau",
+    "capitalEn": "Nassau",
+    "continent": "Amériques",
+    "subregionFr": "Caraïbes",
+    "population": null,
+    "areaKm2": 13943,
+    "currencies": [
+      {
+        "code": "BSD",
+        "name": "Bahamian dollar",
+        "symbol": "$"
+      },
+      {
+        "code": "USD",
+        "name": "United States dollar",
+        "symbol": "$"
+      }
+    ],
+    "languages": [
+      "English"
+    ],
+    "flagEmoji": "🇧🇸",
+    "flagPngUrl": "https://flagcdn.com/w640/bs.png",
+    "flagSvgUrl": "https://flagcdn.com/bs.svg",
+    "wikiTitleFr": "Bahamas",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      24.25,
+      -76
+    ]
+  },
+  {
+    "cca2": "BH",
+    "cca3": "BHR",
+    "nameFr": "Bahreïn",
+    "nameOfficialFr": "Royaume de Bahreïn",
+    "nameEn": "Bahrain",
+    "nameNative": "البحرين",
+    "namePulaar": null,
+    "capitalFr": "Manama",
+    "capitalEn": "Manama",
+    "continent": "Asie",
+    "subregionFr": "Western Asia",
+    "population": null,
+    "areaKm2": 765,
+    "currencies": [
+      {
+        "code": "BHD",
+        "name": "Bahraini dinar",
+        "symbol": ".د.ب"
+      }
+    ],
+    "languages": [
+      "Arabic"
+    ],
+    "flagEmoji": "🇧🇭",
+    "flagPngUrl": "https://flagcdn.com/w640/bh.png",
+    "flagSvgUrl": "https://flagcdn.com/bh.svg",
+    "wikiTitleFr": "Bahreïn",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      26,
+      50.55
+    ]
+  },
+  {
+    "cca2": "BD",
+    "cca3": "BGD",
+    "nameFr": "Bangladesh",
+    "nameOfficialFr": "La République populaire du Bangladesh",
+    "nameEn": "Bangladesh",
+    "nameNative": "বাংলাদেশ",
+    "namePulaar": null,
+    "capitalFr": "Dhaka",
+    "capitalEn": "Dhaka",
+    "continent": "Asie",
+    "subregionFr": "Southern Asia",
+    "population": null,
+    "areaKm2": 147570,
+    "currencies": [
+      {
+        "code": "BDT",
+        "name": "Bangladeshi taka",
+        "symbol": "৳"
+      }
+    ],
+    "languages": [
+      "Bengali"
+    ],
+    "flagEmoji": "🇧🇩",
+    "flagPngUrl": "https://flagcdn.com/w640/bd.png",
+    "flagSvgUrl": "https://flagcdn.com/bd.svg",
+    "wikiTitleFr": "Bangladesh",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      24,
+      90
+    ]
+  },
+  {
+    "cca2": "BB",
+    "cca3": "BRB",
+    "nameFr": "Barbade",
+    "nameOfficialFr": "Barbade",
+    "nameEn": "Barbados",
+    "nameNative": "Barbados",
+    "namePulaar": null,
+    "capitalFr": "Bridgetown",
+    "capitalEn": "Bridgetown",
+    "continent": "Amériques",
+    "subregionFr": "Caraïbes",
+    "population": null,
+    "areaKm2": 430,
+    "currencies": [
+      {
+        "code": "BBD",
+        "name": "Barbadian dollar",
+        "symbol": "$"
+      }
+    ],
+    "languages": [
+      "English"
+    ],
+    "flagEmoji": "🇧🇧",
+    "flagPngUrl": "https://flagcdn.com/w640/bb.png",
+    "flagSvgUrl": "https://flagcdn.com/bb.svg",
+    "wikiTitleFr": "Barbade",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      13.16666666,
+      -59.53333333
+    ]
+  },
+  {
+    "cca2": "BE",
+    "cca3": "BEL",
+    "nameFr": "Belgique",
+    "nameOfficialFr": "Royaume de Belgique",
+    "nameEn": "Belgium",
+    "nameNative": "Belgien",
+    "namePulaar": null,
+    "capitalFr": "Brussels",
+    "capitalEn": "Brussels",
+    "continent": "Europe",
+    "subregionFr": "Western Europe",
+    "population": null,
+    "areaKm2": 30528,
+    "currencies": [
+      {
+        "code": "EUR",
+        "name": "Euro",
+        "symbol": "€"
+      }
+    ],
+    "languages": [
+      "German",
+      "French",
+      "Dutch"
+    ],
+    "flagEmoji": "🇧🇪",
+    "flagPngUrl": "https://flagcdn.com/w640/be.png",
+    "flagSvgUrl": "https://flagcdn.com/be.svg",
+    "wikiTitleFr": "Belgique",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      50.83333333,
+      4
+    ]
+  },
+  {
+    "cca2": "BZ",
+    "cca3": "BLZ",
+    "nameFr": "Belize",
+    "nameOfficialFr": "Belize",
+    "nameEn": "Belize",
+    "nameNative": "Belize",
+    "namePulaar": null,
+    "capitalFr": "Belmopan",
+    "capitalEn": "Belmopan",
+    "continent": "Amériques",
+    "subregionFr": "Amérique centrale",
+    "population": null,
+    "areaKm2": 22966,
+    "currencies": [
+      {
+        "code": "BZD",
+        "name": "Belize dollar",
+        "symbol": "$"
+      }
+    ],
+    "languages": [
+      "Belizean Creole",
+      "English",
+      "Spanish"
+    ],
+    "flagEmoji": "🇧🇿",
+    "flagPngUrl": "https://flagcdn.com/w640/bz.png",
+    "flagSvgUrl": "https://flagcdn.com/bz.svg",
+    "wikiTitleFr": "Belize",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      17.25,
+      -88.75
+    ]
+  },
+  {
+    "cca2": "BT",
+    "cca3": "BTN",
+    "nameFr": "Bhoutan",
+    "nameOfficialFr": "Royaume du Bhoutan",
+    "nameEn": "Bhutan",
+    "nameNative": "འབྲུག་ཡུལ་",
+    "namePulaar": null,
+    "capitalFr": "Thimphu",
+    "capitalEn": "Thimphu",
+    "continent": "Asie",
+    "subregionFr": "Southern Asia",
+    "population": null,
+    "areaKm2": 38394,
+    "currencies": [
+      {
+        "code": "BTN",
+        "name": "Bhutanese ngultrum",
+        "symbol": "Nu."
+      },
+      {
+        "code": "INR",
+        "name": "Indian rupee",
+        "symbol": "₹"
+      }
+    ],
+    "languages": [
+      "Dzongkha"
+    ],
+    "flagEmoji": "🇧🇹",
+    "flagPngUrl": "https://flagcdn.com/w640/bt.png",
+    "flagSvgUrl": "https://flagcdn.com/bt.svg",
+    "wikiTitleFr": "Bhoutan",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      27.5,
+      90.5
+    ]
+  },
+  {
+    "cca2": "MM",
+    "cca3": "MMR",
+    "nameFr": "Birmanie",
+    "nameOfficialFr": "République de l'Union du Myanmar",
+    "nameEn": "Myanmar",
+    "nameNative": "မြန်မာ",
+    "namePulaar": null,
+    "capitalFr": "Naypyidaw",
+    "capitalEn": "Naypyidaw",
+    "continent": "Asie",
+    "subregionFr": "South-Eastern Asia",
+    "population": null,
+    "areaKm2": 676578,
+    "currencies": [
+      {
+        "code": "MMK",
+        "name": "Burmese kyat",
+        "symbol": "Ks"
+      }
+    ],
+    "languages": [
+      "Burmese"
+    ],
+    "flagEmoji": "🇲🇲",
+    "flagPngUrl": "https://flagcdn.com/w640/mm.png",
+    "flagSvgUrl": "https://flagcdn.com/mm.svg",
+    "wikiTitleFr": "Birmanie",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      22,
+      98
+    ]
+  },
+  {
+    "cca2": "BY",
+    "cca3": "BLR",
+    "nameFr": "Biélorussie",
+    "nameOfficialFr": "République de Biélorussie",
+    "nameEn": "Belarus",
+    "nameNative": "Белару́сь",
+    "namePulaar": null,
+    "capitalFr": "Minsk",
+    "capitalEn": "Minsk",
+    "continent": "Europe",
+    "subregionFr": "Eastern Europe",
+    "population": null,
+    "areaKm2": 207600,
+    "currencies": [
+      {
+        "code": "BYN",
+        "name": "Belarusian ruble",
+        "symbol": "Br"
+      }
+    ],
+    "languages": [
+      "Belarusian",
+      "Russian"
+    ],
+    "flagEmoji": "🇧🇾",
+    "flagPngUrl": "https://flagcdn.com/w640/by.png",
+    "flagSvgUrl": "https://flagcdn.com/by.svg",
+    "wikiTitleFr": "Biélorussie",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      53,
+      28
+    ]
+  },
+  {
+    "cca2": "BO",
+    "cca3": "BOL",
+    "nameFr": "Bolivie",
+    "nameOfficialFr": "État plurinational de Bolivie",
+    "nameEn": "Bolivia",
+    "nameNative": "Wuliwya",
+    "namePulaar": null,
+    "capitalFr": "Sucre",
+    "capitalEn": "Sucre",
+    "continent": "Amériques",
+    "subregionFr": "Amérique du Sud",
+    "population": null,
+    "areaKm2": 1098581,
+    "currencies": [
+      {
+        "code": "BOB",
+        "name": "Bolivian boliviano",
+        "symbol": "Bs."
+      }
+    ],
+    "languages": [
+      "Aymara",
+      "Guaraní",
+      "Quechua",
+      "Spanish"
+    ],
+    "flagEmoji": "🇧🇴",
+    "flagPngUrl": "https://flagcdn.com/w640/bo.png",
+    "flagSvgUrl": "https://flagcdn.com/bo.svg",
+    "wikiTitleFr": "Bolivie",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      -17,
+      -65
+    ]
+  },
+  {
+    "cca2": "BA",
+    "cca3": "BIH",
+    "nameFr": "Bosnie-Herzégovine",
+    "nameOfficialFr": "Bosnie-et-Herzégovine",
+    "nameEn": "Bosnia and Herzegovina",
+    "nameNative": "Bosna i Hercegovina",
+    "namePulaar": null,
+    "capitalFr": "Sarajevo",
+    "capitalEn": "Sarajevo",
+    "continent": "Europe",
+    "subregionFr": "Southeast Europe",
+    "population": null,
+    "areaKm2": 51209,
+    "currencies": [
+      {
+        "code": "BAM",
+        "name": "Bosnia and Herzegovina convertible mark",
+        "symbol": "KM"
+      }
+    ],
+    "languages": [
+      "Bosnian",
+      "Croatian",
+      "Serbian"
+    ],
+    "flagEmoji": "🇧🇦",
+    "flagPngUrl": "https://flagcdn.com/w640/ba.png",
+    "flagSvgUrl": "https://flagcdn.com/ba.svg",
+    "wikiTitleFr": "Bosnie-Herzégovine",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      44,
+      18
+    ]
+  },
+  {
+    "cca2": "BW",
+    "cca3": "BWA",
+    "nameFr": "Botswana",
+    "nameOfficialFr": "République du Botswana",
+    "nameEn": "Botswana",
+    "nameNative": "Botswana",
+    "namePulaar": null,
+    "capitalFr": "Gaborone",
+    "capitalEn": "Gaborone",
+    "continent": "Afrique",
+    "subregionFr": "Afrique australe",
+    "population": null,
+    "areaKm2": 582000,
+    "currencies": [
+      {
+        "code": "BWP",
+        "name": "Botswana pula",
+        "symbol": "P"
+      }
+    ],
+    "languages": [
+      "English",
+      "Tswana"
+    ],
+    "flagEmoji": "🇧🇼",
+    "flagPngUrl": "https://flagcdn.com/w640/bw.png",
+    "flagSvgUrl": "https://flagcdn.com/bw.svg",
+    "wikiTitleFr": "Botswana",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      -22,
+      24
+    ]
+  },
+  {
+    "cca2": "BN",
+    "cca3": "BRN",
+    "nameFr": "Brunei",
+    "nameOfficialFr": "État de Brunei Darussalam",
+    "nameEn": "Brunei",
+    "nameNative": "Negara Brunei Darussalam",
+    "namePulaar": null,
+    "capitalFr": "Bandar Seri Begawan",
+    "capitalEn": "Bandar Seri Begawan",
+    "continent": "Asie",
+    "subregionFr": "South-Eastern Asia",
+    "population": null,
+    "areaKm2": 5765,
+    "currencies": [
+      {
+        "code": "BND",
+        "name": "Brunei dollar",
+        "symbol": "$"
+      },
+      {
+        "code": "SGD",
+        "name": "Singapore dollar",
+        "symbol": "$"
+      }
+    ],
+    "languages": [
+      "Malay"
+    ],
+    "flagEmoji": "🇧🇳",
+    "flagPngUrl": "https://flagcdn.com/w640/bn.png",
+    "flagSvgUrl": "https://flagcdn.com/bn.svg",
+    "wikiTitleFr": "Brunei",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      4.5,
+      114.66666666
+    ]
+  },
+  {
+    "cca2": "BR",
+    "cca3": "BRA",
+    "nameFr": "Brésil",
+    "nameOfficialFr": "République fédérative du Brésil",
+    "nameEn": "Brazil",
+    "nameNative": "Brasil",
+    "namePulaar": null,
+    "capitalFr": "Brasília",
+    "capitalEn": "Brasília",
+    "continent": "Amériques",
+    "subregionFr": "Amérique du Sud",
+    "population": null,
+    "areaKm2": 8515767,
+    "currencies": [
+      {
+        "code": "BRL",
+        "name": "Brazilian real",
+        "symbol": "R$"
+      }
+    ],
+    "languages": [
+      "Portuguese"
+    ],
+    "flagEmoji": "🇧🇷",
+    "flagPngUrl": "https://flagcdn.com/w640/br.png",
+    "flagSvgUrl": "https://flagcdn.com/br.svg",
+    "wikiTitleFr": "Brésil",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      -10,
+      -55
+    ]
+  },
+  {
+    "cca2": "BG",
+    "cca3": "BGR",
+    "nameFr": "Bulgarie",
+    "nameOfficialFr": "République de Bulgarie",
+    "nameEn": "Bulgaria",
+    "nameNative": "България",
+    "namePulaar": null,
+    "capitalFr": "Sofia",
+    "capitalEn": "Sofia",
+    "continent": "Europe",
+    "subregionFr": "Southeast Europe",
+    "population": null,
+    "areaKm2": 110879,
+    "currencies": [
+      {
+        "code": "EUR",
+        "name": "Euro",
+        "symbol": "€"
+      }
+    ],
+    "languages": [
+      "Bulgarian"
+    ],
+    "flagEmoji": "🇧🇬",
+    "flagPngUrl": "https://flagcdn.com/w640/bg.png",
+    "flagSvgUrl": "https://flagcdn.com/bg.svg",
+    "wikiTitleFr": "Bulgarie",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      43,
+      25
+    ]
+  },
+  {
+    "cca2": "BF",
+    "cca3": "BFA",
+    "nameFr": "Burkina Faso",
+    "nameOfficialFr": "République du Burkina",
+    "nameEn": "Burkina Faso",
+    "nameNative": "Burkina Faso",
+    "namePulaar": null,
+    "capitalFr": "Ouagadougou",
+    "capitalEn": "Ouagadougou",
+    "continent": "Afrique",
+    "subregionFr": "Afrique de l’Ouest",
+    "population": null,
+    "areaKm2": 272967,
+    "currencies": [
+      {
+        "code": "XOF",
+        "name": "West African CFA franc",
+        "symbol": "Fr"
+      }
+    ],
+    "languages": [
+      "French"
+    ],
+    "flagEmoji": "🇧🇫",
+    "flagPngUrl": "https://flagcdn.com/w640/bf.png",
+    "flagSvgUrl": "https://flagcdn.com/bf.svg",
+    "wikiTitleFr": "Burkina Faso",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      13,
+      -2
+    ]
+  },
+  {
+    "cca2": "BI",
+    "cca3": "BDI",
+    "nameFr": "Burundi",
+    "nameOfficialFr": "République du Burundi",
+    "nameEn": "Burundi",
+    "nameNative": "Burundi",
+    "namePulaar": null,
+    "capitalFr": "Gitega",
+    "capitalEn": "Gitega",
+    "continent": "Afrique",
+    "subregionFr": "Afrique de l’Est",
+    "population": null,
+    "areaKm2": 27834,
+    "currencies": [
+      {
+        "code": "BIF",
+        "name": "Burundian franc",
+        "symbol": "Fr"
+      }
+    ],
+    "languages": [
+      "French",
+      "Kirundi"
+    ],
+    "flagEmoji": "🇧🇮",
+    "flagPngUrl": "https://flagcdn.com/w640/bi.png",
+    "flagSvgUrl": "https://flagcdn.com/bi.svg",
+    "wikiTitleFr": "Burundi",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      -3.5,
+      30
+    ]
+  },
+  {
+    "cca2": "BJ",
+    "cca3": "BEN",
+    "nameFr": "Bénin",
+    "nameOfficialFr": "République du Bénin",
+    "nameEn": "Benin",
+    "nameNative": "Bénin",
+    "namePulaar": null,
+    "capitalFr": "Porto-Novo",
+    "capitalEn": "Porto-Novo",
+    "continent": "Afrique",
+    "subregionFr": "Afrique de l’Ouest",
+    "population": null,
+    "areaKm2": 112622,
+    "currencies": [
+      {
+        "code": "XOF",
+        "name": "West African CFA franc",
+        "symbol": "Fr"
+      }
+    ],
+    "languages": [
+      "French"
+    ],
+    "flagEmoji": "🇧🇯",
+    "flagPngUrl": "https://flagcdn.com/w640/bj.png",
+    "flagSvgUrl": "https://flagcdn.com/bj.svg",
+    "wikiTitleFr": "Bénin",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      9.5,
+      2.25
+    ]
+  },
+  {
+    "cca2": "KH",
+    "cca3": "KHM",
+    "nameFr": "Cambodge",
+    "nameOfficialFr": "Royaume du Cambodge",
+    "nameEn": "Cambodia",
+    "nameNative": "Kâmpŭchéa",
+    "namePulaar": null,
+    "capitalFr": "Phnom Penh",
+    "capitalEn": "Phnom Penh",
+    "continent": "Asie",
+    "subregionFr": "South-Eastern Asia",
+    "population": null,
+    "areaKm2": 181035,
+    "currencies": [
+      {
+        "code": "KHR",
+        "name": "Cambodian riel",
+        "symbol": "៛"
+      },
+      {
+        "code": "USD",
+        "name": "United States dollar",
+        "symbol": "$"
+      }
+    ],
+    "languages": [
+      "Khmer"
+    ],
+    "flagEmoji": "🇰🇭",
+    "flagPngUrl": "https://flagcdn.com/w640/kh.png",
+    "flagSvgUrl": "https://flagcdn.com/kh.svg",
+    "wikiTitleFr": "Cambodge",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      13,
+      105
+    ]
+  },
+  {
+    "cca2": "CM",
+    "cca3": "CMR",
+    "nameFr": "Cameroun",
+    "nameOfficialFr": "République du Cameroun",
+    "nameEn": "Cameroon",
+    "nameNative": "Cameroon",
+    "namePulaar": null,
+    "capitalFr": "Yaoundé",
+    "capitalEn": "Yaoundé",
+    "continent": "Afrique",
+    "subregionFr": "Afrique centrale",
+    "population": null,
+    "areaKm2": 475442,
+    "currencies": [
+      {
+        "code": "XAF",
+        "name": "Central African CFA franc",
+        "symbol": "Fr"
+      }
+    ],
+    "languages": [
+      "English",
+      "French"
+    ],
+    "flagEmoji": "🇨🇲",
+    "flagPngUrl": "https://flagcdn.com/w640/cm.png",
+    "flagSvgUrl": "https://flagcdn.com/cm.svg",
+    "wikiTitleFr": "Cameroun",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      6,
+      12
+    ]
+  },
+  {
+    "cca2": "CA",
+    "cca3": "CAN",
+    "nameFr": "Canada",
+    "nameOfficialFr": "Canada",
+    "nameEn": "Canada",
+    "nameNative": "Canada",
+    "namePulaar": null,
+    "capitalFr": "Ottawa",
+    "capitalEn": "Ottawa",
+    "continent": "Amériques",
+    "subregionFr": "Amérique du Nord",
+    "population": null,
+    "areaKm2": 9984670,
+    "currencies": [
+      {
+        "code": "CAD",
+        "name": "Canadian dollar",
+        "symbol": "$"
+      }
+    ],
+    "languages": [
+      "English",
+      "French"
+    ],
+    "flagEmoji": "🇨🇦",
+    "flagPngUrl": "https://flagcdn.com/w640/ca.png",
+    "flagSvgUrl": "https://flagcdn.com/ca.svg",
+    "wikiTitleFr": "Canada",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      60,
+      -95
+    ]
+  },
+  {
+    "cca2": "CL",
+    "cca3": "CHL",
+    "nameFr": "Chili",
+    "nameOfficialFr": "République du Chili",
+    "nameEn": "Chile",
+    "nameNative": "Chile",
+    "namePulaar": null,
+    "capitalFr": "Santiago",
+    "capitalEn": "Santiago",
+    "continent": "Amériques",
+    "subregionFr": "Amérique du Sud",
+    "population": null,
+    "areaKm2": 756102,
+    "currencies": [
+      {
+        "code": "CLP",
+        "name": "Chilean peso",
+        "symbol": "$"
+      }
+    ],
+    "languages": [
+      "Spanish"
+    ],
+    "flagEmoji": "🇨🇱",
+    "flagPngUrl": "https://flagcdn.com/w640/cl.png",
+    "flagSvgUrl": "https://flagcdn.com/cl.svg",
+    "wikiTitleFr": "Chili",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      -30,
+      -71
+    ]
+  },
+  {
+    "cca2": "CN",
+    "cca3": "CHN",
+    "nameFr": "Chine",
+    "nameOfficialFr": "République populaire de Chine",
+    "nameEn": "China",
+    "nameNative": "中国",
+    "namePulaar": null,
+    "capitalFr": "Beijing",
+    "capitalEn": "Beijing",
+    "continent": "Asie",
+    "subregionFr": "Eastern Asia",
+    "population": null,
+    "areaKm2": 9706961,
+    "currencies": [
+      {
+        "code": "CNY",
+        "name": "Chinese yuan",
+        "symbol": "¥"
+      }
+    ],
+    "languages": [
+      "Chinese"
+    ],
+    "flagEmoji": "🇨🇳",
+    "flagPngUrl": "https://flagcdn.com/w640/cn.png",
+    "flagSvgUrl": "https://flagcdn.com/cn.svg",
+    "wikiTitleFr": "Chine",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      35,
+      105
+    ]
+  },
+  {
+    "cca2": "CY",
+    "cca3": "CYP",
+    "nameFr": "Chypre",
+    "nameOfficialFr": "République de Chypre",
+    "nameEn": "Cyprus",
+    "nameNative": "Κύπρος",
+    "namePulaar": null,
+    "capitalFr": "Nicosia",
+    "capitalEn": "Nicosia",
+    "continent": "Europe",
+    "subregionFr": "Southern Europe",
+    "population": null,
+    "areaKm2": 9251,
+    "currencies": [
+      {
+        "code": "EUR",
+        "name": "Euro",
+        "symbol": "€"
+      }
+    ],
+    "languages": [
+      "Greek",
+      "Turkish"
+    ],
+    "flagEmoji": "🇨🇾",
+    "flagPngUrl": "https://flagcdn.com/w640/cy.png",
+    "flagSvgUrl": "https://flagcdn.com/cy.svg",
+    "wikiTitleFr": "Chypre",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      35,
+      33
+    ]
+  },
+  {
+    "cca2": "VA",
+    "cca3": "VAT",
+    "nameFr": "Cité du Vatican",
+    "nameOfficialFr": "Cité du Vatican",
+    "nameEn": "Vatican City",
+    "nameNative": "Vaticano",
+    "namePulaar": null,
+    "capitalFr": "Vatican City",
+    "capitalEn": "Vatican City",
+    "continent": "Europe",
+    "subregionFr": "Southern Europe",
+    "population": null,
+    "areaKm2": 0.44,
+    "currencies": [
+      {
+        "code": "EUR",
+        "name": "Euro",
+        "symbol": "€"
+      }
+    ],
+    "languages": [
+      "Italian",
+      "Latin"
+    ],
+    "flagEmoji": "🇻🇦",
+    "flagPngUrl": "https://flagcdn.com/w640/va.png",
+    "flagSvgUrl": "https://flagcdn.com/va.svg",
+    "wikiTitleFr": "Cité du Vatican",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      41.9,
+      12.45
+    ]
+  },
+  {
+    "cca2": "CO",
+    "cca3": "COL",
+    "nameFr": "Colombie",
+    "nameOfficialFr": "République de Colombie",
+    "nameEn": "Colombia",
+    "nameNative": "Colombia",
+    "namePulaar": null,
+    "capitalFr": "Bogotá",
+    "capitalEn": "Bogotá",
+    "continent": "Amériques",
+    "subregionFr": "Amérique du Sud",
+    "population": null,
+    "areaKm2": 1141748,
+    "currencies": [
+      {
+        "code": "COP",
+        "name": "Colombian peso",
+        "symbol": "$"
+      }
+    ],
+    "languages": [
+      "Spanish"
+    ],
+    "flagEmoji": "🇨🇴",
+    "flagPngUrl": "https://flagcdn.com/w640/co.png",
+    "flagSvgUrl": "https://flagcdn.com/co.svg",
+    "wikiTitleFr": "Colombie",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      4,
+      -72
+    ]
+  },
+  {
+    "cca2": "KM",
+    "cca3": "COM",
+    "nameFr": "Comores",
+    "nameOfficialFr": "Union des Comores",
+    "nameEn": "Comoros",
+    "nameNative": "جزر القمر",
+    "namePulaar": null,
+    "capitalFr": "Moroni",
+    "capitalEn": "Moroni",
+    "continent": "Afrique",
+    "subregionFr": "Afrique de l’Est",
+    "population": null,
+    "areaKm2": 1862,
+    "currencies": [
+      {
+        "code": "KMF",
+        "name": "Comorian franc",
+        "symbol": "Fr"
+      }
+    ],
+    "languages": [
+      "Arabic",
+      "French",
+      "Comorian"
+    ],
+    "flagEmoji": "🇰🇲",
+    "flagPngUrl": "https://flagcdn.com/w640/km.png",
+    "flagSvgUrl": "https://flagcdn.com/km.svg",
+    "wikiTitleFr": "Comores",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      -12.16666666,
+      44.25
+    ]
+  },
+  {
+    "cca2": "CG",
+    "cca3": "COG",
+    "nameFr": "Congo",
+    "nameOfficialFr": "République du Congo",
+    "nameEn": "Congo",
+    "nameNative": "République du Congo",
+    "namePulaar": null,
+    "capitalFr": "Brazzaville",
+    "capitalEn": "Brazzaville",
+    "continent": "Afrique",
+    "subregionFr": "Afrique centrale",
+    "population": null,
+    "areaKm2": 342000,
+    "currencies": [
+      {
+        "code": "XAF",
+        "name": "Central African CFA franc",
+        "symbol": "Fr"
+      }
+    ],
+    "languages": [
+      "French",
+      "Kikongo",
+      "Lingala"
+    ],
+    "flagEmoji": "🇨🇬",
+    "flagPngUrl": "https://flagcdn.com/w640/cg.png",
+    "flagSvgUrl": "https://flagcdn.com/cg.svg",
+    "wikiTitleFr": "Congo",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      -1,
+      15
+    ]
+  },
+  {
+    "cca2": "CD",
+    "cca3": "COD",
+    "nameFr": "Congo (Rép. dém.)",
+    "nameOfficialFr": "République démocratique du Congo",
+    "nameEn": "DR Congo",
+    "nameNative": "RD Congo",
+    "namePulaar": null,
+    "capitalFr": "Kinshasa",
+    "capitalEn": "Kinshasa",
+    "continent": "Afrique",
+    "subregionFr": "Afrique centrale",
+    "population": null,
+    "areaKm2": 2344858,
+    "currencies": [
+      {
+        "code": "CDF",
+        "name": "Congolese franc",
+        "symbol": "FC"
+      }
+    ],
+    "languages": [
+      "French",
+      "Kikongo",
+      "Lingala",
+      "Tshiluba",
+      "Swahili"
+    ],
+    "flagEmoji": "🇨🇩",
+    "flagPngUrl": "https://flagcdn.com/w640/cd.png",
+    "flagSvgUrl": "https://flagcdn.com/cd.svg",
+    "wikiTitleFr": "Congo (Rép. dém.)",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      0,
+      25
+    ]
+  },
+  {
+    "cca2": "KP",
+    "cca3": "PRK",
+    "nameFr": "Corée du Nord",
+    "nameOfficialFr": "République populaire démocratique de Corée",
+    "nameEn": "North Korea",
+    "nameNative": "조선",
+    "namePulaar": null,
+    "capitalFr": "Pyongyang",
+    "capitalEn": "Pyongyang",
+    "continent": "Asie",
+    "subregionFr": "Eastern Asia",
+    "population": null,
+    "areaKm2": 120538,
+    "currencies": [
+      {
+        "code": "KPW",
+        "name": "North Korean won",
+        "symbol": "₩"
+      }
+    ],
+    "languages": [
+      "Korean"
+    ],
+    "flagEmoji": "🇰🇵",
+    "flagPngUrl": "https://flagcdn.com/w640/kp.png",
+    "flagSvgUrl": "https://flagcdn.com/kp.svg",
+    "wikiTitleFr": "Corée du Nord",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      40,
+      127
+    ]
+  },
+  {
+    "cca2": "KR",
+    "cca3": "KOR",
+    "nameFr": "Corée du Sud",
+    "nameOfficialFr": "République de Corée",
+    "nameEn": "South Korea",
+    "nameNative": "한국",
+    "namePulaar": null,
+    "capitalFr": "Seoul",
+    "capitalEn": "Seoul",
+    "continent": "Asie",
+    "subregionFr": "Eastern Asia",
+    "population": null,
+    "areaKm2": 100210,
+    "currencies": [
+      {
+        "code": "KRW",
+        "name": "South Korean won",
+        "symbol": "₩"
+      }
+    ],
+    "languages": [
+      "Korean"
+    ],
+    "flagEmoji": "🇰🇷",
+    "flagPngUrl": "https://flagcdn.com/w640/kr.png",
+    "flagSvgUrl": "https://flagcdn.com/kr.svg",
+    "wikiTitleFr": "Corée du Sud",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      37,
+      127.5
+    ]
+  },
+  {
+    "cca2": "CR",
+    "cca3": "CRI",
+    "nameFr": "Costa Rica",
+    "nameOfficialFr": "République du Costa Rica",
+    "nameEn": "Costa Rica",
+    "nameNative": "Costa Rica",
+    "namePulaar": null,
+    "capitalFr": "San José",
+    "capitalEn": "San José",
+    "continent": "Amériques",
+    "subregionFr": "Amérique centrale",
+    "population": null,
+    "areaKm2": 51100,
+    "currencies": [
+      {
+        "code": "CRC",
+        "name": "Costa Rican colón",
+        "symbol": "₡"
+      }
+    ],
+    "languages": [
+      "Spanish"
+    ],
+    "flagEmoji": "🇨🇷",
+    "flagPngUrl": "https://flagcdn.com/w640/cr.png",
+    "flagSvgUrl": "https://flagcdn.com/cr.svg",
+    "wikiTitleFr": "Costa Rica",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      10,
+      -84
+    ]
+  },
+  {
+    "cca2": "HR",
+    "cca3": "HRV",
+    "nameFr": "Croatie",
+    "nameOfficialFr": "République de Croatie",
+    "nameEn": "Croatia",
+    "nameNative": "Hrvatska",
+    "namePulaar": null,
+    "capitalFr": "Zagreb",
+    "capitalEn": "Zagreb",
+    "continent": "Europe",
+    "subregionFr": "Southeast Europe",
+    "population": null,
+    "areaKm2": 56594,
+    "currencies": [
+      {
+        "code": "EUR",
+        "name": "Euro",
+        "symbol": "€"
+      }
+    ],
+    "languages": [
+      "Croatian"
+    ],
+    "flagEmoji": "🇭🇷",
+    "flagPngUrl": "https://flagcdn.com/w640/hr.png",
+    "flagSvgUrl": "https://flagcdn.com/hr.svg",
+    "wikiTitleFr": "Croatie",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      45.16666666,
+      15.5
+    ]
+  },
+  {
+    "cca2": "CU",
+    "cca3": "CUB",
+    "nameFr": "Cuba",
+    "nameOfficialFr": "République de Cuba",
+    "nameEn": "Cuba",
+    "nameNative": "Cuba",
+    "namePulaar": null,
+    "capitalFr": "Havana",
+    "capitalEn": "Havana",
+    "continent": "Amériques",
+    "subregionFr": "Caraïbes",
+    "population": null,
+    "areaKm2": 109884,
+    "currencies": [
+      {
+        "code": "CUP",
+        "name": "Cuban peso",
+        "symbol": "$"
+      }
+    ],
+    "languages": [
+      "Spanish"
+    ],
+    "flagEmoji": "🇨🇺",
+    "flagPngUrl": "https://flagcdn.com/w640/cu.png",
+    "flagSvgUrl": "https://flagcdn.com/cu.svg",
+    "wikiTitleFr": "Cuba",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      21.5,
+      -80
+    ]
+  },
+  {
+    "cca2": "CI",
+    "cca3": "CIV",
+    "nameFr": "Côte d'Ivoire",
+    "nameOfficialFr": "République de Côte d' Ivoire",
+    "nameEn": "Ivory Coast",
+    "nameNative": "Côte d'Ivoire",
+    "namePulaar": null,
+    "capitalFr": "Yamoussoukro",
+    "capitalEn": "Yamoussoukro",
+    "continent": "Afrique",
+    "subregionFr": "Afrique de l’Ouest",
+    "population": null,
+    "areaKm2": 322463,
+    "currencies": [
+      {
+        "code": "XOF",
+        "name": "West African CFA franc",
+        "symbol": "Fr"
+      }
+    ],
+    "languages": [
+      "French"
+    ],
+    "flagEmoji": "🇨🇮",
+    "flagPngUrl": "https://flagcdn.com/w640/ci.png",
+    "flagSvgUrl": "https://flagcdn.com/ci.svg",
+    "wikiTitleFr": "Côte d'Ivoire",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      8,
+      -5
+    ]
+  },
+  {
+    "cca2": "DK",
+    "cca3": "DNK",
+    "nameFr": "Danemark",
+    "nameOfficialFr": "Royaume du Danemark",
+    "nameEn": "Denmark",
+    "nameNative": "Danmark",
+    "namePulaar": null,
+    "capitalFr": "Copenhagen",
+    "capitalEn": "Copenhagen",
+    "continent": "Europe",
+    "subregionFr": "Northern Europe",
+    "population": null,
+    "areaKm2": 43094,
+    "currencies": [
+      {
+        "code": "DKK",
+        "name": "Danish krone",
+        "symbol": "kr"
+      }
+    ],
+    "languages": [
+      "Danish"
+    ],
+    "flagEmoji": "🇩🇰",
+    "flagPngUrl": "https://flagcdn.com/w640/dk.png",
+    "flagSvgUrl": "https://flagcdn.com/dk.svg",
+    "wikiTitleFr": "Danemark",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      56,
+      10
+    ]
+  },
+  {
+    "cca2": "DJ",
+    "cca3": "DJI",
+    "nameFr": "Djibouti",
+    "nameOfficialFr": "République de Djibouti",
+    "nameEn": "Djibouti",
+    "nameNative": "جيبوتي",
+    "namePulaar": null,
+    "capitalFr": "Djibouti",
+    "capitalEn": "Djibouti",
+    "continent": "Afrique",
+    "subregionFr": "Afrique de l’Est",
+    "population": null,
+    "areaKm2": 23200,
+    "currencies": [
+      {
+        "code": "DJF",
+        "name": "Djiboutian franc",
+        "symbol": "Fr"
+      }
+    ],
+    "languages": [
+      "Arabic",
+      "French"
+    ],
+    "flagEmoji": "🇩🇯",
+    "flagPngUrl": "https://flagcdn.com/w640/dj.png",
+    "flagSvgUrl": "https://flagcdn.com/dj.svg",
+    "wikiTitleFr": "Djibouti",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      11.5,
+      43
+    ]
+  },
+  {
+    "cca2": "DM",
+    "cca3": "DMA",
+    "nameFr": "Dominique",
+    "nameOfficialFr": "Commonwealth de la Dominique",
+    "nameEn": "Dominica",
+    "nameNative": "Dominica",
+    "namePulaar": null,
+    "capitalFr": "Roseau",
+    "capitalEn": "Roseau",
+    "continent": "Amériques",
+    "subregionFr": "Caraïbes",
+    "population": null,
+    "areaKm2": 751,
+    "currencies": [
+      {
+        "code": "XCD",
+        "name": "Eastern Caribbean dollar",
+        "symbol": "$"
+      }
+    ],
+    "languages": [
+      "English"
+    ],
+    "flagEmoji": "🇩🇲",
+    "flagPngUrl": "https://flagcdn.com/w640/dm.png",
+    "flagSvgUrl": "https://flagcdn.com/dm.svg",
+    "wikiTitleFr": "Dominique",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      15.41666666,
+      -61.33333333
+    ]
+  },
+  {
+    "cca2": "ES",
+    "cca3": "ESP",
+    "nameFr": "Espagne",
+    "nameOfficialFr": "Royaume d'Espagne",
+    "nameEn": "Spain",
+    "nameNative": "España",
+    "namePulaar": null,
+    "capitalFr": "Madrid",
+    "capitalEn": "Madrid",
+    "continent": "Europe",
+    "subregionFr": "Southern Europe",
+    "population": null,
+    "areaKm2": 505992,
+    "currencies": [
+      {
+        "code": "EUR",
+        "name": "Euro",
+        "symbol": "€"
+      }
+    ],
+    "languages": [
+      "Spanish"
+    ],
+    "flagEmoji": "🇪🇸",
+    "flagPngUrl": "https://flagcdn.com/w640/es.png",
+    "flagSvgUrl": "https://flagcdn.com/es.svg",
+    "wikiTitleFr": "Espagne",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      40,
+      -4
+    ]
+  },
+  {
+    "cca2": "EE",
+    "cca3": "EST",
+    "nameFr": "Estonie",
+    "nameOfficialFr": "République d'Estonie",
+    "nameEn": "Estonia",
+    "nameNative": "Eesti",
+    "namePulaar": null,
+    "capitalFr": "Tallinn",
+    "capitalEn": "Tallinn",
+    "continent": "Europe",
+    "subregionFr": "Northern Europe",
+    "population": null,
+    "areaKm2": 45227,
+    "currencies": [
+      {
+        "code": "EUR",
+        "name": "Euro",
+        "symbol": "€"
+      }
+    ],
+    "languages": [
+      "Estonian"
+    ],
+    "flagEmoji": "🇪🇪",
+    "flagPngUrl": "https://flagcdn.com/w640/ee.png",
+    "flagSvgUrl": "https://flagcdn.com/ee.svg",
+    "wikiTitleFr": "Estonie",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      59,
+      26
+    ]
+  },
+  {
+    "cca2": "SZ",
+    "cca3": "SWZ",
+    "nameFr": "Eswatini",
+    "nameOfficialFr": "Royaume d’Eswatini",
+    "nameEn": "Eswatini",
+    "nameNative": "Eswatini",
+    "namePulaar": null,
+    "capitalFr": "Lobamba",
+    "capitalEn": "Lobamba",
+    "continent": "Afrique",
+    "subregionFr": "Afrique australe",
+    "population": null,
+    "areaKm2": 17364,
+    "currencies": [
+      {
+        "code": "SZL",
+        "name": "Swazi lilangeni",
+        "symbol": "L"
+      },
+      {
+        "code": "ZAR",
+        "name": "South African rand",
+        "symbol": "R"
+      }
+    ],
+    "languages": [
+      "English",
+      "Swazi"
+    ],
+    "flagEmoji": "🇸🇿",
+    "flagPngUrl": "https://flagcdn.com/w640/sz.png",
+    "flagSvgUrl": "https://flagcdn.com/sz.svg",
+    "wikiTitleFr": "Eswatini",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      -26.5,
+      31.5
+    ]
+  },
+  {
+    "cca2": "FJ",
+    "cca3": "FJI",
+    "nameFr": "Fidji",
+    "nameOfficialFr": "République des Fidji",
+    "nameEn": "Fiji",
+    "nameNative": "Fiji",
+    "namePulaar": null,
+    "capitalFr": "Suva",
+    "capitalEn": "Suva",
+    "continent": "Océanie",
+    "subregionFr": "Melanesia",
+    "population": null,
+    "areaKm2": 18272,
+    "currencies": [
+      {
+        "code": "FJD",
+        "name": "Fijian dollar",
+        "symbol": "$"
+      }
+    ],
+    "languages": [
+      "English",
+      "Fijian",
+      "Fiji Hindi"
+    ],
+    "flagEmoji": "🇫🇯",
+    "flagPngUrl": "https://flagcdn.com/w640/fj.png",
+    "flagSvgUrl": "https://flagcdn.com/fj.svg",
+    "wikiTitleFr": "Fidji",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      -18,
+      175
+    ]
+  },
+  {
+    "cca2": "FI",
+    "cca3": "FIN",
+    "nameFr": "Finlande",
+    "nameOfficialFr": "République de Finlande",
+    "nameEn": "Finland",
+    "nameNative": "Suomi",
+    "namePulaar": null,
+    "capitalFr": "Helsinki",
+    "capitalEn": "Helsinki",
+    "continent": "Europe",
+    "subregionFr": "Northern Europe",
+    "population": null,
+    "areaKm2": 338424,
+    "currencies": [
+      {
+        "code": "EUR",
+        "name": "Euro",
+        "symbol": "€"
+      }
+    ],
+    "languages": [
+      "Finnish",
+      "Swedish"
+    ],
+    "flagEmoji": "🇫🇮",
+    "flagPngUrl": "https://flagcdn.com/w640/fi.png",
+    "flagSvgUrl": "https://flagcdn.com/fi.svg",
+    "wikiTitleFr": "Finlande",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      64,
+      26
+    ]
+  },
+  {
+    "cca2": "FR",
+    "cca3": "FRA",
+    "nameFr": "France",
+    "nameOfficialFr": "République française",
+    "nameEn": "France",
+    "nameNative": "France",
+    "namePulaar": null,
+    "capitalFr": "Paris",
+    "capitalEn": "Paris",
+    "continent": "Europe",
+    "subregionFr": "Western Europe",
+    "population": null,
+    "areaKm2": 551695,
+    "currencies": [
+      {
+        "code": "EUR",
+        "name": "Euro",
+        "symbol": "€"
+      }
+    ],
+    "languages": [
+      "French"
+    ],
+    "flagEmoji": "🇫🇷",
+    "flagPngUrl": "https://flagcdn.com/w640/fr.png",
+    "flagSvgUrl": "https://flagcdn.com/fr.svg",
+    "wikiTitleFr": "France",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      46,
+      2
+    ]
+  },
+  {
+    "cca2": "GA",
+    "cca3": "GAB",
+    "nameFr": "Gabon",
+    "nameOfficialFr": "République gabonaise",
+    "nameEn": "Gabon",
+    "nameNative": "Gabon",
+    "namePulaar": null,
+    "capitalFr": "Libreville",
+    "capitalEn": "Libreville",
+    "continent": "Afrique",
+    "subregionFr": "Afrique centrale",
+    "population": null,
+    "areaKm2": 267668,
+    "currencies": [
+      {
+        "code": "XAF",
+        "name": "Central African CFA franc",
+        "symbol": "Fr"
+      }
+    ],
+    "languages": [
+      "French"
+    ],
+    "flagEmoji": "🇬🇦",
+    "flagPngUrl": "https://flagcdn.com/w640/ga.png",
+    "flagSvgUrl": "https://flagcdn.com/ga.svg",
+    "wikiTitleFr": "Gabon",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      -1,
+      11.75
+    ]
+  },
+  {
+    "cca2": "GM",
+    "cca3": "GMB",
+    "nameFr": "Gambie",
+    "nameOfficialFr": "République de Gambie",
+    "nameEn": "Gambia",
+    "nameNative": "Gambia",
+    "namePulaar": null,
+    "capitalFr": "Banjul",
+    "capitalEn": "Banjul",
+    "continent": "Afrique",
+    "subregionFr": "Afrique de l’Ouest",
+    "population": null,
+    "areaKm2": 10689,
+    "currencies": [
+      {
+        "code": "GMD",
+        "name": "dalasi",
+        "symbol": "D"
+      }
+    ],
+    "languages": [
+      "English"
+    ],
+    "flagEmoji": "🇬🇲",
+    "flagPngUrl": "https://flagcdn.com/w640/gm.png",
+    "flagSvgUrl": "https://flagcdn.com/gm.svg",
+    "wikiTitleFr": "Gambie",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      13.46666666,
+      -16.56666666
+    ]
+  },
+  {
+    "cca2": "GH",
+    "cca3": "GHA",
+    "nameFr": "Ghana",
+    "nameOfficialFr": "République du Ghana",
+    "nameEn": "Ghana",
+    "nameNative": "Ghana",
+    "namePulaar": null,
+    "capitalFr": "Accra",
+    "capitalEn": "Accra",
+    "continent": "Afrique",
+    "subregionFr": "Afrique de l’Ouest",
+    "population": null,
+    "areaKm2": 238533,
+    "currencies": [
+      {
+        "code": "GHS",
+        "name": "Ghanaian cedi",
+        "symbol": "₵"
+      }
+    ],
+    "languages": [
+      "English"
+    ],
+    "flagEmoji": "🇬🇭",
+    "flagPngUrl": "https://flagcdn.com/w640/gh.png",
+    "flagSvgUrl": "https://flagcdn.com/gh.svg",
+    "wikiTitleFr": "Ghana",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      8,
+      -2
+    ]
+  },
+  {
+    "cca2": "GD",
+    "cca3": "GRD",
+    "nameFr": "Grenade",
+    "nameOfficialFr": "Grenade",
+    "nameEn": "Grenada",
+    "nameNative": "Grenada",
+    "namePulaar": null,
+    "capitalFr": "St. George's",
+    "capitalEn": "St. George's",
+    "continent": "Amériques",
+    "subregionFr": "Caraïbes",
+    "population": null,
+    "areaKm2": 344,
+    "currencies": [
+      {
+        "code": "XCD",
+        "name": "Eastern Caribbean dollar",
+        "symbol": "$"
+      }
+    ],
+    "languages": [
+      "English"
+    ],
+    "flagEmoji": "🇬🇩",
+    "flagPngUrl": "https://flagcdn.com/w640/gd.png",
+    "flagSvgUrl": "https://flagcdn.com/gd.svg",
+    "wikiTitleFr": "Grenade",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      12.11666666,
+      -61.66666666
+    ]
+  },
+  {
+    "cca2": "GR",
+    "cca3": "GRC",
+    "nameFr": "Grèce",
+    "nameOfficialFr": "République hellénique",
+    "nameEn": "Greece",
+    "nameNative": "Ελλάδα",
+    "namePulaar": null,
+    "capitalFr": "Athens",
+    "capitalEn": "Athens",
+    "continent": "Europe",
+    "subregionFr": "Southern Europe",
+    "population": null,
+    "areaKm2": 131990,
+    "currencies": [
+      {
+        "code": "EUR",
+        "name": "Euro",
+        "symbol": "€"
+      }
+    ],
+    "languages": [
+      "Greek"
+    ],
+    "flagEmoji": "🇬🇷",
+    "flagPngUrl": "https://flagcdn.com/w640/gr.png",
+    "flagSvgUrl": "https://flagcdn.com/gr.svg",
+    "wikiTitleFr": "Grèce",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      39,
+      22
+    ]
+  },
+  {
+    "cca2": "GT",
+    "cca3": "GTM",
+    "nameFr": "Guatemala",
+    "nameOfficialFr": "République du Guatemala",
+    "nameEn": "Guatemala",
+    "nameNative": "Guatemala",
+    "namePulaar": null,
+    "capitalFr": "Guatemala City",
+    "capitalEn": "Guatemala City",
+    "continent": "Amériques",
+    "subregionFr": "Amérique centrale",
+    "population": null,
+    "areaKm2": 108889,
+    "currencies": [
+      {
+        "code": "GTQ",
+        "name": "Guatemalan quetzal",
+        "symbol": "Q"
+      }
+    ],
+    "languages": [
+      "Spanish"
+    ],
+    "flagEmoji": "🇬🇹",
+    "flagPngUrl": "https://flagcdn.com/w640/gt.png",
+    "flagSvgUrl": "https://flagcdn.com/gt.svg",
+    "wikiTitleFr": "Guatemala",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      15.5,
+      -90.25
+    ]
+  },
+  {
+    "cca2": "GN",
+    "cca3": "GIN",
+    "nameFr": "Guinée",
+    "nameOfficialFr": "République de Guinée",
+    "nameEn": "Guinea",
+    "nameNative": "Guinée",
+    "namePulaar": null,
+    "capitalFr": "Conakry",
+    "capitalEn": "Conakry",
+    "continent": "Afrique",
+    "subregionFr": "Afrique de l’Ouest",
+    "population": null,
+    "areaKm2": 245857,
+    "currencies": [
+      {
+        "code": "GNF",
+        "name": "Guinean franc",
+        "symbol": "Fr"
+      }
+    ],
+    "languages": [
+      "French"
+    ],
+    "flagEmoji": "🇬🇳",
+    "flagPngUrl": "https://flagcdn.com/w640/gn.png",
+    "flagSvgUrl": "https://flagcdn.com/gn.svg",
+    "wikiTitleFr": "Guinée",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      11,
+      -10
+    ]
+  },
+  {
+    "cca2": "GQ",
+    "cca3": "GNQ",
+    "nameFr": "Guinée équatoriale",
+    "nameOfficialFr": "République de Guinée équatoriale",
+    "nameEn": "Equatorial Guinea",
+    "nameNative": "Guinée équatoriale",
+    "namePulaar": null,
+    "capitalFr": "Ciudad de la Paz",
+    "capitalEn": "Ciudad de la Paz",
+    "continent": "Afrique",
+    "subregionFr": "Afrique centrale",
+    "population": null,
+    "areaKm2": 28051,
+    "currencies": [
+      {
+        "code": "XAF",
+        "name": "Central African CFA franc",
+        "symbol": "Fr"
+      }
+    ],
+    "languages": [
+      "French",
+      "Portuguese",
+      "Spanish"
+    ],
+    "flagEmoji": "🇬🇶",
+    "flagPngUrl": "https://flagcdn.com/w640/gq.png",
+    "flagSvgUrl": "https://flagcdn.com/gq.svg",
+    "wikiTitleFr": "Guinée équatoriale",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      2,
+      10
+    ]
+  },
+  {
+    "cca2": "GW",
+    "cca3": "GNB",
+    "nameFr": "Guinée-Bissau",
+    "nameOfficialFr": "République de Guinée-Bissau",
+    "nameEn": "Guinea-Bissau",
+    "nameNative": "Guiné-Bissau",
+    "namePulaar": null,
+    "capitalFr": "Bissau",
+    "capitalEn": "Bissau",
+    "continent": "Afrique",
+    "subregionFr": "Afrique de l’Ouest",
+    "population": null,
+    "areaKm2": 36125,
+    "currencies": [
+      {
+        "code": "XOF",
+        "name": "West African CFA franc",
+        "symbol": "Fr"
+      }
+    ],
+    "languages": [
+      "Portuguese",
+      "Upper Guinea Creole"
+    ],
+    "flagEmoji": "🇬🇼",
+    "flagPngUrl": "https://flagcdn.com/w640/gw.png",
+    "flagSvgUrl": "https://flagcdn.com/gw.svg",
+    "wikiTitleFr": "Guinée-Bissau",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      12,
+      -15
+    ]
+  },
+  {
+    "cca2": "GY",
+    "cca3": "GUY",
+    "nameFr": "Guyana",
+    "nameOfficialFr": "République coopérative de Guyana",
+    "nameEn": "Guyana",
+    "nameNative": "Guyana",
+    "namePulaar": null,
+    "capitalFr": "Georgetown",
+    "capitalEn": "Georgetown",
+    "continent": "Amériques",
+    "subregionFr": "Amérique du Sud",
+    "population": null,
+    "areaKm2": 214969,
+    "currencies": [
+      {
+        "code": "GYD",
+        "name": "Guyanese dollar",
+        "symbol": "$"
+      }
+    ],
+    "languages": [
+      "English"
+    ],
+    "flagEmoji": "🇬🇾",
+    "flagPngUrl": "https://flagcdn.com/w640/gy.png",
+    "flagSvgUrl": "https://flagcdn.com/gy.svg",
+    "wikiTitleFr": "Guyana",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      5,
+      -59
+    ]
+  },
+  {
+    "cca2": "GE",
+    "cca3": "GEO",
+    "nameFr": "Géorgie",
+    "nameOfficialFr": "République de Géorgie",
+    "nameEn": "Georgia",
+    "nameNative": "საქართველო",
+    "namePulaar": null,
+    "capitalFr": "Tbilisi",
+    "capitalEn": "Tbilisi",
+    "continent": "Asie",
+    "subregionFr": "Western Asia",
+    "population": null,
+    "areaKm2": 69700,
+    "currencies": [
+      {
+        "code": "GEL",
+        "name": "lari",
+        "symbol": "₾"
+      }
+    ],
+    "languages": [
+      "Georgian"
+    ],
+    "flagEmoji": "🇬🇪",
+    "flagPngUrl": "https://flagcdn.com/w640/ge.png",
+    "flagSvgUrl": "https://flagcdn.com/ge.svg",
+    "wikiTitleFr": "Géorgie",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      42,
+      43.5
+    ]
+  },
+  {
+    "cca2": "HT",
+    "cca3": "HTI",
+    "nameFr": "Haïti",
+    "nameOfficialFr": "République d'Haïti",
+    "nameEn": "Haiti",
+    "nameNative": "Haïti",
+    "namePulaar": null,
+    "capitalFr": "Port-au-Prince",
+    "capitalEn": "Port-au-Prince",
+    "continent": "Amériques",
+    "subregionFr": "Caraïbes",
+    "population": null,
+    "areaKm2": 27750,
+    "currencies": [
+      {
+        "code": "HTG",
+        "name": "Haitian gourde",
+        "symbol": "G"
+      }
+    ],
+    "languages": [
+      "French",
+      "Haitian Creole"
+    ],
+    "flagEmoji": "🇭🇹",
+    "flagPngUrl": "https://flagcdn.com/w640/ht.png",
+    "flagSvgUrl": "https://flagcdn.com/ht.svg",
+    "wikiTitleFr": "Haïti",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      19,
+      -72.41666666
+    ]
+  },
+  {
+    "cca2": "HN",
+    "cca3": "HND",
+    "nameFr": "Honduras",
+    "nameOfficialFr": "République du Honduras",
+    "nameEn": "Honduras",
+    "nameNative": "Honduras",
+    "namePulaar": null,
+    "capitalFr": "Tegucigalpa",
+    "capitalEn": "Tegucigalpa",
+    "continent": "Amériques",
+    "subregionFr": "Amérique centrale",
+    "population": null,
+    "areaKm2": 112492,
+    "currencies": [
+      {
+        "code": "HNL",
+        "name": "Honduran lempira",
+        "symbol": "L"
+      }
+    ],
+    "languages": [
+      "Spanish"
+    ],
+    "flagEmoji": "🇭🇳",
+    "flagPngUrl": "https://flagcdn.com/w640/hn.png",
+    "flagSvgUrl": "https://flagcdn.com/hn.svg",
+    "wikiTitleFr": "Honduras",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      15,
+      -86.5
+    ]
+  },
+  {
+    "cca2": "HU",
+    "cca3": "HUN",
+    "nameFr": "Hongrie",
+    "nameOfficialFr": "Hongrie",
+    "nameEn": "Hungary",
+    "nameNative": "Magyarország",
+    "namePulaar": null,
+    "capitalFr": "Budapest",
+    "capitalEn": "Budapest",
+    "continent": "Europe",
+    "subregionFr": "Central Europe",
+    "population": null,
+    "areaKm2": 93028,
+    "currencies": [
+      {
+        "code": "HUF",
+        "name": "Hungarian forint",
+        "symbol": "Ft"
+      }
+    ],
+    "languages": [
+      "Hungarian"
+    ],
+    "flagEmoji": "🇭🇺",
+    "flagPngUrl": "https://flagcdn.com/w640/hu.png",
+    "flagSvgUrl": "https://flagcdn.com/hu.svg",
+    "wikiTitleFr": "Hongrie",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      47,
+      20
+    ]
+  },
+  {
+    "cca2": "IN",
+    "cca3": "IND",
+    "nameFr": "Inde",
+    "nameOfficialFr": "République de l'Inde",
+    "nameEn": "India",
+    "nameNative": "India",
+    "namePulaar": null,
+    "capitalFr": "New Delhi",
+    "capitalEn": "New Delhi",
+    "continent": "Asie",
+    "subregionFr": "Southern Asia",
+    "population": null,
+    "areaKm2": 3287590,
+    "currencies": [
+      {
+        "code": "INR",
+        "name": "Indian rupee",
+        "symbol": "₹"
+      }
+    ],
+    "languages": [
+      "English",
+      "Hindi",
+      "Tamil"
+    ],
+    "flagEmoji": "🇮🇳",
+    "flagPngUrl": "https://flagcdn.com/w640/in.png",
+    "flagSvgUrl": "https://flagcdn.com/in.svg",
+    "wikiTitleFr": "Inde",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      20,
+      77
+    ]
+  },
+  {
+    "cca2": "ID",
+    "cca3": "IDN",
+    "nameFr": "Indonésie",
+    "nameOfficialFr": "République d'Indonésie",
+    "nameEn": "Indonesia",
+    "nameNative": "Indonesia",
+    "namePulaar": null,
+    "capitalFr": "Jakarta",
+    "capitalEn": "Jakarta",
+    "continent": "Asie",
+    "subregionFr": "South-Eastern Asia",
+    "population": null,
+    "areaKm2": 1904569,
+    "currencies": [
+      {
+        "code": "IDR",
+        "name": "Indonesian rupiah",
+        "symbol": "Rp"
+      }
+    ],
+    "languages": [
+      "Indonesian"
+    ],
+    "flagEmoji": "🇮🇩",
+    "flagPngUrl": "https://flagcdn.com/w640/id.png",
+    "flagSvgUrl": "https://flagcdn.com/id.svg",
+    "wikiTitleFr": "Indonésie",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      -5,
+      120
+    ]
+  },
+  {
+    "cca2": "IQ",
+    "cca3": "IRQ",
+    "nameFr": "Irak",
+    "nameOfficialFr": "République d'Irak",
+    "nameEn": "Iraq",
+    "nameNative": "العراق",
+    "namePulaar": null,
+    "capitalFr": "Baghdad",
+    "capitalEn": "Baghdad",
+    "continent": "Asie",
+    "subregionFr": "Western Asia",
+    "population": null,
+    "areaKm2": 438317,
+    "currencies": [
+      {
+        "code": "IQD",
+        "name": "Iraqi dinar",
+        "symbol": "ع.د"
+      }
+    ],
+    "languages": [
+      "Arabic",
+      "Aramaic",
+      "Sorani"
+    ],
+    "flagEmoji": "🇮🇶",
+    "flagPngUrl": "https://flagcdn.com/w640/iq.png",
+    "flagSvgUrl": "https://flagcdn.com/iq.svg",
+    "wikiTitleFr": "Irak",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      33,
+      44
+    ]
+  },
+  {
+    "cca2": "IR",
+    "cca3": "IRN",
+    "nameFr": "Iran",
+    "nameOfficialFr": "République islamique d'Iran",
+    "nameEn": "Iran",
+    "nameNative": "ایران",
+    "namePulaar": null,
+    "capitalFr": "Tehran",
+    "capitalEn": "Tehran",
+    "continent": "Asie",
+    "subregionFr": "Southern Asia",
+    "population": null,
+    "areaKm2": 1648195,
+    "currencies": [
+      {
+        "code": "IRR",
+        "name": "Iranian rial",
+        "symbol": "﷼"
+      }
+    ],
+    "languages": [
+      "Persian (Farsi)"
+    ],
+    "flagEmoji": "🇮🇷",
+    "flagPngUrl": "https://flagcdn.com/w640/ir.png",
+    "flagSvgUrl": "https://flagcdn.com/ir.svg",
+    "wikiTitleFr": "Iran",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      32,
+      53
+    ]
+  },
+  {
+    "cca2": "IE",
+    "cca3": "IRL",
+    "nameFr": "Irlande",
+    "nameOfficialFr": "République d'Irlande",
+    "nameEn": "Ireland",
+    "nameNative": "Ireland",
+    "namePulaar": null,
+    "capitalFr": "Dublin",
+    "capitalEn": "Dublin",
+    "continent": "Europe",
+    "subregionFr": "Northern Europe",
+    "population": null,
+    "areaKm2": 70273,
+    "currencies": [
+      {
+        "code": "EUR",
+        "name": "Euro",
+        "symbol": "€"
+      }
+    ],
+    "languages": [
+      "English",
+      "Irish"
+    ],
+    "flagEmoji": "🇮🇪",
+    "flagPngUrl": "https://flagcdn.com/w640/ie.png",
+    "flagSvgUrl": "https://flagcdn.com/ie.svg",
+    "wikiTitleFr": "Irlande",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      53,
+      -8
+    ]
+  },
+  {
+    "cca2": "IS",
+    "cca3": "ISL",
+    "nameFr": "Islande",
+    "nameOfficialFr": "République d'Islande",
+    "nameEn": "Iceland",
+    "nameNative": "Ísland",
+    "namePulaar": null,
+    "capitalFr": "Reykjavik",
+    "capitalEn": "Reykjavik",
+    "continent": "Europe",
+    "subregionFr": "Northern Europe",
+    "population": null,
+    "areaKm2": 103000,
+    "currencies": [
+      {
+        "code": "ISK",
+        "name": "Icelandic króna",
+        "symbol": "kr"
+      }
+    ],
+    "languages": [
+      "Icelandic"
+    ],
+    "flagEmoji": "🇮🇸",
+    "flagPngUrl": "https://flagcdn.com/w640/is.png",
+    "flagSvgUrl": "https://flagcdn.com/is.svg",
+    "wikiTitleFr": "Islande",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      65,
+      -18
+    ]
+  },
+  {
+    "cca2": "IL",
+    "cca3": "ISR",
+    "nameFr": "Israël",
+    "nameOfficialFr": "État d'Israël",
+    "nameEn": "Israel",
+    "nameNative": "إسرائيل",
+    "namePulaar": null,
+    "capitalFr": "Jerusalem",
+    "capitalEn": "Jerusalem",
+    "continent": "Asie",
+    "subregionFr": "Western Asia",
+    "population": null,
+    "areaKm2": 20770,
+    "currencies": [
+      {
+        "code": "ILS",
+        "name": "Israeli new shekel",
+        "symbol": "₪"
+      }
+    ],
+    "languages": [
+      "Arabic",
+      "Hebrew"
+    ],
+    "flagEmoji": "🇮🇱",
+    "flagPngUrl": "https://flagcdn.com/w640/il.png",
+    "flagSvgUrl": "https://flagcdn.com/il.svg",
+    "wikiTitleFr": "Israël",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      31.47,
+      35.13
+    ]
+  },
+  {
+    "cca2": "IT",
+    "cca3": "ITA",
+    "nameFr": "Italie",
+    "nameOfficialFr": "République italienne",
+    "nameEn": "Italy",
+    "nameNative": "Italia",
+    "namePulaar": null,
+    "capitalFr": "Rome",
+    "capitalEn": "Rome",
+    "continent": "Europe",
+    "subregionFr": "Southern Europe",
+    "population": null,
+    "areaKm2": 301336,
+    "currencies": [
+      {
+        "code": "EUR",
+        "name": "Euro",
+        "symbol": "€"
+      }
+    ],
+    "languages": [
+      "Italian"
+    ],
+    "flagEmoji": "🇮🇹",
+    "flagPngUrl": "https://flagcdn.com/w640/it.png",
+    "flagSvgUrl": "https://flagcdn.com/it.svg",
+    "wikiTitleFr": "Italie",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      42.83333333,
+      12.83333333
+    ]
+  },
+  {
+    "cca2": "JM",
+    "cca3": "JAM",
+    "nameFr": "Jamaïque",
+    "nameOfficialFr": "Jamaïque",
+    "nameEn": "Jamaica",
+    "nameNative": "Jamaica",
+    "namePulaar": null,
+    "capitalFr": "Kingston",
+    "capitalEn": "Kingston",
+    "continent": "Amériques",
+    "subregionFr": "Caraïbes",
+    "population": null,
+    "areaKm2": 10991,
+    "currencies": [
+      {
+        "code": "JMD",
+        "name": "Jamaican dollar",
+        "symbol": "$"
+      }
+    ],
+    "languages": [
+      "English",
+      "Jamaican Patois"
+    ],
+    "flagEmoji": "🇯🇲",
+    "flagPngUrl": "https://flagcdn.com/w640/jm.png",
+    "flagSvgUrl": "https://flagcdn.com/jm.svg",
+    "wikiTitleFr": "Jamaïque",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      18.25,
+      -77.5
+    ]
+  },
+  {
+    "cca2": "JP",
+    "cca3": "JPN",
+    "nameFr": "Japon",
+    "nameOfficialFr": "Japon",
+    "nameEn": "Japan",
+    "nameNative": "日本",
+    "namePulaar": null,
+    "capitalFr": "Tokyo",
+    "capitalEn": "Tokyo",
+    "continent": "Asie",
+    "subregionFr": "Eastern Asia",
+    "population": null,
+    "areaKm2": 377930,
+    "currencies": [
+      {
+        "code": "JPY",
+        "name": "Japanese yen",
+        "symbol": "¥"
+      }
+    ],
+    "languages": [
+      "Japanese"
+    ],
+    "flagEmoji": "🇯🇵",
+    "flagPngUrl": "https://flagcdn.com/w640/jp.png",
+    "flagSvgUrl": "https://flagcdn.com/jp.svg",
+    "wikiTitleFr": "Japon",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      36,
+      138
+    ]
+  },
+  {
+    "cca2": "JO",
+    "cca3": "JOR",
+    "nameFr": "Jordanie",
+    "nameOfficialFr": "Royaume hachémite de Jordanie",
+    "nameEn": "Jordan",
+    "nameNative": "الأردن",
+    "namePulaar": null,
+    "capitalFr": "Amman",
+    "capitalEn": "Amman",
+    "continent": "Asie",
+    "subregionFr": "Western Asia",
+    "population": null,
+    "areaKm2": 89342,
+    "currencies": [
+      {
+        "code": "JOD",
+        "name": "Jordanian dinar",
+        "symbol": "د.ا"
+      }
+    ],
+    "languages": [
+      "Arabic"
+    ],
+    "flagEmoji": "🇯🇴",
+    "flagPngUrl": "https://flagcdn.com/w640/jo.png",
+    "flagSvgUrl": "https://flagcdn.com/jo.svg",
+    "wikiTitleFr": "Jordanie",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      31,
+      36
+    ]
+  },
+  {
+    "cca2": "KZ",
+    "cca3": "KAZ",
+    "nameFr": "Kazakhstan",
+    "nameOfficialFr": "République du Kazakhstan",
+    "nameEn": "Kazakhstan",
+    "nameNative": "Қазақстан",
+    "namePulaar": null,
+    "capitalFr": "Astana",
+    "capitalEn": "Astana",
+    "continent": "Asie",
+    "subregionFr": "Central Asia",
+    "population": null,
+    "areaKm2": 2724900,
+    "currencies": [
+      {
+        "code": "KZT",
+        "name": "Kazakhstani tenge",
+        "symbol": "₸"
+      }
+    ],
+    "languages": [
+      "Kazakh",
+      "Russian"
+    ],
+    "flagEmoji": "🇰🇿",
+    "flagPngUrl": "https://flagcdn.com/w640/kz.png",
+    "flagSvgUrl": "https://flagcdn.com/kz.svg",
+    "wikiTitleFr": "Kazakhstan",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      48,
+      68
+    ]
+  },
+  {
+    "cca2": "KE",
+    "cca3": "KEN",
+    "nameFr": "Kenya",
+    "nameOfficialFr": "République du Kenya",
+    "nameEn": "Kenya",
+    "nameNative": "Kenya",
+    "namePulaar": null,
+    "capitalFr": "Nairobi",
+    "capitalEn": "Nairobi",
+    "continent": "Afrique",
+    "subregionFr": "Afrique de l’Est",
+    "population": null,
+    "areaKm2": 580367,
+    "currencies": [
+      {
+        "code": "KES",
+        "name": "Kenyan shilling",
+        "symbol": "Sh"
+      }
+    ],
+    "languages": [
+      "English",
+      "Swahili"
+    ],
+    "flagEmoji": "🇰🇪",
+    "flagPngUrl": "https://flagcdn.com/w640/ke.png",
+    "flagSvgUrl": "https://flagcdn.com/ke.svg",
+    "wikiTitleFr": "Kenya",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      1,
+      38
+    ]
+  },
+  {
+    "cca2": "KG",
+    "cca3": "KGZ",
+    "nameFr": "Kirghizistan",
+    "nameOfficialFr": "République kirghize",
+    "nameEn": "Kyrgyzstan",
+    "nameNative": "Кыргызстан",
+    "namePulaar": null,
+    "capitalFr": "Bishkek",
+    "capitalEn": "Bishkek",
+    "continent": "Asie",
+    "subregionFr": "Central Asia",
+    "population": null,
+    "areaKm2": 199951,
+    "currencies": [
+      {
+        "code": "KGS",
+        "name": "Kyrgyzstani som",
+        "symbol": "с"
+      }
+    ],
+    "languages": [
+      "Kyrgyz",
+      "Russian"
+    ],
+    "flagEmoji": "🇰🇬",
+    "flagPngUrl": "https://flagcdn.com/w640/kg.png",
+    "flagSvgUrl": "https://flagcdn.com/kg.svg",
+    "wikiTitleFr": "Kirghizistan",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      41,
+      75
+    ]
+  },
+  {
+    "cca2": "KI",
+    "cca3": "KIR",
+    "nameFr": "Kiribati",
+    "nameOfficialFr": "République de Kiribati",
+    "nameEn": "Kiribati",
+    "nameNative": "Kiribati",
+    "namePulaar": null,
+    "capitalFr": "South Tarawa",
+    "capitalEn": "South Tarawa",
+    "continent": "Océanie",
+    "subregionFr": "Micronesia",
+    "population": null,
+    "areaKm2": 811,
+    "currencies": [
+      {
+        "code": "AUD",
+        "name": "Australian dollar",
+        "symbol": "$"
+      },
+      {
+        "code": "KID",
+        "name": "Kiribati dollar",
+        "symbol": "$"
+      }
+    ],
+    "languages": [
+      "English",
+      "Gilbertese"
+    ],
+    "flagEmoji": "🇰🇮",
+    "flagPngUrl": "https://flagcdn.com/w640/ki.png",
+    "flagSvgUrl": "https://flagcdn.com/ki.svg",
+    "wikiTitleFr": "Kiribati",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      1.41666666,
+      173
+    ]
+  },
+  {
+    "cca2": "KW",
+    "cca3": "KWT",
+    "nameFr": "Koweït",
+    "nameOfficialFr": "État du Koweït",
+    "nameEn": "Kuwait",
+    "nameNative": "الكويت",
+    "namePulaar": null,
+    "capitalFr": "Kuwait City",
+    "capitalEn": "Kuwait City",
+    "continent": "Asie",
+    "subregionFr": "Western Asia",
+    "population": null,
+    "areaKm2": 17818,
+    "currencies": [
+      {
+        "code": "KWD",
+        "name": "Kuwaiti dinar",
+        "symbol": "د.ك"
+      }
+    ],
+    "languages": [
+      "Arabic"
+    ],
+    "flagEmoji": "🇰🇼",
+    "flagPngUrl": "https://flagcdn.com/w640/kw.png",
+    "flagSvgUrl": "https://flagcdn.com/kw.svg",
+    "wikiTitleFr": "Koweït",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      29.5,
+      45.75
+    ]
+  },
+  {
+    "cca2": "LA",
+    "cca3": "LAO",
+    "nameFr": "Laos",
+    "nameOfficialFr": "République démocratique populaire lao",
+    "nameEn": "Laos",
+    "nameNative": "ສປປລາວ",
+    "namePulaar": null,
+    "capitalFr": "Vientiane",
+    "capitalEn": "Vientiane",
+    "continent": "Asie",
+    "subregionFr": "South-Eastern Asia",
+    "population": null,
+    "areaKm2": 236800,
+    "currencies": [
+      {
+        "code": "LAK",
+        "name": "Lao kip",
+        "symbol": "₭"
+      }
+    ],
+    "languages": [
+      "Lao"
+    ],
+    "flagEmoji": "🇱🇦",
+    "flagPngUrl": "https://flagcdn.com/w640/la.png",
+    "flagSvgUrl": "https://flagcdn.com/la.svg",
+    "wikiTitleFr": "Laos",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      18,
+      105
+    ]
+  },
+  {
+    "cca2": "LS",
+    "cca3": "LSO",
+    "nameFr": "Lesotho",
+    "nameOfficialFr": "Royaume du Lesotho",
+    "nameEn": "Lesotho",
+    "nameNative": "Lesotho",
+    "namePulaar": null,
+    "capitalFr": "Maseru",
+    "capitalEn": "Maseru",
+    "continent": "Afrique",
+    "subregionFr": "Afrique australe",
+    "population": null,
+    "areaKm2": 30355,
+    "currencies": [
+      {
+        "code": "LSL",
+        "name": "Lesotho loti",
+        "symbol": "L"
+      },
+      {
+        "code": "ZAR",
+        "name": "South African rand",
+        "symbol": "R"
+      }
+    ],
+    "languages": [
+      "English",
+      "Sotho"
+    ],
+    "flagEmoji": "🇱🇸",
+    "flagPngUrl": "https://flagcdn.com/w640/ls.png",
+    "flagSvgUrl": "https://flagcdn.com/ls.svg",
+    "wikiTitleFr": "Lesotho",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      -29.5,
+      28.5
+    ]
+  },
+  {
+    "cca2": "LV",
+    "cca3": "LVA",
+    "nameFr": "Lettonie",
+    "nameOfficialFr": "République de Lettonie",
+    "nameEn": "Latvia",
+    "nameNative": "Latvija",
+    "namePulaar": null,
+    "capitalFr": "Riga",
+    "capitalEn": "Riga",
+    "continent": "Europe",
+    "subregionFr": "Northern Europe",
+    "population": null,
+    "areaKm2": 64559,
+    "currencies": [
+      {
+        "code": "EUR",
+        "name": "Euro",
+        "symbol": "€"
+      }
+    ],
+    "languages": [
+      "Latvian"
+    ],
+    "flagEmoji": "🇱🇻",
+    "flagPngUrl": "https://flagcdn.com/w640/lv.png",
+    "flagSvgUrl": "https://flagcdn.com/lv.svg",
+    "wikiTitleFr": "Lettonie",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      57,
+      25
+    ]
+  },
+  {
+    "cca2": "LB",
+    "cca3": "LBN",
+    "nameFr": "Liban",
+    "nameOfficialFr": "République libanaise",
+    "nameEn": "Lebanon",
+    "nameNative": "لبنان",
+    "namePulaar": null,
+    "capitalFr": "Beirut",
+    "capitalEn": "Beirut",
+    "continent": "Asie",
+    "subregionFr": "Western Asia",
+    "population": null,
+    "areaKm2": 10452,
+    "currencies": [
+      {
+        "code": "LBP",
+        "name": "Lebanese pound",
+        "symbol": "ل.ل"
+      }
+    ],
+    "languages": [
+      "Arabic",
+      "French"
+    ],
+    "flagEmoji": "🇱🇧",
+    "flagPngUrl": "https://flagcdn.com/w640/lb.png",
+    "flagSvgUrl": "https://flagcdn.com/lb.svg",
+    "wikiTitleFr": "Liban",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      33.83333333,
+      35.83333333
+    ]
+  },
+  {
+    "cca2": "LR",
+    "cca3": "LBR",
+    "nameFr": "Liberia",
+    "nameOfficialFr": "République du Libéria",
+    "nameEn": "Liberia",
+    "nameNative": "Liberia",
+    "namePulaar": null,
+    "capitalFr": "Monrovia",
+    "capitalEn": "Monrovia",
+    "continent": "Afrique",
+    "subregionFr": "Afrique de l’Ouest",
+    "population": null,
+    "areaKm2": 111369,
+    "currencies": [
+      {
+        "code": "LRD",
+        "name": "Liberian dollar",
+        "symbol": "$"
+      }
+    ],
+    "languages": [
+      "English"
+    ],
+    "flagEmoji": "🇱🇷",
+    "flagPngUrl": "https://flagcdn.com/w640/lr.png",
+    "flagSvgUrl": "https://flagcdn.com/lr.svg",
+    "wikiTitleFr": "Liberia",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      6.5,
+      -9.5
+    ]
+  },
+  {
+    "cca2": "LY",
+    "cca3": "LBY",
+    "nameFr": "Libye",
+    "nameOfficialFr": "Grande République arabe libyenne populaire et socialiste",
+    "nameEn": "Libya",
+    "nameNative": "ليبيا",
+    "namePulaar": null,
+    "capitalFr": "Tripoli",
+    "capitalEn": "Tripoli",
+    "continent": "Afrique",
+    "subregionFr": "Afrique du Nord",
+    "population": null,
+    "areaKm2": 1759540,
+    "currencies": [
+      {
+        "code": "LYD",
+        "name": "Libyan dinar",
+        "symbol": "ل.د"
+      }
+    ],
+    "languages": [
+      "Arabic"
+    ],
+    "flagEmoji": "🇱🇾",
+    "flagPngUrl": "https://flagcdn.com/w640/ly.png",
+    "flagSvgUrl": "https://flagcdn.com/ly.svg",
+    "wikiTitleFr": "Libye",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      25,
+      17
+    ]
+  },
+  {
+    "cca2": "LI",
+    "cca3": "LIE",
+    "nameFr": "Liechtenstein",
+    "nameOfficialFr": "Principauté du Liechtenstein",
+    "nameEn": "Liechtenstein",
+    "nameNative": "Liechtenstein",
+    "namePulaar": null,
+    "capitalFr": "Vaduz",
+    "capitalEn": "Vaduz",
+    "continent": "Europe",
+    "subregionFr": "Western Europe",
+    "population": null,
+    "areaKm2": 160,
+    "currencies": [
+      {
+        "code": "CHF",
+        "name": "Swiss franc",
+        "symbol": "Fr"
+      }
+    ],
+    "languages": [
+      "German"
+    ],
+    "flagEmoji": "🇱🇮",
+    "flagPngUrl": "https://flagcdn.com/w640/li.png",
+    "flagSvgUrl": "https://flagcdn.com/li.svg",
+    "wikiTitleFr": "Liechtenstein",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      47.26666666,
+      9.53333333
+    ]
+  },
+  {
+    "cca2": "LT",
+    "cca3": "LTU",
+    "nameFr": "Lituanie",
+    "nameOfficialFr": "République de Lituanie",
+    "nameEn": "Lithuania",
+    "nameNative": "Lietuva",
+    "namePulaar": null,
+    "capitalFr": "Vilnius",
+    "capitalEn": "Vilnius",
+    "continent": "Europe",
+    "subregionFr": "Northern Europe",
+    "population": null,
+    "areaKm2": 65300,
+    "currencies": [
+      {
+        "code": "EUR",
+        "name": "Euro",
+        "symbol": "€"
+      }
+    ],
+    "languages": [
+      "Lithuanian"
+    ],
+    "flagEmoji": "🇱🇹",
+    "flagPngUrl": "https://flagcdn.com/w640/lt.png",
+    "flagSvgUrl": "https://flagcdn.com/lt.svg",
+    "wikiTitleFr": "Lituanie",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      56,
+      24
+    ]
+  },
+  {
+    "cca2": "LU",
+    "cca3": "LUX",
+    "nameFr": "Luxembourg",
+    "nameOfficialFr": "Grand-Duché de Luxembourg",
+    "nameEn": "Luxembourg",
+    "nameNative": "Luxemburg",
+    "namePulaar": null,
+    "capitalFr": "Luxembourg",
+    "capitalEn": "Luxembourg",
+    "continent": "Europe",
+    "subregionFr": "Western Europe",
+    "population": null,
+    "areaKm2": 2586,
+    "currencies": [
+      {
+        "code": "EUR",
+        "name": "Euro",
+        "symbol": "€"
+      }
+    ],
+    "languages": [
+      "German",
+      "French",
+      "Luxembourgish"
+    ],
+    "flagEmoji": "🇱🇺",
+    "flagPngUrl": "https://flagcdn.com/w640/lu.png",
+    "flagSvgUrl": "https://flagcdn.com/lu.svg",
+    "wikiTitleFr": "Luxembourg",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      49.75,
+      6.16666666
+    ]
+  },
+  {
+    "cca2": "MK",
+    "cca3": "MKD",
+    "nameFr": "Macédoine du Nord",
+    "nameOfficialFr": "République de Macédoine du Nord",
+    "nameEn": "North Macedonia",
+    "nameNative": "Македонија",
+    "namePulaar": null,
+    "capitalFr": "Skopje",
+    "capitalEn": "Skopje",
+    "continent": "Europe",
+    "subregionFr": "Southeast Europe",
+    "population": null,
+    "areaKm2": 25713,
+    "currencies": [
+      {
+        "code": "MKD",
+        "name": "denar",
+        "symbol": "den"
+      }
+    ],
+    "languages": [
+      "Macedonian"
+    ],
+    "flagEmoji": "🇲🇰",
+    "flagPngUrl": "https://flagcdn.com/w640/mk.png",
+    "flagSvgUrl": "https://flagcdn.com/mk.svg",
+    "wikiTitleFr": "Macédoine du Nord",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      41.83333333,
+      22
+    ]
+  },
+  {
+    "cca2": "MG",
+    "cca3": "MDG",
+    "nameFr": "Madagascar",
+    "nameOfficialFr": "République de Madagascar",
+    "nameEn": "Madagascar",
+    "nameNative": "Madagascar",
+    "namePulaar": null,
+    "capitalFr": "Antananarivo",
+    "capitalEn": "Antananarivo",
+    "continent": "Afrique",
+    "subregionFr": "Afrique de l’Est",
+    "population": null,
+    "areaKm2": 587041,
+    "currencies": [
+      {
+        "code": "MGA",
+        "name": "Malagasy ariary",
+        "symbol": "Ar"
+      }
+    ],
+    "languages": [
+      "French",
+      "Malagasy"
+    ],
+    "flagEmoji": "🇲🇬",
+    "flagPngUrl": "https://flagcdn.com/w640/mg.png",
+    "flagSvgUrl": "https://flagcdn.com/mg.svg",
+    "wikiTitleFr": "Madagascar",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      -20,
+      47
+    ]
+  },
+  {
+    "cca2": "MY",
+    "cca3": "MYS",
+    "nameFr": "Malaisie",
+    "nameOfficialFr": "Fédération de Malaisie",
+    "nameEn": "Malaysia",
+    "nameNative": "Malaysia",
+    "namePulaar": null,
+    "capitalFr": "Kuala Lumpur",
+    "capitalEn": "Kuala Lumpur",
+    "continent": "Asie",
+    "subregionFr": "South-Eastern Asia",
+    "population": null,
+    "areaKm2": 330803,
+    "currencies": [
+      {
+        "code": "MYR",
+        "name": "Malaysian ringgit",
+        "symbol": "RM"
+      }
+    ],
+    "languages": [
+      "English",
+      "Malay"
+    ],
+    "flagEmoji": "🇲🇾",
+    "flagPngUrl": "https://flagcdn.com/w640/my.png",
+    "flagSvgUrl": "https://flagcdn.com/my.svg",
+    "wikiTitleFr": "Malaisie",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      2.5,
+      112.5
+    ]
+  },
+  {
+    "cca2": "MW",
+    "cca3": "MWI",
+    "nameFr": "Malawi",
+    "nameOfficialFr": "République du Malawi",
+    "nameEn": "Malawi",
+    "nameNative": "Malawi",
+    "namePulaar": null,
+    "capitalFr": "Lilongwe",
+    "capitalEn": "Lilongwe",
+    "continent": "Afrique",
+    "subregionFr": "Afrique de l’Est",
+    "population": null,
+    "areaKm2": 118484,
+    "currencies": [
+      {
+        "code": "MWK",
+        "name": "Malawian kwacha",
+        "symbol": "MK"
+      }
+    ],
+    "languages": [
+      "English",
+      "Chewa"
+    ],
+    "flagEmoji": "🇲🇼",
+    "flagPngUrl": "https://flagcdn.com/w640/mw.png",
+    "flagSvgUrl": "https://flagcdn.com/mw.svg",
+    "wikiTitleFr": "Malawi",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      -13.5,
+      34
+    ]
+  },
+  {
+    "cca2": "MV",
+    "cca3": "MDV",
+    "nameFr": "Maldives",
+    "nameOfficialFr": "République des Maldives",
+    "nameEn": "Maldives",
+    "nameNative": "ދިވެހިރާއްޖޭގެ",
+    "namePulaar": null,
+    "capitalFr": "Malé",
+    "capitalEn": "Malé",
+    "continent": "Asie",
+    "subregionFr": "Southern Asia",
+    "population": null,
+    "areaKm2": 300,
+    "currencies": [
+      {
+        "code": "MVR",
+        "name": "Maldivian rufiyaa",
+        "symbol": ".ރ"
+      }
+    ],
+    "languages": [
+      "Maldivian"
+    ],
+    "flagEmoji": "🇲🇻",
+    "flagPngUrl": "https://flagcdn.com/w640/mv.png",
+    "flagSvgUrl": "https://flagcdn.com/mv.svg",
+    "wikiTitleFr": "Maldives",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      3.25,
+      73
+    ]
+  },
+  {
+    "cca2": "ML",
+    "cca3": "MLI",
+    "nameFr": "Mali",
+    "nameOfficialFr": "République du Mali",
+    "nameEn": "Mali",
+    "nameNative": "Mali",
+    "namePulaar": null,
+    "capitalFr": "Bamako",
+    "capitalEn": "Bamako",
+    "continent": "Afrique",
+    "subregionFr": "Afrique de l’Ouest",
+    "population": null,
+    "areaKm2": 1240192,
+    "currencies": [
+      {
+        "code": "XOF",
+        "name": "West African CFA franc",
+        "symbol": "Fr"
+      }
+    ],
+    "languages": [
+      "French"
+    ],
+    "flagEmoji": "🇲🇱",
+    "flagPngUrl": "https://flagcdn.com/w640/ml.png",
+    "flagSvgUrl": "https://flagcdn.com/ml.svg",
+    "wikiTitleFr": "Mali",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      17,
+      -4
+    ]
+  },
+  {
+    "cca2": "MT",
+    "cca3": "MLT",
+    "nameFr": "Malte",
+    "nameOfficialFr": "République de Malte",
+    "nameEn": "Malta",
+    "nameNative": "Malta",
+    "namePulaar": null,
+    "capitalFr": "Valletta",
+    "capitalEn": "Valletta",
+    "continent": "Europe",
+    "subregionFr": "Southern Europe",
+    "population": null,
+    "areaKm2": 316,
+    "currencies": [
+      {
+        "code": "EUR",
+        "name": "Euro",
+        "symbol": "€"
+      }
+    ],
+    "languages": [
+      "English",
+      "Maltese"
+    ],
+    "flagEmoji": "🇲🇹",
+    "flagPngUrl": "https://flagcdn.com/w640/mt.png",
+    "flagSvgUrl": "https://flagcdn.com/mt.svg",
+    "wikiTitleFr": "Malte",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      35.83333333,
+      14.58333333
+    ]
+  },
+  {
+    "cca2": "MA",
+    "cca3": "MAR",
+    "nameFr": "Maroc",
+    "nameOfficialFr": "Royaume du Maroc",
+    "nameEn": "Morocco",
+    "nameNative": "المغرب",
+    "namePulaar": null,
+    "capitalFr": "Rabat",
+    "capitalEn": "Rabat",
+    "continent": "Afrique",
+    "subregionFr": "Afrique du Nord",
+    "population": null,
+    "areaKm2": 446550,
+    "currencies": [
+      {
+        "code": "MAD",
+        "name": "Moroccan dirham",
+        "symbol": "د.م."
+      }
+    ],
+    "languages": [
+      "Arabic",
+      "Berber"
+    ],
+    "flagEmoji": "🇲🇦",
+    "flagPngUrl": "https://flagcdn.com/w640/ma.png",
+    "flagSvgUrl": "https://flagcdn.com/ma.svg",
+    "wikiTitleFr": "Maroc",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      32,
+      -5
+    ]
+  },
+  {
+    "cca2": "MR",
+    "cca3": "MRT",
+    "nameFr": "Mauritanie",
+    "nameOfficialFr": "République islamique de Mauritanie",
+    "nameEn": "Mauritania",
+    "nameNative": "موريتانيا",
+    "namePulaar": null,
+    "capitalFr": "Nouakchott",
+    "capitalEn": "Nouakchott",
+    "continent": "Afrique",
+    "subregionFr": "Afrique de l’Ouest",
+    "population": null,
+    "areaKm2": 1030700,
+    "currencies": [
+      {
+        "code": "MRU",
+        "name": "Mauritanian ouguiya",
+        "symbol": "UM"
+      }
+    ],
+    "languages": [
+      "Arabic"
+    ],
+    "flagEmoji": "🇲🇷",
+    "flagPngUrl": "https://flagcdn.com/w640/mr.png",
+    "flagSvgUrl": "https://flagcdn.com/mr.svg",
+    "wikiTitleFr": "Mauritanie",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      20,
+      -12
+    ]
+  },
+  {
+    "cca2": "MX",
+    "cca3": "MEX",
+    "nameFr": "Mexique",
+    "nameOfficialFr": "États-Unis du Mexique",
+    "nameEn": "Mexico",
+    "nameNative": "México",
+    "namePulaar": null,
+    "capitalFr": "Mexico City",
+    "capitalEn": "Mexico City",
+    "continent": "Amériques",
+    "subregionFr": "Amérique du Nord",
+    "population": null,
+    "areaKm2": 1964375,
+    "currencies": [
+      {
+        "code": "MXN",
+        "name": "Mexican peso",
+        "symbol": "$"
+      }
+    ],
+    "languages": [
+      "Spanish"
+    ],
+    "flagEmoji": "🇲🇽",
+    "flagPngUrl": "https://flagcdn.com/w640/mx.png",
+    "flagSvgUrl": "https://flagcdn.com/mx.svg",
+    "wikiTitleFr": "Mexique",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      23,
+      -102
+    ]
+  },
+  {
+    "cca2": "FM",
+    "cca3": "FSM",
+    "nameFr": "Micronésie",
+    "nameOfficialFr": "États fédérés de Micronésie",
+    "nameEn": "Micronesia",
+    "nameNative": "Micronesia",
+    "namePulaar": null,
+    "capitalFr": "Palikir",
+    "capitalEn": "Palikir",
+    "continent": "Océanie",
+    "subregionFr": "Micronesia",
+    "population": null,
+    "areaKm2": 702,
+    "currencies": [],
+    "languages": [
+      "English"
+    ],
+    "flagEmoji": "🇫🇲",
+    "flagPngUrl": "https://flagcdn.com/w640/fm.png",
+    "flagSvgUrl": "https://flagcdn.com/fm.svg",
+    "wikiTitleFr": "Micronésie",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      6.91666666,
+      158.25
+    ]
+  },
+  {
+    "cca2": "MD",
+    "cca3": "MDA",
+    "nameFr": "Moldavie",
+    "nameOfficialFr": "République de Moldavie",
+    "nameEn": "Moldova",
+    "nameNative": "Moldova",
+    "namePulaar": null,
+    "capitalFr": "Chișinău",
+    "capitalEn": "Chișinău",
+    "continent": "Europe",
+    "subregionFr": "Eastern Europe",
+    "population": null,
+    "areaKm2": 33846,
+    "currencies": [
+      {
+        "code": "MDL",
+        "name": "Moldovan leu",
+        "symbol": "L"
+      }
+    ],
+    "languages": [
+      "Moldavian"
+    ],
+    "flagEmoji": "🇲🇩",
+    "flagPngUrl": "https://flagcdn.com/w640/md.png",
+    "flagSvgUrl": "https://flagcdn.com/md.svg",
+    "wikiTitleFr": "Moldavie",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      47,
+      29
+    ]
+  },
+  {
+    "cca2": "MC",
+    "cca3": "MCO",
+    "nameFr": "Monaco",
+    "nameOfficialFr": "Principauté de Monaco",
+    "nameEn": "Monaco",
+    "nameNative": "Monaco",
+    "namePulaar": null,
+    "capitalFr": "Monaco",
+    "capitalEn": "Monaco",
+    "continent": "Europe",
+    "subregionFr": "Western Europe",
+    "population": null,
+    "areaKm2": 2.02,
+    "currencies": [
+      {
+        "code": "EUR",
+        "name": "Euro",
+        "symbol": "€"
+      }
+    ],
+    "languages": [
+      "French"
+    ],
+    "flagEmoji": "🇲🇨",
+    "flagPngUrl": "https://flagcdn.com/w640/mc.png",
+    "flagSvgUrl": "https://flagcdn.com/mc.svg",
+    "wikiTitleFr": "Monaco",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      43.73333333,
+      7.4
+    ]
+  },
+  {
+    "cca2": "MN",
+    "cca3": "MNG",
+    "nameFr": "Mongolie",
+    "nameOfficialFr": "Mongolie",
+    "nameEn": "Mongolia",
+    "nameNative": "Монгол улс",
+    "namePulaar": null,
+    "capitalFr": "Ulan Bator",
+    "capitalEn": "Ulan Bator",
+    "continent": "Asie",
+    "subregionFr": "Eastern Asia",
+    "population": null,
+    "areaKm2": 1564110,
+    "currencies": [
+      {
+        "code": "MNT",
+        "name": "Mongolian tögrög",
+        "symbol": "₮"
+      }
+    ],
+    "languages": [
+      "Mongolian"
+    ],
+    "flagEmoji": "🇲🇳",
+    "flagPngUrl": "https://flagcdn.com/w640/mn.png",
+    "flagSvgUrl": "https://flagcdn.com/mn.svg",
+    "wikiTitleFr": "Mongolie",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      46,
+      105
+    ]
+  },
+  {
+    "cca2": "ME",
+    "cca3": "MNE",
+    "nameFr": "Monténégro",
+    "nameOfficialFr": "Monténégro",
+    "nameEn": "Montenegro",
+    "nameNative": "Црна Гора",
+    "namePulaar": null,
+    "capitalFr": "Podgorica",
+    "capitalEn": "Podgorica",
+    "continent": "Europe",
+    "subregionFr": "Southeast Europe",
+    "population": null,
+    "areaKm2": 13812,
+    "currencies": [
+      {
+        "code": "EUR",
+        "name": "Euro",
+        "symbol": "€"
+      }
+    ],
+    "languages": [
+      "Montenegrin"
+    ],
+    "flagEmoji": "🇲🇪",
+    "flagPngUrl": "https://flagcdn.com/w640/me.png",
+    "flagSvgUrl": "https://flagcdn.com/me.svg",
+    "wikiTitleFr": "Monténégro",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      42.5,
+      19.3
+    ]
+  },
+  {
+    "cca2": "MZ",
+    "cca3": "MOZ",
+    "nameFr": "Mozambique",
+    "nameOfficialFr": "République du Mozambique",
+    "nameEn": "Mozambique",
+    "nameNative": "Moçambique",
+    "namePulaar": null,
+    "capitalFr": "Maputo",
+    "capitalEn": "Maputo",
+    "continent": "Afrique",
+    "subregionFr": "Afrique de l’Est",
+    "population": null,
+    "areaKm2": 801590,
+    "currencies": [
+      {
+        "code": "MZN",
+        "name": "Mozambican metical",
+        "symbol": "MT"
+      }
+    ],
+    "languages": [
+      "Portuguese"
+    ],
+    "flagEmoji": "🇲🇿",
+    "flagPngUrl": "https://flagcdn.com/w640/mz.png",
+    "flagSvgUrl": "https://flagcdn.com/mz.svg",
+    "wikiTitleFr": "Mozambique",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      -18.25,
+      35
+    ]
+  },
+  {
+    "cca2": "NA",
+    "cca3": "NAM",
+    "nameFr": "Namibie",
+    "nameOfficialFr": "République de Namibie",
+    "nameEn": "Namibia",
+    "nameNative": "Namibië",
+    "namePulaar": null,
+    "capitalFr": "Windhoek",
+    "capitalEn": "Windhoek",
+    "continent": "Afrique",
+    "subregionFr": "Afrique australe",
+    "population": null,
+    "areaKm2": 825615,
+    "currencies": [
+      {
+        "code": "NAD",
+        "name": "Namibian dollar",
+        "symbol": "$"
+      },
+      {
+        "code": "ZAR",
+        "name": "South African rand",
+        "symbol": "R"
+      }
+    ],
+    "languages": [
+      "Afrikaans",
+      "German",
+      "English",
+      "Herero",
+      "Khoekhoe",
+      "Kwangali",
+      "Lozi",
+      "Ndonga",
+      "Tswana"
+    ],
+    "flagEmoji": "🇳🇦",
+    "flagPngUrl": "https://flagcdn.com/w640/na.png",
+    "flagSvgUrl": "https://flagcdn.com/na.svg",
+    "wikiTitleFr": "Namibie",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      -22,
+      17
+    ]
+  },
+  {
+    "cca2": "NR",
+    "cca3": "NRU",
+    "nameFr": "Nauru",
+    "nameOfficialFr": "République de Nauru",
+    "nameEn": "Nauru",
+    "nameNative": "Nauru",
+    "namePulaar": null,
+    "capitalFr": "Yaren",
+    "capitalEn": "Yaren",
+    "continent": "Océanie",
+    "subregionFr": "Micronesia",
+    "population": null,
+    "areaKm2": 21,
+    "currencies": [
+      {
+        "code": "AUD",
+        "name": "Australian dollar",
+        "symbol": "$"
+      }
+    ],
+    "languages": [
+      "English",
+      "Nauru"
+    ],
+    "flagEmoji": "🇳🇷",
+    "flagPngUrl": "https://flagcdn.com/w640/nr.png",
+    "flagSvgUrl": "https://flagcdn.com/nr.svg",
+    "wikiTitleFr": "Nauru",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      -0.53333333,
+      166.91666666
+    ]
+  },
+  {
+    "cca2": "NI",
+    "cca3": "NIC",
+    "nameFr": "Nicaragua",
+    "nameOfficialFr": "République du Nicaragua",
+    "nameEn": "Nicaragua",
+    "nameNative": "Nicaragua",
+    "namePulaar": null,
+    "capitalFr": "Managua",
+    "capitalEn": "Managua",
+    "continent": "Amériques",
+    "subregionFr": "Amérique centrale",
+    "population": null,
+    "areaKm2": 130373,
+    "currencies": [
+      {
+        "code": "NIO",
+        "name": "Nicaraguan córdoba",
+        "symbol": "C$"
+      }
+    ],
+    "languages": [
+      "Spanish"
+    ],
+    "flagEmoji": "🇳🇮",
+    "flagPngUrl": "https://flagcdn.com/w640/ni.png",
+    "flagSvgUrl": "https://flagcdn.com/ni.svg",
+    "wikiTitleFr": "Nicaragua",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      13,
+      -85
+    ]
+  },
+  {
+    "cca2": "NE",
+    "cca3": "NER",
+    "nameFr": "Niger",
+    "nameOfficialFr": "République du Niger",
+    "nameEn": "Niger",
+    "nameNative": "Niger",
+    "namePulaar": null,
+    "capitalFr": "Niamey",
+    "capitalEn": "Niamey",
+    "continent": "Afrique",
+    "subregionFr": "Afrique de l’Ouest",
+    "population": null,
+    "areaKm2": 1267000,
+    "currencies": [
+      {
+        "code": "XOF",
+        "name": "West African CFA franc",
+        "symbol": "Fr"
+      }
+    ],
+    "languages": [
+      "French"
+    ],
+    "flagEmoji": "🇳🇪",
+    "flagPngUrl": "https://flagcdn.com/w640/ne.png",
+    "flagSvgUrl": "https://flagcdn.com/ne.svg",
+    "wikiTitleFr": "Niger",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      16,
+      8
+    ]
+  },
+  {
+    "cca2": "NG",
+    "cca3": "NGA",
+    "nameFr": "Nigéria",
+    "nameOfficialFr": "République fédérale du Nigeria",
+    "nameEn": "Nigeria",
+    "nameNative": "Nigeria",
+    "namePulaar": null,
+    "capitalFr": "Abuja",
+    "capitalEn": "Abuja",
+    "continent": "Afrique",
+    "subregionFr": "Afrique de l’Ouest",
+    "population": null,
+    "areaKm2": 923768,
+    "currencies": [
+      {
+        "code": "NGN",
+        "name": "Nigerian naira",
+        "symbol": "₦"
+      }
+    ],
+    "languages": [
+      "English"
+    ],
+    "flagEmoji": "🇳🇬",
+    "flagPngUrl": "https://flagcdn.com/w640/ng.png",
+    "flagSvgUrl": "https://flagcdn.com/ng.svg",
+    "wikiTitleFr": "Nigéria",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      10,
+      8
+    ]
+  },
+  {
+    "cca2": "NO",
+    "cca3": "NOR",
+    "nameFr": "Norvège",
+    "nameOfficialFr": "Royaume de Norvège",
+    "nameEn": "Norway",
+    "nameNative": "Noreg",
+    "namePulaar": null,
+    "capitalFr": "Oslo",
+    "capitalEn": "Oslo",
+    "continent": "Europe",
+    "subregionFr": "Northern Europe",
+    "population": null,
+    "areaKm2": 323802,
+    "currencies": [
+      {
+        "code": "NOK",
+        "name": "Norwegian krone",
+        "symbol": "kr"
+      }
+    ],
+    "languages": [
+      "Norwegian Nynorsk",
+      "Norwegian Bokmål",
+      "Sami"
+    ],
+    "flagEmoji": "🇳🇴",
+    "flagPngUrl": "https://flagcdn.com/w640/no.png",
+    "flagSvgUrl": "https://flagcdn.com/no.svg",
+    "wikiTitleFr": "Norvège",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      62,
+      10
+    ]
+  },
+  {
+    "cca2": "NZ",
+    "cca3": "NZL",
+    "nameFr": "Nouvelle-Zélande",
+    "nameOfficialFr": "Nouvelle-Zélande",
+    "nameEn": "New Zealand",
+    "nameNative": "New Zealand",
+    "namePulaar": null,
+    "capitalFr": "Wellington",
+    "capitalEn": "Wellington",
+    "continent": "Océanie",
+    "subregionFr": "Australia and New Zealand",
+    "population": null,
+    "areaKm2": 270467,
+    "currencies": [
+      {
+        "code": "NZD",
+        "name": "New Zealand dollar",
+        "symbol": "$"
+      }
+    ],
+    "languages": [
+      "English",
+      "Māori",
+      "New Zealand Sign Language"
+    ],
+    "flagEmoji": "🇳🇿",
+    "flagPngUrl": "https://flagcdn.com/w640/nz.png",
+    "flagSvgUrl": "https://flagcdn.com/nz.svg",
+    "wikiTitleFr": "Nouvelle-Zélande",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      -41,
+      174
+    ]
+  },
+  {
+    "cca2": "NP",
+    "cca3": "NPL",
+    "nameFr": "Népal",
+    "nameOfficialFr": "République du Népal",
+    "nameEn": "Nepal",
+    "nameNative": "नेपाल",
+    "namePulaar": null,
+    "capitalFr": "Kathmandu",
+    "capitalEn": "Kathmandu",
+    "continent": "Asie",
+    "subregionFr": "Southern Asia",
+    "population": null,
+    "areaKm2": 147181,
+    "currencies": [
+      {
+        "code": "NPR",
+        "name": "Nepalese rupee",
+        "symbol": "₨"
+      }
+    ],
+    "languages": [
+      "Nepali"
+    ],
+    "flagEmoji": "🇳🇵",
+    "flagPngUrl": "https://flagcdn.com/w640/np.png",
+    "flagSvgUrl": "https://flagcdn.com/np.svg",
+    "wikiTitleFr": "Népal",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      28,
+      84
+    ]
+  },
+  {
+    "cca2": "OM",
+    "cca3": "OMN",
+    "nameFr": "Oman",
+    "nameOfficialFr": "Sultanat d'Oman",
+    "nameEn": "Oman",
+    "nameNative": "عمان",
+    "namePulaar": null,
+    "capitalFr": "Muscat",
+    "capitalEn": "Muscat",
+    "continent": "Asie",
+    "subregionFr": "Western Asia",
+    "population": null,
+    "areaKm2": 309500,
+    "currencies": [
+      {
+        "code": "OMR",
+        "name": "Omani rial",
+        "symbol": "ر.ع."
+      }
+    ],
+    "languages": [
+      "Arabic"
+    ],
+    "flagEmoji": "🇴🇲",
+    "flagPngUrl": "https://flagcdn.com/w640/om.png",
+    "flagSvgUrl": "https://flagcdn.com/om.svg",
+    "wikiTitleFr": "Oman",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      21,
+      57
+    ]
+  },
+  {
+    "cca2": "UG",
+    "cca3": "UGA",
+    "nameFr": "Ouganda",
+    "nameOfficialFr": "République de l'Ouganda",
+    "nameEn": "Uganda",
+    "nameNative": "Uganda",
+    "namePulaar": null,
+    "capitalFr": "Kampala",
+    "capitalEn": "Kampala",
+    "continent": "Afrique",
+    "subregionFr": "Afrique de l’Est",
+    "population": null,
+    "areaKm2": 241550,
+    "currencies": [
+      {
+        "code": "UGX",
+        "name": "Ugandan shilling",
+        "symbol": "Sh"
+      }
+    ],
+    "languages": [
+      "English",
+      "Swahili"
+    ],
+    "flagEmoji": "🇺🇬",
+    "flagPngUrl": "https://flagcdn.com/w640/ug.png",
+    "flagSvgUrl": "https://flagcdn.com/ug.svg",
+    "wikiTitleFr": "Ouganda",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      1,
+      32
+    ]
+  },
+  {
+    "cca2": "UZ",
+    "cca3": "UZB",
+    "nameFr": "Ouzbékistan",
+    "nameOfficialFr": "République d'Ouzbékistan",
+    "nameEn": "Uzbekistan",
+    "nameNative": "Узбекистан",
+    "namePulaar": null,
+    "capitalFr": "Tashkent",
+    "capitalEn": "Tashkent",
+    "continent": "Asie",
+    "subregionFr": "Central Asia",
+    "population": null,
+    "areaKm2": 447400,
+    "currencies": [
+      {
+        "code": "UZS",
+        "name": "Uzbekistani soʻm",
+        "symbol": "so'm"
+      }
+    ],
+    "languages": [
+      "Russian",
+      "Uzbek"
+    ],
+    "flagEmoji": "🇺🇿",
+    "flagPngUrl": "https://flagcdn.com/w640/uz.png",
+    "flagSvgUrl": "https://flagcdn.com/uz.svg",
+    "wikiTitleFr": "Ouzbékistan",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      41,
+      64
+    ]
+  },
+  {
+    "cca2": "PK",
+    "cca3": "PAK",
+    "nameFr": "Pakistan",
+    "nameOfficialFr": "République islamique du Pakistan",
+    "nameEn": "Pakistan",
+    "nameNative": "Pakistan",
+    "namePulaar": null,
+    "capitalFr": "Islamabad",
+    "capitalEn": "Islamabad",
+    "continent": "Asie",
+    "subregionFr": "Southern Asia",
+    "population": null,
+    "areaKm2": 881912,
+    "currencies": [
+      {
+        "code": "PKR",
+        "name": "Pakistani rupee",
+        "symbol": "₨"
+      }
+    ],
+    "languages": [
+      "English",
+      "Urdu"
+    ],
+    "flagEmoji": "🇵🇰",
+    "flagPngUrl": "https://flagcdn.com/w640/pk.png",
+    "flagSvgUrl": "https://flagcdn.com/pk.svg",
+    "wikiTitleFr": "Pakistan",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      30,
+      70
+    ]
+  },
+  {
+    "cca2": "PW",
+    "cca3": "PLW",
+    "nameFr": "Palaos (Palau)",
+    "nameOfficialFr": "République des Palaos (Palau)",
+    "nameEn": "Palau",
+    "nameNative": "Palau",
+    "namePulaar": null,
+    "capitalFr": "Ngerulmud",
+    "capitalEn": "Ngerulmud",
+    "continent": "Océanie",
+    "subregionFr": "Micronesia",
+    "population": null,
+    "areaKm2": 459,
+    "currencies": [
+      {
+        "code": "USD",
+        "name": "United States dollar",
+        "symbol": "$"
+      }
+    ],
+    "languages": [
+      "English",
+      "Palauan"
+    ],
+    "flagEmoji": "🇵🇼",
+    "flagPngUrl": "https://flagcdn.com/w640/pw.png",
+    "flagSvgUrl": "https://flagcdn.com/pw.svg",
+    "wikiTitleFr": "Palaos (Palau)",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      7.5,
+      134.5
+    ]
+  },
+  {
+    "cca2": "PS",
+    "cca3": "PSE",
+    "nameFr": "Palestine",
+    "nameOfficialFr": "État de Palestine",
+    "nameEn": "Palestine",
+    "nameNative": "فلسطين",
+    "namePulaar": null,
+    "capitalFr": "Ramallah",
+    "capitalEn": "Ramallah",
+    "continent": "Asie",
+    "subregionFr": "Western Asia",
+    "population": null,
+    "areaKm2": 6220,
+    "currencies": [
+      {
+        "code": "EGP",
+        "name": "Egyptian pound",
+        "symbol": "E£"
+      },
+      {
+        "code": "ILS",
+        "name": "Israeli new shekel",
+        "symbol": "₪"
+      },
+      {
+        "code": "JOD",
+        "name": "Jordanian dinar",
+        "symbol": "JD"
+      }
+    ],
+    "languages": [
+      "Arabic"
+    ],
+    "flagEmoji": "🇵🇸",
+    "flagPngUrl": "https://flagcdn.com/w640/ps.png",
+    "flagSvgUrl": "https://flagcdn.com/ps.svg",
+    "wikiTitleFr": "Palestine",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      31.9,
+      35.2
+    ]
+  },
+  {
+    "cca2": "PA",
+    "cca3": "PAN",
+    "nameFr": "Panama",
+    "nameOfficialFr": "République du Panama",
+    "nameEn": "Panama",
+    "nameNative": "Panamá",
+    "namePulaar": null,
+    "capitalFr": "Panama City",
+    "capitalEn": "Panama City",
+    "continent": "Amériques",
+    "subregionFr": "Amérique centrale",
+    "population": null,
+    "areaKm2": 75417,
+    "currencies": [
+      {
+        "code": "PAB",
+        "name": "Panamanian balboa",
+        "symbol": "B/."
+      },
+      {
+        "code": "USD",
+        "name": "United States dollar",
+        "symbol": "$"
+      }
+    ],
+    "languages": [
+      "Spanish"
+    ],
+    "flagEmoji": "🇵🇦",
+    "flagPngUrl": "https://flagcdn.com/w640/pa.png",
+    "flagSvgUrl": "https://flagcdn.com/pa.svg",
+    "wikiTitleFr": "Panama",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      9,
+      -80
+    ]
+  },
+  {
+    "cca2": "PG",
+    "cca3": "PNG",
+    "nameFr": "Papouasie-Nouvelle-Guinée",
+    "nameOfficialFr": "État indépendant de Papouasie-Nouvelle-Guinée",
+    "nameEn": "Papua New Guinea",
+    "nameNative": "Papua New Guinea",
+    "namePulaar": null,
+    "capitalFr": "Port Moresby",
+    "capitalEn": "Port Moresby",
+    "continent": "Océanie",
+    "subregionFr": "Melanesia",
+    "population": null,
+    "areaKm2": 462840,
+    "currencies": [
+      {
+        "code": "PGK",
+        "name": "Papua New Guinean kina",
+        "symbol": "K"
+      }
+    ],
+    "languages": [
+      "English",
+      "Hiri Motu",
+      "Tok Pisin"
+    ],
+    "flagEmoji": "🇵🇬",
+    "flagPngUrl": "https://flagcdn.com/w640/pg.png",
+    "flagSvgUrl": "https://flagcdn.com/pg.svg",
+    "wikiTitleFr": "Papouasie-Nouvelle-Guinée",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      -6,
+      147
+    ]
+  },
+  {
+    "cca2": "PY",
+    "cca3": "PRY",
+    "nameFr": "Paraguay",
+    "nameOfficialFr": "République du Paraguay",
+    "nameEn": "Paraguay",
+    "nameNative": "Paraguái",
+    "namePulaar": null,
+    "capitalFr": "Asunción",
+    "capitalEn": "Asunción",
+    "continent": "Amériques",
+    "subregionFr": "Amérique du Sud",
+    "population": null,
+    "areaKm2": 406752,
+    "currencies": [
+      {
+        "code": "PYG",
+        "name": "Paraguayan guaraní",
+        "symbol": "₲"
+      }
+    ],
+    "languages": [
+      "Guaraní",
+      "Spanish"
+    ],
+    "flagEmoji": "🇵🇾",
+    "flagPngUrl": "https://flagcdn.com/w640/py.png",
+    "flagSvgUrl": "https://flagcdn.com/py.svg",
+    "wikiTitleFr": "Paraguay",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      -23,
+      -58
+    ]
+  },
+  {
+    "cca2": "NL",
+    "cca3": "NLD",
+    "nameFr": "Pays-Bas",
+    "nameOfficialFr": "Pays-Bas",
+    "nameEn": "Netherlands",
+    "nameNative": "Nederland",
+    "namePulaar": null,
+    "capitalFr": "Amsterdam",
+    "capitalEn": "Amsterdam",
+    "continent": "Europe",
+    "subregionFr": "Western Europe",
+    "population": null,
+    "areaKm2": 41850,
+    "currencies": [
+      {
+        "code": "EUR",
+        "name": "Euro",
+        "symbol": "€"
+      }
+    ],
+    "languages": [
+      "Dutch"
+    ],
+    "flagEmoji": "🇳🇱",
+    "flagPngUrl": "https://flagcdn.com/w640/nl.png",
+    "flagSvgUrl": "https://flagcdn.com/nl.svg",
+    "wikiTitleFr": "Pays-Bas",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      52.5,
+      5.75
+    ]
+  },
+  {
+    "cca2": "PH",
+    "cca3": "PHL",
+    "nameFr": "Philippines",
+    "nameOfficialFr": "République des Philippines",
+    "nameEn": "Philippines",
+    "nameNative": "Philippines",
+    "namePulaar": null,
+    "capitalFr": "Manila",
+    "capitalEn": "Manila",
+    "continent": "Asie",
+    "subregionFr": "South-Eastern Asia",
+    "population": null,
+    "areaKm2": 342353,
+    "currencies": [
+      {
+        "code": "PHP",
+        "name": "Philippine peso",
+        "symbol": "₱"
+      }
+    ],
+    "languages": [
+      "English",
+      "Filipino"
+    ],
+    "flagEmoji": "🇵🇭",
+    "flagPngUrl": "https://flagcdn.com/w640/ph.png",
+    "flagSvgUrl": "https://flagcdn.com/ph.svg",
+    "wikiTitleFr": "Philippines",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      13,
+      122
+    ]
+  },
+  {
+    "cca2": "PL",
+    "cca3": "POL",
+    "nameFr": "Pologne",
+    "nameOfficialFr": "République de Pologne",
+    "nameEn": "Poland",
+    "nameNative": "Polska",
+    "namePulaar": null,
+    "capitalFr": "Warsaw",
+    "capitalEn": "Warsaw",
+    "continent": "Europe",
+    "subregionFr": "Central Europe",
+    "population": null,
+    "areaKm2": 312679,
+    "currencies": [
+      {
+        "code": "PLN",
+        "name": "Polish złoty",
+        "symbol": "zł"
+      }
+    ],
+    "languages": [
+      "Polish"
+    ],
+    "flagEmoji": "🇵🇱",
+    "flagPngUrl": "https://flagcdn.com/w640/pl.png",
+    "flagSvgUrl": "https://flagcdn.com/pl.svg",
+    "wikiTitleFr": "Pologne",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      52,
+      20
+    ]
+  },
+  {
+    "cca2": "PT",
+    "cca3": "PRT",
+    "nameFr": "Portugal",
+    "nameOfficialFr": "République portugaise",
+    "nameEn": "Portugal",
+    "nameNative": "Portugal",
+    "namePulaar": null,
+    "capitalFr": "Lisbon",
+    "capitalEn": "Lisbon",
+    "continent": "Europe",
+    "subregionFr": "Southern Europe",
+    "population": null,
+    "areaKm2": 92090,
+    "currencies": [
+      {
+        "code": "EUR",
+        "name": "Euro",
+        "symbol": "€"
+      }
+    ],
+    "languages": [
+      "Portuguese"
+    ],
+    "flagEmoji": "🇵🇹",
+    "flagPngUrl": "https://flagcdn.com/w640/pt.png",
+    "flagSvgUrl": "https://flagcdn.com/pt.svg",
+    "wikiTitleFr": "Portugal",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      39.5,
+      -8
+    ]
+  },
+  {
+    "cca2": "PE",
+    "cca3": "PER",
+    "nameFr": "Pérou",
+    "nameOfficialFr": "République du Pérou",
+    "nameEn": "Peru",
+    "nameNative": "Piruw",
+    "namePulaar": null,
+    "capitalFr": "Lima",
+    "capitalEn": "Lima",
+    "continent": "Amériques",
+    "subregionFr": "Amérique du Sud",
+    "population": null,
+    "areaKm2": 1285216,
+    "currencies": [
+      {
+        "code": "PEN",
+        "name": "Peruvian sol",
+        "symbol": "S/."
+      }
+    ],
+    "languages": [
+      "Aymara",
+      "Quechua",
+      "Spanish"
+    ],
+    "flagEmoji": "🇵🇪",
+    "flagPngUrl": "https://flagcdn.com/w640/pe.png",
+    "flagSvgUrl": "https://flagcdn.com/pe.svg",
+    "wikiTitleFr": "Pérou",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      -10,
+      -76
+    ]
+  },
+  {
+    "cca2": "QA",
+    "cca3": "QAT",
+    "nameFr": "Qatar",
+    "nameOfficialFr": "État du Qatar",
+    "nameEn": "Qatar",
+    "nameNative": "قطر",
+    "namePulaar": null,
+    "capitalFr": "Doha",
+    "capitalEn": "Doha",
+    "continent": "Asie",
+    "subregionFr": "Western Asia",
+    "population": null,
+    "areaKm2": 11586,
+    "currencies": [
+      {
+        "code": "QAR",
+        "name": "Qatari riyal",
+        "symbol": "ر.ق"
+      }
+    ],
+    "languages": [
+      "Arabic"
+    ],
+    "flagEmoji": "🇶🇦",
+    "flagPngUrl": "https://flagcdn.com/w640/qa.png",
+    "flagSvgUrl": "https://flagcdn.com/qa.svg",
+    "wikiTitleFr": "Qatar",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      25.5,
+      51.25
+    ]
+  },
+  {
+    "cca2": "RO",
+    "cca3": "ROU",
+    "nameFr": "Roumanie",
+    "nameOfficialFr": "Roumanie",
+    "nameEn": "Romania",
+    "nameNative": "România",
+    "namePulaar": null,
+    "capitalFr": "Bucharest",
+    "capitalEn": "Bucharest",
+    "continent": "Europe",
+    "subregionFr": "Southeast Europe",
+    "population": null,
+    "areaKm2": 238391,
+    "currencies": [
+      {
+        "code": "RON",
+        "name": "Romanian leu",
+        "symbol": "lei"
+      }
+    ],
+    "languages": [
+      "Romanian"
+    ],
+    "flagEmoji": "🇷🇴",
+    "flagPngUrl": "https://flagcdn.com/w640/ro.png",
+    "flagSvgUrl": "https://flagcdn.com/ro.svg",
+    "wikiTitleFr": "Roumanie",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      46,
+      25
+    ]
+  },
+  {
+    "cca2": "GB",
+    "cca3": "GBR",
+    "nameFr": "Royaume-Uni",
+    "nameOfficialFr": "Royaume-Uni de Grande-Bretagne et d'Irlande du Nord",
+    "nameEn": "United Kingdom",
+    "nameNative": "United Kingdom",
+    "namePulaar": null,
+    "capitalFr": "London",
+    "capitalEn": "London",
+    "continent": "Europe",
+    "subregionFr": "Northern Europe",
+    "population": null,
+    "areaKm2": 242900,
+    "currencies": [
+      {
+        "code": "GBP",
+        "name": "British pound",
+        "symbol": "£"
+      }
+    ],
+    "languages": [
+      "English"
+    ],
+    "flagEmoji": "🇬🇧",
+    "flagPngUrl": "https://flagcdn.com/w640/gb.png",
+    "flagSvgUrl": "https://flagcdn.com/gb.svg",
+    "wikiTitleFr": "Royaume-Uni",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      54,
+      -2
+    ]
+  },
+  {
+    "cca2": "RU",
+    "cca3": "RUS",
+    "nameFr": "Russie",
+    "nameOfficialFr": "Fédération de Russie",
+    "nameEn": "Russia",
+    "nameNative": "Россия",
+    "namePulaar": null,
+    "capitalFr": "Moscow",
+    "capitalEn": "Moscow",
+    "continent": "Europe",
+    "subregionFr": "Eastern Europe",
+    "population": null,
+    "areaKm2": 17098242,
+    "currencies": [
+      {
+        "code": "RUB",
+        "name": "Russian ruble",
+        "symbol": "₽"
+      }
+    ],
+    "languages": [
+      "Russian"
+    ],
+    "flagEmoji": "🇷🇺",
+    "flagPngUrl": "https://flagcdn.com/w640/ru.png",
+    "flagSvgUrl": "https://flagcdn.com/ru.svg",
+    "wikiTitleFr": "Russie",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      60,
+      100
+    ]
+  },
+  {
+    "cca2": "RW",
+    "cca3": "RWA",
+    "nameFr": "Rwanda",
+    "nameOfficialFr": "République rwandaise",
+    "nameEn": "Rwanda",
+    "nameNative": "Rwanda",
+    "namePulaar": null,
+    "capitalFr": "Kigali",
+    "capitalEn": "Kigali",
+    "continent": "Afrique",
+    "subregionFr": "Afrique de l’Est",
+    "population": null,
+    "areaKm2": 26338,
+    "currencies": [
+      {
+        "code": "RWF",
+        "name": "Rwandan franc",
+        "symbol": "Fr"
+      }
+    ],
+    "languages": [
+      "English",
+      "French",
+      "Kinyarwanda"
+    ],
+    "flagEmoji": "🇷🇼",
+    "flagPngUrl": "https://flagcdn.com/w640/rw.png",
+    "flagSvgUrl": "https://flagcdn.com/rw.svg",
+    "wikiTitleFr": "Rwanda",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      -2,
+      30
+    ]
+  },
+  {
+    "cca2": "CF",
+    "cca3": "CAF",
+    "nameFr": "République centrafricaine",
+    "nameOfficialFr": "République centrafricaine",
+    "nameEn": "Central African Republic",
+    "nameNative": "République centrafricaine",
+    "namePulaar": null,
+    "capitalFr": "Bangui",
+    "capitalEn": "Bangui",
+    "continent": "Afrique",
+    "subregionFr": "Afrique centrale",
+    "population": null,
+    "areaKm2": 622984,
+    "currencies": [
+      {
+        "code": "XAF",
+        "name": "Central African CFA franc",
+        "symbol": "Fr"
+      }
+    ],
+    "languages": [
+      "French",
+      "Sango"
+    ],
+    "flagEmoji": "🇨🇫",
+    "flagPngUrl": "https://flagcdn.com/w640/cf.png",
+    "flagSvgUrl": "https://flagcdn.com/cf.svg",
+    "wikiTitleFr": "République centrafricaine",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      7,
+      21
+    ]
+  },
+  {
+    "cca2": "DO",
+    "cca3": "DOM",
+    "nameFr": "République dominicaine",
+    "nameOfficialFr": "République Dominicaine",
+    "nameEn": "Dominican Republic",
+    "nameNative": "República Dominicana",
+    "namePulaar": null,
+    "capitalFr": "Santo Domingo",
+    "capitalEn": "Santo Domingo",
+    "continent": "Amériques",
+    "subregionFr": "Caraïbes",
+    "population": null,
+    "areaKm2": 48671,
+    "currencies": [
+      {
+        "code": "DOP",
+        "name": "Dominican peso",
+        "symbol": "$"
+      }
+    ],
+    "languages": [
+      "Spanish"
+    ],
+    "flagEmoji": "🇩🇴",
+    "flagPngUrl": "https://flagcdn.com/w640/do.png",
+    "flagSvgUrl": "https://flagcdn.com/do.svg",
+    "wikiTitleFr": "République dominicaine",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      19,
+      -70.66666666
+    ]
+  },
+  {
+    "cca2": "KN",
+    "cca3": "KNA",
+    "nameFr": "Saint-Christophe-et-Niévès",
+    "nameOfficialFr": "Fédération de Saint-Christophe-et-Niévès",
+    "nameEn": "Saint Kitts and Nevis",
+    "nameNative": "Saint Kitts and Nevis",
+    "namePulaar": null,
+    "capitalFr": "Basseterre",
+    "capitalEn": "Basseterre",
+    "continent": "Amériques",
+    "subregionFr": "Caraïbes",
+    "population": null,
+    "areaKm2": 261,
+    "currencies": [
+      {
+        "code": "XCD",
+        "name": "Eastern Caribbean dollar",
+        "symbol": "$"
+      }
+    ],
+    "languages": [
+      "English"
+    ],
+    "flagEmoji": "🇰🇳",
+    "flagPngUrl": "https://flagcdn.com/w640/kn.png",
+    "flagSvgUrl": "https://flagcdn.com/kn.svg",
+    "wikiTitleFr": "Saint-Christophe-et-Niévès",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      17.33333333,
+      -62.75
+    ]
+  },
+  {
+    "cca2": "SM",
+    "cca3": "SMR",
+    "nameFr": "Saint-Marin",
+    "nameOfficialFr": "République de Saint-Marin",
+    "nameEn": "San Marino",
+    "nameNative": "San Marino",
+    "namePulaar": null,
+    "capitalFr": "City of San Marino",
+    "capitalEn": "City of San Marino",
+    "continent": "Europe",
+    "subregionFr": "Southern Europe",
+    "population": null,
+    "areaKm2": 61,
+    "currencies": [
+      {
+        "code": "EUR",
+        "name": "Euro",
+        "symbol": "€"
+      }
+    ],
+    "languages": [
+      "Italian"
+    ],
+    "flagEmoji": "🇸🇲",
+    "flagPngUrl": "https://flagcdn.com/w640/sm.png",
+    "flagSvgUrl": "https://flagcdn.com/sm.svg",
+    "wikiTitleFr": "Saint-Marin",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      43.76666666,
+      12.41666666
+    ]
+  },
+  {
+    "cca2": "VC",
+    "cca3": "VCT",
+    "nameFr": "Saint-Vincent-et-les-Grenadines",
+    "nameOfficialFr": "Saint-Vincent-et-les Grenadines",
+    "nameEn": "Saint Vincent and the Grenadines",
+    "nameNative": "Saint Vincent and the Grenadines",
+    "namePulaar": null,
+    "capitalFr": "Kingstown",
+    "capitalEn": "Kingstown",
+    "continent": "Amériques",
+    "subregionFr": "Caraïbes",
+    "population": null,
+    "areaKm2": 389,
+    "currencies": [
+      {
+        "code": "XCD",
+        "name": "Eastern Caribbean dollar",
+        "symbol": "$"
+      }
+    ],
+    "languages": [
+      "English"
+    ],
+    "flagEmoji": "🇻🇨",
+    "flagPngUrl": "https://flagcdn.com/w640/vc.png",
+    "flagSvgUrl": "https://flagcdn.com/vc.svg",
+    "wikiTitleFr": "Saint-Vincent-et-les-Grenadines",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      13.25,
+      -61.2
+    ]
+  },
+  {
+    "cca2": "LC",
+    "cca3": "LCA",
+    "nameFr": "Sainte-Lucie",
+    "nameOfficialFr": "Sainte-Lucie",
+    "nameEn": "Saint Lucia",
+    "nameNative": "Saint Lucia",
+    "namePulaar": null,
+    "capitalFr": "Castries",
+    "capitalEn": "Castries",
+    "continent": "Amériques",
+    "subregionFr": "Caraïbes",
+    "population": null,
+    "areaKm2": 616,
+    "currencies": [
+      {
+        "code": "XCD",
+        "name": "Eastern Caribbean dollar",
+        "symbol": "$"
+      }
+    ],
+    "languages": [
+      "English"
+    ],
+    "flagEmoji": "🇱🇨",
+    "flagPngUrl": "https://flagcdn.com/w640/lc.png",
+    "flagSvgUrl": "https://flagcdn.com/lc.svg",
+    "wikiTitleFr": "Sainte-Lucie",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      13.88333333,
+      -60.96666666
+    ]
+  },
+  {
+    "cca2": "SV",
+    "cca3": "SLV",
+    "nameFr": "Salvador",
+    "nameOfficialFr": "République du Salvador",
+    "nameEn": "El Salvador",
+    "nameNative": "El Salvador",
+    "namePulaar": null,
+    "capitalFr": "San Salvador",
+    "capitalEn": "San Salvador",
+    "continent": "Amériques",
+    "subregionFr": "Amérique centrale",
+    "population": null,
+    "areaKm2": 21041,
+    "currencies": [
+      {
+        "code": "USD",
+        "name": "United States dollar",
+        "symbol": "$"
+      }
+    ],
+    "languages": [
+      "Spanish"
+    ],
+    "flagEmoji": "🇸🇻",
+    "flagPngUrl": "https://flagcdn.com/w640/sv.png",
+    "flagSvgUrl": "https://flagcdn.com/sv.svg",
+    "wikiTitleFr": "Salvador",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      13.83333333,
+      -88.91666666
+    ]
+  },
+  {
+    "cca2": "WS",
+    "cca3": "WSM",
+    "nameFr": "Samoa",
+    "nameOfficialFr": "Samoa",
+    "nameEn": "Samoa",
+    "nameNative": "Samoa",
+    "namePulaar": null,
+    "capitalFr": "Apia",
+    "capitalEn": "Apia",
+    "continent": "Océanie",
+    "subregionFr": "Polynesia",
+    "population": null,
+    "areaKm2": 2842,
+    "currencies": [
+      {
+        "code": "WST",
+        "name": "Samoan tālā",
+        "symbol": "T"
+      }
+    ],
+    "languages": [
+      "English",
+      "Samoan"
+    ],
+    "flagEmoji": "🇼🇸",
+    "flagPngUrl": "https://flagcdn.com/w640/ws.png",
+    "flagSvgUrl": "https://flagcdn.com/ws.svg",
+    "wikiTitleFr": "Samoa",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      -13.58333333,
+      -172.33333333
+    ]
+  },
+  {
+    "cca2": "RS",
+    "cca3": "SRB",
+    "nameFr": "Serbie",
+    "nameOfficialFr": "République de Serbie",
+    "nameEn": "Serbia",
+    "nameNative": "Србија",
+    "namePulaar": null,
+    "capitalFr": "Belgrade",
+    "capitalEn": "Belgrade",
+    "continent": "Europe",
+    "subregionFr": "Southeast Europe",
+    "population": null,
+    "areaKm2": 88361,
+    "currencies": [
+      {
+        "code": "RSD",
+        "name": "Serbian dinar",
+        "symbol": "дин."
+      }
+    ],
+    "languages": [
+      "Serbian"
+    ],
+    "flagEmoji": "🇷🇸",
+    "flagPngUrl": "https://flagcdn.com/w640/rs.png",
+    "flagSvgUrl": "https://flagcdn.com/rs.svg",
+    "wikiTitleFr": "Serbie",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      44,
+      21
+    ]
+  },
+  {
+    "cca2": "SC",
+    "cca3": "SYC",
+    "nameFr": "Seychelles",
+    "nameOfficialFr": "République des Seychelles",
+    "nameEn": "Seychelles",
+    "nameNative": "Sesel",
+    "namePulaar": null,
+    "capitalFr": "Victoria",
+    "capitalEn": "Victoria",
+    "continent": "Afrique",
+    "subregionFr": "Afrique de l’Est",
+    "population": null,
+    "areaKm2": 452,
+    "currencies": [
+      {
+        "code": "SCR",
+        "name": "Seychellois rupee",
+        "symbol": "₨"
+      }
+    ],
+    "languages": [
+      "Seychellois Creole",
+      "English",
+      "French"
+    ],
+    "flagEmoji": "🇸🇨",
+    "flagPngUrl": "https://flagcdn.com/w640/sc.png",
+    "flagSvgUrl": "https://flagcdn.com/sc.svg",
+    "wikiTitleFr": "Seychelles",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      -4.58333333,
+      55.66666666
+    ]
+  },
+  {
+    "cca2": "SL",
+    "cca3": "SLE",
+    "nameFr": "Sierra Leone",
+    "nameOfficialFr": "République de Sierra Leone",
+    "nameEn": "Sierra Leone",
+    "nameNative": "Sierra Leone",
+    "namePulaar": null,
+    "capitalFr": "Freetown",
+    "capitalEn": "Freetown",
+    "continent": "Afrique",
+    "subregionFr": "Afrique de l’Ouest",
+    "population": null,
+    "areaKm2": 71740,
+    "currencies": [
+      {
+        "code": "SLE",
+        "name": "Sierra Leonean leone",
+        "symbol": "Le"
+      }
+    ],
+    "languages": [
+      "English"
+    ],
+    "flagEmoji": "🇸🇱",
+    "flagPngUrl": "https://flagcdn.com/w640/sl.png",
+    "flagSvgUrl": "https://flagcdn.com/sl.svg",
+    "wikiTitleFr": "Sierra Leone",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      8.5,
+      -11.5
+    ]
+  },
+  {
+    "cca2": "SG",
+    "cca3": "SGP",
+    "nameFr": "Singapour",
+    "nameOfficialFr": "République de Singapour",
+    "nameEn": "Singapore",
+    "nameNative": "Singapore",
+    "namePulaar": null,
+    "capitalFr": "Singapore",
+    "capitalEn": "Singapore",
+    "continent": "Asie",
+    "subregionFr": "South-Eastern Asia",
+    "population": null,
+    "areaKm2": 710,
+    "currencies": [
+      {
+        "code": "SGD",
+        "name": "Singapore dollar",
+        "symbol": "$"
+      }
+    ],
+    "languages": [
+      "English",
+      "Malay",
+      "Tamil",
+      "Chinese"
+    ],
+    "flagEmoji": "🇸🇬",
+    "flagPngUrl": "https://flagcdn.com/w640/sg.png",
+    "flagSvgUrl": "https://flagcdn.com/sg.svg",
+    "wikiTitleFr": "Singapour",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      1.36666666,
+      103.8
+    ]
+  },
+  {
+    "cca2": "SK",
+    "cca3": "SVK",
+    "nameFr": "Slovaquie",
+    "nameOfficialFr": "République slovaque",
+    "nameEn": "Slovakia",
+    "nameNative": "Slovensko",
+    "namePulaar": null,
+    "capitalFr": "Bratislava",
+    "capitalEn": "Bratislava",
+    "continent": "Europe",
+    "subregionFr": "Central Europe",
+    "population": null,
+    "areaKm2": 49037,
+    "currencies": [
+      {
+        "code": "EUR",
+        "name": "Euro",
+        "symbol": "€"
+      }
+    ],
+    "languages": [
+      "Slovak"
+    ],
+    "flagEmoji": "🇸🇰",
+    "flagPngUrl": "https://flagcdn.com/w640/sk.png",
+    "flagSvgUrl": "https://flagcdn.com/sk.svg",
+    "wikiTitleFr": "Slovaquie",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      48.66666666,
+      19.5
+    ]
+  },
+  {
+    "cca2": "SI",
+    "cca3": "SVN",
+    "nameFr": "Slovénie",
+    "nameOfficialFr": "République de Slovénie",
+    "nameEn": "Slovenia",
+    "nameNative": "Slovenija",
+    "namePulaar": null,
+    "capitalFr": "Ljubljana",
+    "capitalEn": "Ljubljana",
+    "continent": "Europe",
+    "subregionFr": "Central Europe",
+    "population": null,
+    "areaKm2": 20273,
+    "currencies": [
+      {
+        "code": "EUR",
+        "name": "Euro",
+        "symbol": "€"
+      }
+    ],
+    "languages": [
+      "Slovene"
+    ],
+    "flagEmoji": "🇸🇮",
+    "flagPngUrl": "https://flagcdn.com/w640/si.png",
+    "flagSvgUrl": "https://flagcdn.com/si.svg",
+    "wikiTitleFr": "Slovénie",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      46.11666666,
+      14.81666666
+    ]
+  },
+  {
+    "cca2": "SO",
+    "cca3": "SOM",
+    "nameFr": "Somalie",
+    "nameOfficialFr": "République fédérale de Somalie",
+    "nameEn": "Somalia",
+    "nameNative": "الصومال",
+    "namePulaar": null,
+    "capitalFr": "Mogadishu",
+    "capitalEn": "Mogadishu",
+    "continent": "Afrique",
+    "subregionFr": "Afrique de l’Est",
+    "population": null,
+    "areaKm2": 637657,
+    "currencies": [
+      {
+        "code": "SOS",
+        "name": "Somali shilling",
+        "symbol": "Sh"
+      }
+    ],
+    "languages": [
+      "Arabic",
+      "Somali"
+    ],
+    "flagEmoji": "🇸🇴",
+    "flagPngUrl": "https://flagcdn.com/w640/so.png",
+    "flagSvgUrl": "https://flagcdn.com/so.svg",
+    "wikiTitleFr": "Somalie",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      10,
+      49
+    ]
+  },
+  {
+    "cca2": "SD",
+    "cca3": "SDN",
+    "nameFr": "Soudan",
+    "nameOfficialFr": "République du Soudan",
+    "nameEn": "Sudan",
+    "nameNative": "السودان",
+    "namePulaar": null,
+    "capitalFr": "Khartoum",
+    "capitalEn": "Khartoum",
+    "continent": "Afrique",
+    "subregionFr": "Afrique du Nord",
+    "population": null,
+    "areaKm2": 1886068,
+    "currencies": [
+      {
+        "code": "SDG",
+        "name": "Sudanese pound",
+        "symbol": "PT"
+      }
+    ],
+    "languages": [
+      "Arabic",
+      "English"
+    ],
+    "flagEmoji": "🇸🇩",
+    "flagPngUrl": "https://flagcdn.com/w640/sd.png",
+    "flagSvgUrl": "https://flagcdn.com/sd.svg",
+    "wikiTitleFr": "Soudan",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      15,
+      30
+    ]
+  },
+  {
+    "cca2": "SS",
+    "cca3": "SSD",
+    "nameFr": "Soudan du Sud",
+    "nameOfficialFr": "République du Soudan du Sud",
+    "nameEn": "South Sudan",
+    "nameNative": "South Sudan",
+    "namePulaar": null,
+    "capitalFr": "Juba",
+    "capitalEn": "Juba",
+    "continent": "Afrique",
+    "subregionFr": "Afrique centrale",
+    "population": null,
+    "areaKm2": 619745,
+    "currencies": [
+      {
+        "code": "SSP",
+        "name": "South Sudanese pound",
+        "symbol": "£"
+      }
+    ],
+    "languages": [
+      "English"
+    ],
+    "flagEmoji": "🇸🇸",
+    "flagPngUrl": "https://flagcdn.com/w640/ss.png",
+    "flagSvgUrl": "https://flagcdn.com/ss.svg",
+    "wikiTitleFr": "Soudan du Sud",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      7,
+      30
+    ]
+  },
+  {
+    "cca2": "LK",
+    "cca3": "LKA",
+    "nameFr": "Sri Lanka",
+    "nameOfficialFr": "République démocratique socialiste du Sri Lanka",
+    "nameEn": "Sri Lanka",
+    "nameNative": "ශ්‍රී ලංකාව",
+    "namePulaar": null,
+    "capitalFr": "Colombo",
+    "capitalEn": "Colombo",
+    "continent": "Asie",
+    "subregionFr": "Southern Asia",
+    "population": null,
+    "areaKm2": 65610,
+    "currencies": [
+      {
+        "code": "LKR",
+        "name": "Sri Lankan rupee",
+        "symbol": "Rs රු"
+      }
+    ],
+    "languages": [
+      "Sinhala",
+      "Tamil"
+    ],
+    "flagEmoji": "🇱🇰",
+    "flagPngUrl": "https://flagcdn.com/w640/lk.png",
+    "flagSvgUrl": "https://flagcdn.com/lk.svg",
+    "wikiTitleFr": "Sri Lanka",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      7,
+      81
+    ]
+  },
+  {
+    "cca2": "CH",
+    "cca3": "CHE",
+    "nameFr": "Suisse",
+    "nameOfficialFr": "Confédération suisse",
+    "nameEn": "Switzerland",
+    "nameNative": "Suisse",
+    "namePulaar": null,
+    "capitalFr": "Bern",
+    "capitalEn": "Bern",
+    "continent": "Europe",
+    "subregionFr": "Western Europe",
+    "population": null,
+    "areaKm2": 41284,
+    "currencies": [
+      {
+        "code": "CHF",
+        "name": "Swiss franc",
+        "symbol": "Fr."
+      }
+    ],
+    "languages": [
+      "French",
+      "Swiss German",
+      "Italian",
+      "Romansh"
+    ],
+    "flagEmoji": "🇨🇭",
+    "flagPngUrl": "https://flagcdn.com/w640/ch.png",
+    "flagSvgUrl": "https://flagcdn.com/ch.svg",
+    "wikiTitleFr": "Suisse",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      47,
+      8
+    ]
+  },
+  {
+    "cca2": "SR",
+    "cca3": "SUR",
+    "nameFr": "Surinam",
+    "nameOfficialFr": "République du Suriname",
+    "nameEn": "Suriname",
+    "nameNative": "Suriname",
+    "namePulaar": null,
+    "capitalFr": "Paramaribo",
+    "capitalEn": "Paramaribo",
+    "continent": "Amériques",
+    "subregionFr": "Amérique du Sud",
+    "population": null,
+    "areaKm2": 163820,
+    "currencies": [
+      {
+        "code": "SRD",
+        "name": "Surinamese dollar",
+        "symbol": "$"
+      }
+    ],
+    "languages": [
+      "Dutch"
+    ],
+    "flagEmoji": "🇸🇷",
+    "flagPngUrl": "https://flagcdn.com/w640/sr.png",
+    "flagSvgUrl": "https://flagcdn.com/sr.svg",
+    "wikiTitleFr": "Surinam",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      4,
+      -56
+    ]
+  },
+  {
+    "cca2": "SE",
+    "cca3": "SWE",
+    "nameFr": "Suède",
+    "nameOfficialFr": "Royaume de Suède",
+    "nameEn": "Sweden",
+    "nameNative": "Sverige",
+    "namePulaar": null,
+    "capitalFr": "Stockholm",
+    "capitalEn": "Stockholm",
+    "continent": "Europe",
+    "subregionFr": "Northern Europe",
+    "population": null,
+    "areaKm2": 450295,
+    "currencies": [
+      {
+        "code": "SEK",
+        "name": "Swedish krona",
+        "symbol": "kr"
+      }
+    ],
+    "languages": [
+      "Swedish"
+    ],
+    "flagEmoji": "🇸🇪",
+    "flagPngUrl": "https://flagcdn.com/w640/se.png",
+    "flagSvgUrl": "https://flagcdn.com/se.svg",
+    "wikiTitleFr": "Suède",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      62,
+      15
+    ]
+  },
+  {
+    "cca2": "SY",
+    "cca3": "SYR",
+    "nameFr": "Syrie",
+    "nameOfficialFr": "République arabe syrienne",
+    "nameEn": "Syria",
+    "nameNative": "سوريا",
+    "namePulaar": null,
+    "capitalFr": "Damascus",
+    "capitalEn": "Damascus",
+    "continent": "Asie",
+    "subregionFr": "Western Asia",
+    "population": null,
+    "areaKm2": 185180,
+    "currencies": [
+      {
+        "code": "SYP",
+        "name": "Syrian pound",
+        "symbol": "£"
+      }
+    ],
+    "languages": [
+      "Arabic"
+    ],
+    "flagEmoji": "🇸🇾",
+    "flagPngUrl": "https://flagcdn.com/w640/sy.png",
+    "flagSvgUrl": "https://flagcdn.com/sy.svg",
+    "wikiTitleFr": "Syrie",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      35,
+      38
+    ]
+  },
+  {
+    "cca2": "ST",
+    "cca3": "STP",
+    "nameFr": "São Tomé et Príncipe",
+    "nameOfficialFr": "République démocratique de São Tomé et Príncipe",
+    "nameEn": "São Tomé and Príncipe",
+    "nameNative": "São Tomé e Príncipe",
+    "namePulaar": null,
+    "capitalFr": "São Tomé",
+    "capitalEn": "São Tomé",
+    "continent": "Afrique",
+    "subregionFr": "Afrique centrale",
+    "population": null,
+    "areaKm2": 964,
+    "currencies": [
+      {
+        "code": "STN",
+        "name": "São Tomé and Príncipe dobra",
+        "symbol": "Db"
+      }
+    ],
+    "languages": [
+      "Portuguese"
+    ],
+    "flagEmoji": "🇸🇹",
+    "flagPngUrl": "https://flagcdn.com/w640/st.png",
+    "flagSvgUrl": "https://flagcdn.com/st.svg",
+    "wikiTitleFr": "São Tomé et Príncipe",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      1,
+      7
+    ]
+  },
+  {
+    "cca2": "SN",
+    "cca3": "SEN",
+    "nameFr": "Sénégal",
+    "nameOfficialFr": "République du Sénégal",
+    "nameEn": "Senegal",
+    "nameNative": "Sénégal",
+    "namePulaar": "Senegaal",
+    "capitalFr": "Dakar",
+    "capitalEn": "Dakar",
+    "continent": "Afrique",
+    "subregionFr": "Afrique de l’Ouest",
+    "population": null,
+    "areaKm2": 196722,
+    "currencies": [
+      {
+        "code": "XOF",
+        "name": "West African CFA franc",
+        "symbol": "Fr"
+      }
+    ],
+    "languages": [
+      "French"
+    ],
+    "flagEmoji": "🇸🇳",
+    "flagPngUrl": "https://flagcdn.com/w640/sn.png",
+    "flagSvgUrl": "https://flagcdn.com/sn.svg",
+    "wikiTitleFr": "Sénégal",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      14,
+      -14
+    ]
+  },
+  {
+    "cca2": "TJ",
+    "cca3": "TJK",
+    "nameFr": "Tadjikistan",
+    "nameOfficialFr": "République du Tadjikistan",
+    "nameEn": "Tajikistan",
+    "nameNative": "Таджикистан",
+    "namePulaar": null,
+    "capitalFr": "Dushanbe",
+    "capitalEn": "Dushanbe",
+    "continent": "Asie",
+    "subregionFr": "Central Asia",
+    "population": null,
+    "areaKm2": 143100,
+    "currencies": [
+      {
+        "code": "TJS",
+        "name": "Tajikistani somoni",
+        "symbol": "ЅМ"
+      }
+    ],
+    "languages": [
+      "Russian",
+      "Tajik"
+    ],
+    "flagEmoji": "🇹🇯",
+    "flagPngUrl": "https://flagcdn.com/w640/tj.png",
+    "flagSvgUrl": "https://flagcdn.com/tj.svg",
+    "wikiTitleFr": "Tadjikistan",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      39,
+      71
+    ]
+  },
+  {
+    "cca2": "TZ",
+    "cca3": "TZA",
+    "nameFr": "Tanzanie",
+    "nameOfficialFr": "République unie de Tanzanie",
+    "nameEn": "Tanzania",
+    "nameNative": "Tanzania",
+    "namePulaar": null,
+    "capitalFr": "Dodoma",
+    "capitalEn": "Dodoma",
+    "continent": "Afrique",
+    "subregionFr": "Afrique de l’Est",
+    "population": null,
+    "areaKm2": 945087,
+    "currencies": [
+      {
+        "code": "TZS",
+        "name": "Tanzanian shilling",
+        "symbol": "Sh"
+      }
+    ],
+    "languages": [
+      "English",
+      "Swahili"
+    ],
+    "flagEmoji": "🇹🇿",
+    "flagPngUrl": "https://flagcdn.com/w640/tz.png",
+    "flagSvgUrl": "https://flagcdn.com/tz.svg",
+    "wikiTitleFr": "Tanzanie",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      -6,
+      35
+    ]
+  },
+  {
+    "cca2": "TD",
+    "cca3": "TCD",
+    "nameFr": "Tchad",
+    "nameOfficialFr": "République du Tchad",
+    "nameEn": "Chad",
+    "nameNative": "تشاد",
+    "namePulaar": null,
+    "capitalFr": "N'Djamena",
+    "capitalEn": "N'Djamena",
+    "continent": "Afrique",
+    "subregionFr": "Afrique centrale",
+    "population": null,
+    "areaKm2": 1284000,
+    "currencies": [
+      {
+        "code": "XAF",
+        "name": "Central African CFA franc",
+        "symbol": "Fr"
+      }
+    ],
+    "languages": [
+      "Arabic",
+      "French"
+    ],
+    "flagEmoji": "🇹🇩",
+    "flagPngUrl": "https://flagcdn.com/w640/td.png",
+    "flagSvgUrl": "https://flagcdn.com/td.svg",
+    "wikiTitleFr": "Tchad",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      15,
+      19
+    ]
+  },
+  {
+    "cca2": "CZ",
+    "cca3": "CZE",
+    "nameFr": "Tchéquie",
+    "nameOfficialFr": "République tchèque",
+    "nameEn": "Czechia",
+    "nameNative": "Česko",
+    "namePulaar": null,
+    "capitalFr": "Prague",
+    "capitalEn": "Prague",
+    "continent": "Europe",
+    "subregionFr": "Central Europe",
+    "population": null,
+    "areaKm2": 78865,
+    "currencies": [
+      {
+        "code": "CZK",
+        "name": "Czech koruna",
+        "symbol": "Kč"
+      }
+    ],
+    "languages": [
+      "Czech",
+      "Slovak"
+    ],
+    "flagEmoji": "🇨🇿",
+    "flagPngUrl": "https://flagcdn.com/w640/cz.png",
+    "flagSvgUrl": "https://flagcdn.com/cz.svg",
+    "wikiTitleFr": "Tchéquie",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      49.75,
+      15.5
+    ]
+  },
+  {
+    "cca2": "TH",
+    "cca3": "THA",
+    "nameFr": "Thaïlande",
+    "nameOfficialFr": "Royaume de Thaïlande",
+    "nameEn": "Thailand",
+    "nameNative": "ประเทศไทย",
+    "namePulaar": null,
+    "capitalFr": "Bangkok",
+    "capitalEn": "Bangkok",
+    "continent": "Asie",
+    "subregionFr": "South-Eastern Asia",
+    "population": null,
+    "areaKm2": 513120,
+    "currencies": [
+      {
+        "code": "THB",
+        "name": "Thai baht",
+        "symbol": "฿"
+      }
+    ],
+    "languages": [
+      "Thai"
+    ],
+    "flagEmoji": "🇹🇭",
+    "flagPngUrl": "https://flagcdn.com/w640/th.png",
+    "flagSvgUrl": "https://flagcdn.com/th.svg",
+    "wikiTitleFr": "Thaïlande",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      15,
+      100
+    ]
+  },
+  {
+    "cca2": "TL",
+    "cca3": "TLS",
+    "nameFr": "Timor oriental",
+    "nameOfficialFr": "République démocratique du Timor oriental",
+    "nameEn": "Timor-Leste",
+    "nameNative": "Timor-Leste",
+    "namePulaar": null,
+    "capitalFr": "Dili",
+    "capitalEn": "Dili",
+    "continent": "Asie",
+    "subregionFr": "South-Eastern Asia",
+    "population": null,
+    "areaKm2": 14874,
+    "currencies": [
+      {
+        "code": "USD",
+        "name": "United States dollar",
+        "symbol": "$"
+      }
+    ],
+    "languages": [
+      "Portuguese",
+      "Tetum"
+    ],
+    "flagEmoji": "🇹🇱",
+    "flagPngUrl": "https://flagcdn.com/w640/tl.png",
+    "flagSvgUrl": "https://flagcdn.com/tl.svg",
+    "wikiTitleFr": "Timor oriental",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      -8.83333333,
+      125.91666666
+    ]
+  },
+  {
+    "cca2": "TG",
+    "cca3": "TGO",
+    "nameFr": "Togo",
+    "nameOfficialFr": "République togolaise",
+    "nameEn": "Togo",
+    "nameNative": "Togo",
+    "namePulaar": null,
+    "capitalFr": "Lomé",
+    "capitalEn": "Lomé",
+    "continent": "Afrique",
+    "subregionFr": "Afrique de l’Ouest",
+    "population": null,
+    "areaKm2": 56785,
+    "currencies": [
+      {
+        "code": "XOF",
+        "name": "West African CFA franc",
+        "symbol": "Fr"
+      }
+    ],
+    "languages": [
+      "French"
+    ],
+    "flagEmoji": "🇹🇬",
+    "flagPngUrl": "https://flagcdn.com/w640/tg.png",
+    "flagSvgUrl": "https://flagcdn.com/tg.svg",
+    "wikiTitleFr": "Togo",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      8,
+      1.16666666
+    ]
+  },
+  {
+    "cca2": "TO",
+    "cca3": "TON",
+    "nameFr": "Tonga",
+    "nameOfficialFr": "Royaume des Tonga",
+    "nameEn": "Tonga",
+    "nameNative": "Tonga",
+    "namePulaar": null,
+    "capitalFr": "Nuku'alofa",
+    "capitalEn": "Nuku'alofa",
+    "continent": "Océanie",
+    "subregionFr": "Polynesia",
+    "population": null,
+    "areaKm2": 747,
+    "currencies": [
+      {
+        "code": "TOP",
+        "name": "Tongan paʻanga",
+        "symbol": "T$"
+      }
+    ],
+    "languages": [
+      "English",
+      "Tongan"
+    ],
+    "flagEmoji": "🇹🇴",
+    "flagPngUrl": "https://flagcdn.com/w640/to.png",
+    "flagSvgUrl": "https://flagcdn.com/to.svg",
+    "wikiTitleFr": "Tonga",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      -20,
+      -175
+    ]
+  },
+  {
+    "cca2": "TT",
+    "cca3": "TTO",
+    "nameFr": "Trinité-et-Tobago",
+    "nameOfficialFr": "République de Trinité-et-Tobago",
+    "nameEn": "Trinidad and Tobago",
+    "nameNative": "Trinidad and Tobago",
+    "namePulaar": null,
+    "capitalFr": "Port of Spain",
+    "capitalEn": "Port of Spain",
+    "continent": "Amériques",
+    "subregionFr": "Caraïbes",
+    "population": null,
+    "areaKm2": 5130,
+    "currencies": [
+      {
+        "code": "TTD",
+        "name": "Trinidad and Tobago dollar",
+        "symbol": "$"
+      }
+    ],
+    "languages": [
+      "English"
+    ],
+    "flagEmoji": "🇹🇹",
+    "flagPngUrl": "https://flagcdn.com/w640/tt.png",
+    "flagSvgUrl": "https://flagcdn.com/tt.svg",
+    "wikiTitleFr": "Trinité-et-Tobago",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      11,
+      -61
+    ]
+  },
+  {
+    "cca2": "TN",
+    "cca3": "TUN",
+    "nameFr": "Tunisie",
+    "nameOfficialFr": "République tunisienne",
+    "nameEn": "Tunisia",
+    "nameNative": "تونس",
+    "namePulaar": null,
+    "capitalFr": "Tunis",
+    "capitalEn": "Tunis",
+    "continent": "Afrique",
+    "subregionFr": "Afrique du Nord",
+    "population": null,
+    "areaKm2": 163610,
+    "currencies": [
+      {
+        "code": "TND",
+        "name": "Tunisian dinar",
+        "symbol": "د.ت"
+      }
+    ],
+    "languages": [
+      "Arabic"
+    ],
+    "flagEmoji": "🇹🇳",
+    "flagPngUrl": "https://flagcdn.com/w640/tn.png",
+    "flagSvgUrl": "https://flagcdn.com/tn.svg",
+    "wikiTitleFr": "Tunisie",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      34,
+      9
+    ]
+  },
+  {
+    "cca2": "TM",
+    "cca3": "TKM",
+    "nameFr": "Turkménistan",
+    "nameOfficialFr": "Turkménistan",
+    "nameEn": "Turkmenistan",
+    "nameNative": "Туркмения",
+    "namePulaar": null,
+    "capitalFr": "Ashgabat",
+    "capitalEn": "Ashgabat",
+    "continent": "Asie",
+    "subregionFr": "Central Asia",
+    "population": null,
+    "areaKm2": 488100,
+    "currencies": [
+      {
+        "code": "TMT",
+        "name": "Turkmenistan manat",
+        "symbol": "m"
+      }
+    ],
+    "languages": [
+      "Russian",
+      "Turkmen"
+    ],
+    "flagEmoji": "🇹🇲",
+    "flagPngUrl": "https://flagcdn.com/w640/tm.png",
+    "flagSvgUrl": "https://flagcdn.com/tm.svg",
+    "wikiTitleFr": "Turkménistan",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      40,
+      60
+    ]
+  },
+  {
+    "cca2": "TR",
+    "cca3": "TUR",
+    "nameFr": "Turquie",
+    "nameOfficialFr": "République de Turquie",
+    "nameEn": "Türkiye",
+    "nameNative": "Türkiye",
+    "namePulaar": null,
+    "capitalFr": "Ankara",
+    "capitalEn": "Ankara",
+    "continent": "Asie",
+    "subregionFr": "Western Asia",
+    "population": null,
+    "areaKm2": 783562,
+    "currencies": [
+      {
+        "code": "TRY",
+        "name": "Turkish lira",
+        "symbol": "₺"
+      }
+    ],
+    "languages": [
+      "Turkish"
+    ],
+    "flagEmoji": "🇹🇷",
+    "flagPngUrl": "https://flagcdn.com/w640/tr.png",
+    "flagSvgUrl": "https://flagcdn.com/tr.svg",
+    "wikiTitleFr": "Turquie",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      39,
+      35
+    ]
+  },
+  {
+    "cca2": "TV",
+    "cca3": "TUV",
+    "nameFr": "Tuvalu",
+    "nameOfficialFr": "Tuvalu",
+    "nameEn": "Tuvalu",
+    "nameNative": "Tuvalu",
+    "namePulaar": null,
+    "capitalFr": "Funafuti",
+    "capitalEn": "Funafuti",
+    "continent": "Océanie",
+    "subregionFr": "Polynesia",
+    "population": null,
+    "areaKm2": 26,
+    "currencies": [
+      {
+        "code": "AUD",
+        "name": "Australian dollar",
+        "symbol": "$"
+      },
+      {
+        "code": "TVD",
+        "name": "Tuvaluan dollar",
+        "symbol": "$"
+      }
+    ],
+    "languages": [
+      "English",
+      "Tuvaluan"
+    ],
+    "flagEmoji": "🇹🇻",
+    "flagPngUrl": "https://flagcdn.com/w640/tv.png",
+    "flagSvgUrl": "https://flagcdn.com/tv.svg",
+    "wikiTitleFr": "Tuvalu",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      -8,
+      178
+    ]
+  },
+  {
+    "cca2": "UA",
+    "cca3": "UKR",
+    "nameFr": "Ukraine",
+    "nameOfficialFr": "Ukraine",
+    "nameEn": "Ukraine",
+    "nameNative": "Україна",
+    "namePulaar": null,
+    "capitalFr": "Kyiv",
+    "capitalEn": "Kyiv",
+    "continent": "Europe",
+    "subregionFr": "Eastern Europe",
+    "population": null,
+    "areaKm2": 603500,
+    "currencies": [
+      {
+        "code": "UAH",
+        "name": "Ukrainian hryvnia",
+        "symbol": "₴"
+      }
+    ],
+    "languages": [
+      "Ukrainian"
+    ],
+    "flagEmoji": "🇺🇦",
+    "flagPngUrl": "https://flagcdn.com/w640/ua.png",
+    "flagSvgUrl": "https://flagcdn.com/ua.svg",
+    "wikiTitleFr": "Ukraine",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      49,
+      32
+    ]
+  },
+  {
+    "cca2": "UY",
+    "cca3": "URY",
+    "nameFr": "Uruguay",
+    "nameOfficialFr": "République orientale de l'Uruguay",
+    "nameEn": "Uruguay",
+    "nameNative": "Uruguay",
+    "namePulaar": null,
+    "capitalFr": "Montevideo",
+    "capitalEn": "Montevideo",
+    "continent": "Amériques",
+    "subregionFr": "Amérique du Sud",
+    "population": null,
+    "areaKm2": 181034,
+    "currencies": [
+      {
+        "code": "UYU",
+        "name": "Uruguayan peso",
+        "symbol": "$"
+      }
+    ],
+    "languages": [
+      "Spanish"
+    ],
+    "flagEmoji": "🇺🇾",
+    "flagPngUrl": "https://flagcdn.com/w640/uy.png",
+    "flagSvgUrl": "https://flagcdn.com/uy.svg",
+    "wikiTitleFr": "Uruguay",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      -33,
+      -56
+    ]
+  },
+  {
+    "cca2": "VU",
+    "cca3": "VUT",
+    "nameFr": "Vanuatu",
+    "nameOfficialFr": "République de Vanuatu",
+    "nameEn": "Vanuatu",
+    "nameNative": "Vanuatu",
+    "namePulaar": null,
+    "capitalFr": "Port Vila",
+    "capitalEn": "Port Vila",
+    "continent": "Océanie",
+    "subregionFr": "Melanesia",
+    "population": null,
+    "areaKm2": 12189,
+    "currencies": [
+      {
+        "code": "VUV",
+        "name": "Vanuatu vatu",
+        "symbol": "Vt"
+      }
+    ],
+    "languages": [
+      "Bislama",
+      "English",
+      "French"
+    ],
+    "flagEmoji": "🇻🇺",
+    "flagPngUrl": "https://flagcdn.com/w640/vu.png",
+    "flagSvgUrl": "https://flagcdn.com/vu.svg",
+    "wikiTitleFr": "Vanuatu",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      -16,
+      167
+    ]
+  },
+  {
+    "cca2": "VE",
+    "cca3": "VEN",
+    "nameFr": "Venezuela",
+    "nameOfficialFr": "République bolivarienne du Venezuela",
+    "nameEn": "Venezuela",
+    "nameNative": "Venezuela",
+    "namePulaar": null,
+    "capitalFr": "Caracas",
+    "capitalEn": "Caracas",
+    "continent": "Amériques",
+    "subregionFr": "Amérique du Sud",
+    "population": null,
+    "areaKm2": 916445,
+    "currencies": [
+      {
+        "code": "VES",
+        "name": "Venezuelan bolívar soberano",
+        "symbol": "Bs.S."
+      }
+    ],
+    "languages": [
+      "Spanish"
+    ],
+    "flagEmoji": "🇻🇪",
+    "flagPngUrl": "https://flagcdn.com/w640/ve.png",
+    "flagSvgUrl": "https://flagcdn.com/ve.svg",
+    "wikiTitleFr": "Venezuela",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      8,
+      -66
+    ]
+  },
+  {
+    "cca2": "VN",
+    "cca3": "VNM",
+    "nameFr": "Viêt Nam",
+    "nameOfficialFr": "République socialiste du Viêt Nam",
+    "nameEn": "Vietnam",
+    "nameNative": "Việt Nam",
+    "namePulaar": null,
+    "capitalFr": "Hanoi",
+    "capitalEn": "Hanoi",
+    "continent": "Asie",
+    "subregionFr": "South-Eastern Asia",
+    "population": null,
+    "areaKm2": 331212,
+    "currencies": [
+      {
+        "code": "VND",
+        "name": "Vietnamese đồng",
+        "symbol": "₫"
+      }
+    ],
+    "languages": [
+      "Vietnamese"
+    ],
+    "flagEmoji": "🇻🇳",
+    "flagPngUrl": "https://flagcdn.com/w640/vn.png",
+    "flagSvgUrl": "https://flagcdn.com/vn.svg",
+    "wikiTitleFr": "Viêt Nam",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      16.16666666,
+      107.83333333
+    ]
+  },
+  {
+    "cca2": "YE",
+    "cca3": "YEM",
+    "nameFr": "Yémen",
+    "nameOfficialFr": "République du Yémen",
+    "nameEn": "Yemen",
+    "nameNative": "اليمن",
+    "namePulaar": null,
+    "capitalFr": "Sana'a",
+    "capitalEn": "Sana'a",
+    "continent": "Asie",
+    "subregionFr": "Western Asia",
+    "population": null,
+    "areaKm2": 527968,
+    "currencies": [
+      {
+        "code": "YER",
+        "name": "Yemeni rial",
+        "symbol": "﷼"
+      }
+    ],
+    "languages": [
+      "Arabic"
+    ],
+    "flagEmoji": "🇾🇪",
+    "flagPngUrl": "https://flagcdn.com/w640/ye.png",
+    "flagSvgUrl": "https://flagcdn.com/ye.svg",
+    "wikiTitleFr": "Yémen",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      15,
+      48
+    ]
+  },
+  {
+    "cca2": "ZM",
+    "cca3": "ZMB",
+    "nameFr": "Zambie",
+    "nameOfficialFr": "République de Zambie",
+    "nameEn": "Zambia",
+    "nameNative": "Zambia",
+    "namePulaar": null,
+    "capitalFr": "Lusaka",
+    "capitalEn": "Lusaka",
+    "continent": "Afrique",
+    "subregionFr": "Afrique de l’Est",
+    "population": null,
+    "areaKm2": 752612,
+    "currencies": [
+      {
+        "code": "ZMW",
+        "name": "Zambian kwacha",
+        "symbol": "ZK"
+      }
+    ],
+    "languages": [
+      "English"
+    ],
+    "flagEmoji": "🇿🇲",
+    "flagPngUrl": "https://flagcdn.com/w640/zm.png",
+    "flagSvgUrl": "https://flagcdn.com/zm.svg",
+    "wikiTitleFr": "Zambie",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      -15,
+      30
+    ]
+  },
+  {
+    "cca2": "ZW",
+    "cca3": "ZWE",
+    "nameFr": "Zimbabwe",
+    "nameOfficialFr": "République du Zimbabwe",
+    "nameEn": "Zimbabwe",
+    "nameNative": "Zimbabwe",
+    "namePulaar": null,
+    "capitalFr": "Harare",
+    "capitalEn": "Harare",
+    "continent": "Afrique",
+    "subregionFr": "Afrique de l’Est",
+    "population": null,
+    "areaKm2": 390757,
+    "currencies": [
+      {
+        "code": "BWP",
+        "name": "Botswana pula",
+        "symbol": "P"
+      },
+      {
+        "code": "CNY",
+        "name": "Chinese yuan",
+        "symbol": "¥"
+      },
+      {
+        "code": "EUR",
+        "name": "Euro",
+        "symbol": "€"
+      },
+      {
+        "code": "GBP",
+        "name": "British pound",
+        "symbol": "£"
+      },
+      {
+        "code": "INR",
+        "name": "Indian rupee",
+        "symbol": "₹"
+      },
+      {
+        "code": "JPY",
+        "name": "Japanese yen",
+        "symbol": "¥"
+      },
+      {
+        "code": "USD",
+        "name": "United States dollar",
+        "symbol": "$"
+      },
+      {
+        "code": "ZAR",
+        "name": "South African rand",
+        "symbol": "Rs"
+      },
+      {
+        "code": "ZWG",
+        "name": "Zimbabwe Gold",
+        "symbol": "ZiG"
+      }
+    ],
+    "languages": [
+      "Chibarwe",
+      "English",
+      "Kalanga",
+      "Khoisan",
+      "Ndau",
+      "Northern Ndebele",
+      "Chewa",
+      "Shona",
+      "Sotho",
+      "Tonga",
+      "Tswana",
+      "Tsonga",
+      "Venda",
+      "Xhosa",
+      "Zimbabwean Sign Language"
+    ],
+    "flagEmoji": "🇿🇼",
+    "flagPngUrl": "https://flagcdn.com/w640/zw.png",
+    "flagSvgUrl": "https://flagcdn.com/zw.svg",
+    "wikiTitleFr": "Zimbabwe",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      -20,
+      30
+    ]
+  },
+  {
+    "cca2": "EG",
+    "cca3": "EGY",
+    "nameFr": "Égypte",
+    "nameOfficialFr": "République arabe d'Égypte",
+    "nameEn": "Egypt",
+    "nameNative": "مصر",
+    "namePulaar": null,
+    "capitalFr": "Cairo",
+    "capitalEn": "Cairo",
+    "continent": "Afrique",
+    "subregionFr": "Afrique du Nord",
+    "population": null,
+    "areaKm2": 1002450,
+    "currencies": [
+      {
+        "code": "EGP",
+        "name": "Egyptian pound",
+        "symbol": "£"
+      }
+    ],
+    "languages": [
+      "Arabic"
+    ],
+    "flagEmoji": "🇪🇬",
+    "flagPngUrl": "https://flagcdn.com/w640/eg.png",
+    "flagSvgUrl": "https://flagcdn.com/eg.svg",
+    "wikiTitleFr": "Égypte",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      27,
+      30
+    ]
+  },
+  {
+    "cca2": "AE",
+    "cca3": "ARE",
+    "nameFr": "Émirats arabes unis",
+    "nameOfficialFr": "Émirats arabes unis",
+    "nameEn": "United Arab Emirates",
+    "nameNative": "الإمارات",
+    "namePulaar": null,
+    "capitalFr": "Abu Dhabi",
+    "capitalEn": "Abu Dhabi",
+    "continent": "Asie",
+    "subregionFr": "Western Asia",
+    "population": null,
+    "areaKm2": 83600,
+    "currencies": [
+      {
+        "code": "AED",
+        "name": "United Arab Emirates dirham",
+        "symbol": "د.إ"
+      }
+    ],
+    "languages": [
+      "Arabic"
+    ],
+    "flagEmoji": "🇦🇪",
+    "flagPngUrl": "https://flagcdn.com/w640/ae.png",
+    "flagSvgUrl": "https://flagcdn.com/ae.svg",
+    "wikiTitleFr": "Émirats arabes unis",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      24,
+      54
+    ]
+  },
+  {
+    "cca2": "EC",
+    "cca3": "ECU",
+    "nameFr": "Équateur",
+    "nameOfficialFr": "République de l'Équateur",
+    "nameEn": "Ecuador",
+    "nameNative": "Ecuador",
+    "namePulaar": null,
+    "capitalFr": "Quito",
+    "capitalEn": "Quito",
+    "continent": "Amériques",
+    "subregionFr": "Amérique du Sud",
+    "population": null,
+    "areaKm2": 276841,
+    "currencies": [
+      {
+        "code": "USD",
+        "name": "United States dollar",
+        "symbol": "$"
+      }
+    ],
+    "languages": [
+      "Spanish"
+    ],
+    "flagEmoji": "🇪🇨",
+    "flagPngUrl": "https://flagcdn.com/w640/ec.png",
+    "flagSvgUrl": "https://flagcdn.com/ec.svg",
+    "wikiTitleFr": "Équateur",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      -2,
+      -77.5
+    ]
+  },
+  {
+    "cca2": "ER",
+    "cca3": "ERI",
+    "nameFr": "Érythrée",
+    "nameOfficialFr": "État d'Érythrée",
+    "nameEn": "Eritrea",
+    "nameNative": "إريتريا",
+    "namePulaar": null,
+    "capitalFr": "Asmara",
+    "capitalEn": "Asmara",
+    "continent": "Afrique",
+    "subregionFr": "Afrique de l’Est",
+    "population": null,
+    "areaKm2": 117600,
+    "currencies": [
+      {
+        "code": "ERN",
+        "name": "Eritrean nakfa",
+        "symbol": "Nfk"
+      }
+    ],
+    "languages": [
+      "Arabic",
+      "English",
+      "Tigrinya"
+    ],
+    "flagEmoji": "🇪🇷",
+    "flagPngUrl": "https://flagcdn.com/w640/er.png",
+    "flagSvgUrl": "https://flagcdn.com/er.svg",
+    "wikiTitleFr": "Érythrée",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      15,
+      39
+    ]
+  },
+  {
+    "cca2": "US",
+    "cca3": "USA",
+    "nameFr": "États-Unis",
+    "nameOfficialFr": "Les états-unis d'Amérique",
+    "nameEn": "United States",
+    "nameNative": "United States",
+    "namePulaar": null,
+    "capitalFr": "Washington D.C.",
+    "capitalEn": "Washington D.C.",
+    "continent": "Amériques",
+    "subregionFr": "Amérique du Nord",
+    "population": null,
+    "areaKm2": 9372610,
+    "currencies": [
+      {
+        "code": "USD",
+        "name": "United States dollar",
+        "symbol": "$"
+      }
+    ],
+    "languages": [
+      "English"
+    ],
+    "flagEmoji": "🇺🇸",
+    "flagPngUrl": "https://flagcdn.com/w640/us.png",
+    "flagSvgUrl": "https://flagcdn.com/us.svg",
+    "wikiTitleFr": "États-Unis",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      38,
+      -97
+    ]
+  },
+  {
+    "cca2": "ET",
+    "cca3": "ETH",
+    "nameFr": "Éthiopie",
+    "nameOfficialFr": "République fédérale démocratique d'Éthiopie",
+    "nameEn": "Ethiopia",
+    "nameNative": "ኢትዮጵያ",
+    "namePulaar": null,
+    "capitalFr": "Addis Ababa",
+    "capitalEn": "Addis Ababa",
+    "continent": "Afrique",
+    "subregionFr": "Afrique de l’Est",
+    "population": null,
+    "areaKm2": 1104300,
+    "currencies": [
+      {
+        "code": "ETB",
+        "name": "Ethiopian birr",
+        "symbol": "Br"
+      }
+    ],
+    "languages": [
+      "Amharic"
+    ],
+    "flagEmoji": "🇪🇹",
+    "flagPngUrl": "https://flagcdn.com/w640/et.png",
+    "flagSvgUrl": "https://flagcdn.com/et.svg",
+    "wikiTitleFr": "Éthiopie",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      8,
+      38
+    ]
+  },
+  {
+    "cca2": "MU",
+    "cca3": "MUS",
+    "nameFr": "Île Maurice",
+    "nameOfficialFr": "République de Maurice",
+    "nameEn": "Mauritius",
+    "nameNative": "Mauritius",
+    "namePulaar": null,
+    "capitalFr": "Port Louis",
+    "capitalEn": "Port Louis",
+    "continent": "Afrique",
+    "subregionFr": "Afrique de l’Est",
+    "population": null,
+    "areaKm2": 2040,
+    "currencies": [
+      {
+        "code": "MUR",
+        "name": "Mauritian rupee",
+        "symbol": "₨"
+      }
+    ],
+    "languages": [
+      "English",
+      "French",
+      "Mauritian Creole"
+    ],
+    "flagEmoji": "🇲🇺",
+    "flagPngUrl": "https://flagcdn.com/w640/mu.png",
+    "flagSvgUrl": "https://flagcdn.com/mu.svg",
+    "wikiTitleFr": "Île Maurice",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      -20.28333333,
+      57.55
+    ]
+  },
+  {
+    "cca2": "MH",
+    "cca3": "MHL",
+    "nameFr": "Îles Marshall",
+    "nameOfficialFr": "République des Îles Marshall",
+    "nameEn": "Marshall Islands",
+    "nameNative": "Marshall Islands",
+    "namePulaar": null,
+    "capitalFr": "Majuro",
+    "capitalEn": "Majuro",
+    "continent": "Océanie",
+    "subregionFr": "Micronesia",
+    "population": null,
+    "areaKm2": 181,
+    "currencies": [
+      {
+        "code": "USD",
+        "name": "United States dollar",
+        "symbol": "$"
+      }
+    ],
+    "languages": [
+      "English",
+      "Marshallese"
+    ],
+    "flagEmoji": "🇲🇭",
+    "flagPngUrl": "https://flagcdn.com/w640/mh.png",
+    "flagSvgUrl": "https://flagcdn.com/mh.svg",
+    "wikiTitleFr": "Îles Marshall",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      9,
+      168
+    ]
+  },
+  {
+    "cca2": "SB",
+    "cca3": "SLB",
+    "nameFr": "Îles Salomon",
+    "nameOfficialFr": "Îles Salomon",
+    "nameEn": "Solomon Islands",
+    "nameNative": "Solomon Islands",
+    "namePulaar": null,
+    "capitalFr": "Honiara",
+    "capitalEn": "Honiara",
+    "continent": "Océanie",
+    "subregionFr": "Melanesia",
+    "population": null,
+    "areaKm2": 28896,
+    "currencies": [
+      {
+        "code": "SBD",
+        "name": "Solomon Islands dollar",
+        "symbol": "$"
+      }
+    ],
+    "languages": [
+      "English"
+    ],
+    "flagEmoji": "🇸🇧",
+    "flagPngUrl": "https://flagcdn.com/w640/sb.png",
+    "flagSvgUrl": "https://flagcdn.com/sb.svg",
+    "wikiTitleFr": "Îles Salomon",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      -8,
+      159
+    ]
+  },
+  {
+    "cca2": "CV",
+    "cca3": "CPV",
+    "nameFr": "Îles du Cap-Vert",
+    "nameOfficialFr": "République du Cap-Vert",
+    "nameEn": "Cape Verde",
+    "nameNative": "Cabo Verde",
+    "namePulaar": null,
+    "capitalFr": "Praia",
+    "capitalEn": "Praia",
+    "continent": "Afrique",
+    "subregionFr": "Afrique de l’Ouest",
+    "population": null,
+    "areaKm2": 4033,
+    "currencies": [
+      {
+        "code": "CVE",
+        "name": "Cape Verdean escudo",
+        "symbol": "Esc"
+      }
+    ],
+    "languages": [
+      "Portuguese"
+    ],
+    "flagEmoji": "🇨🇻",
+    "flagPngUrl": "https://flagcdn.com/w640/cv.png",
+    "flagSvgUrl": "https://flagcdn.com/cv.svg",
+    "wikiTitleFr": "Îles du Cap-Vert",
+    "regionalArtKey": "sahel",
+    "latlng": [
+      16,
+      -24
+    ]
+  }
+]

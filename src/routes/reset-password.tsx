@@ -1,0 +1,11 @@
+import { createFileRoute, Link } from '@tanstack/react-router';
+import { useEffect, useState } from 'react';
+import { supabase } from '@/integrations/supabase/client';
+import { Button } from '@/components/ui/button';
+import { Input } from '@/components/ui/input';
+export const Route=createFileRoute('/reset-password')({head:()=>({meta:[{title:'Nouveau mot de passe — PULAAR'},{name:'description',content:'Récupérez votre compte PULAAR avec un nouveau mot de passe.'},{property:'og:title',content:'Nouveau mot de passe — PULAAR'},{property:'og:description',content:'Récupération sécurisée de votre compte PULAAR.'},{property:'og:type',content:'website'},{name:'twitter:card',content:'summary_large_image'}]}),component:Reset});
+function Reset(){
+  const [ready,setReady]=useState(false);const [password,setPassword]=useState('');const [message,setMessage]=useState('');const [busy,setBusy]=useState(false);
+  useEffect(()=>{const recovery=new URLSearchParams(window.location.hash.slice(1)).get('type')==='recovery';void supabase.auth.getSession().then(({data})=>setReady(recovery&&Boolean(data.session)));const {data}=supabase.auth.onAuthStateChange(event=>{if(event==='PASSWORD_RECOVERY')setReady(true);});return()=>data.subscription.unsubscribe();},[]);
+  return <main className="min-h-dvh bg-background text-foreground flex items-center justify-center p-5"><section className="w-full max-w-md space-y-5"><h1 className="font-display text-3xl">Nouveau mot de passe</h1>{ready?<form className="space-y-4" onSubmit={async e=>{e.preventDefault();setBusy(true);const {error}=await supabase.auth.updateUser({password});setMessage(error?'Le mot de passe ne peut pas être modifié.':'Votre mot de passe est enregistré.');setBusy(false);}}><label className="block space-y-2"><span>Nouveau mot de passe</span><Input type="password" autoComplete="new-password" minLength={8} required value={password} onChange={e=>setPassword(e.target.value)} /></label><Button disabled={busy}>Enregistrer</Button></form>:<p>Ouvrez le lien reçu par e-mail pour modifier votre mot de passe.</p>}<p role="status">{message}</p><Link to="/auth" className="underline">Revenir à la connexion</Link></section></main>;
+}

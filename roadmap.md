@@ -1,24 +1,60 @@
-# Roadmap
-- [x] Écoute invisible mains-libres, orbe réactif à la voix
-- [x] Traduction français → pulaar lue par la voix Cedar
-- [x] Phrases préparées, phrases de l’application, répétition syllabe par syllabe, sphère animée
-- [x] Relais vocal après l’arrêt de la lecture Cedar (5 janv. 2027)
-- [x] Phrases classées par thèmes (salutations, vie quotidienne…), sans niveaux
-- [x] Icône Compte 21,99 € 16+ à la place de l’espace parent
-- [x] Réponses vocales plus rapides (moins de délégation)
-- [x] Aucun paiement web externe (ni Stripe ni Paddle) : accès 21,99 € 16+ géré nativement par Google Play Billing
-- [x] Image à la demande vocale : « Montre-moi … » affiche une image réaliste au centre, expliquée à voix haute, effacée après la réponse ou sur « Ferme l’image », rien stocké
-- [x] Compatibilité kits mains-libres : MediaSession play/pause, déverrouillage audio tactile iOS, playsInline sur l'audio et la caméra
-- [x] Secours de reconnaissance vocale universel sur iOS Safari : message vocal transcrit (Whisper) puis réponse lue à voix haute, quand la conversation en direct n’est pas disponible
-- [ ] Test de l’écran vocal sur téléphone : phrase en pulaar, écoute de Cedar, traduction français → pulaar, sans toucher aucune barre ni bouton
-- [x] Page Auteurs : une fiche par écrivain (vie, œuvres, citations sourcées), traduite à la demande
-- [x] Traductions par variante régionale dans les réponses vocales (ex. « viens manger » en Pular de Guinée) avec prononciation
-- [x] Achat des formules par Google Play Billing dans le panneau Compte (code prêt, vérification serveur)
-- [ ] Google Play : créer l’application Android (Play Console), les produits pulaar_explorer_mensuel et pulaar_explorer_annuel, puis fournir GOOGLE_PLAY_SERVICE_ACCOUNT_JSON et GOOGLE_PLAY_PACKAGE_NAME — attend la fondatrice ; achat réel non testé
-- [ ] Faire relire les formes régionales (src/lib/pulaar-variants.ts) par des locuteurs
-- [x] Échange vocal direct : supprimer « Attends, je réfléchis… » et toute phrase d’attente
-- [x] Configuration Android (PWABuilder) : manifeste, Service Worker, icônes 192/512, lien manifest, enregistrement au démarrage
-- [x] Paquet Android (.aab) généré avec PWABuilder, Google Play Billing activé (paquet app.pulaarexplorer.twa) ; assetlinks.json rempli
-- [ ] Après envoi sur Google Play : ajouter à assetlinks.json l’empreinte de la clé de signature Google Play (Play Console) — attend la fondatrice ; republier
-- [x] Manifeste et Service Worker vérifiés sur le site publié
-- [ ] Installation sur le téléphone et affichage sans barre d’adresse : à faire par la fondatrice après publication
+# Section d’honneur de la fondatrice
+- [x] Retoucher le portrait : tenue et foulard émeraude, broderies dorées, visage préservé.
+- [x] Ajouter la biographie bilingue, la citation et la moralité sur l’accueil et dans le Patrimoine.
+- [x] Ajouter l’écoute et conserver la transcription écrite visible (audio reçu avec succès).
+- [x] Vérifier les deux emplacements sur téléphone et ordinateur, sans modifier les hommages.
+
+# Icône officielle et sauvegarde GitHub
+- [x] Remplacer l’icône portrait par l’arbre émeraude et or envoyé par Aissata.
+- [x] Générer et installer les icônes portrait 512/192 et le favicon.
+- [x] Vérifier le manifeste et les fichiers servis.
+- [ ] Sauvegarder le code complet vers pulaar-explorer, branche main — 287 fichiers envoyés et commit préparé ; mise à jour de main non autorisée par l’utilisateur.
+
+# Choix des langues et variantes
+- [x] Vérifier et enrichir le choix des langues de l’interface et des variantes pulaar (catalogue mondial, langue nommée et traduction espagnole testée).
+
+# Survol cinématique de Sadel
+- [x] Générer le survol et la narration Pulaar Fuuta Tooro avec sous-titres dorés.
+- [x] Installer la vidéo sur l’accueil, l’Atlas/globe et la fiche Sadel.
+- [ ] Vérifier la traduction de l’Encyclopédie, des jeux en famille et de la fiche Sadel dans la langue choisie — non revérifié.
+- [ ] Traduire les descriptions des 195 pays et foyers peuls dans la langue choisie et conserver l’écoute en Pulaar — non revérifié.
+- [x] Vérifier lecture, sous-titres et affichage sur téléphone et ordinateur.
+
+# Comptes PULAAR
+- [x] Ajouter connexion, inscription et récupération du mot de passe.
+- [x] Suivre les 15 minutes gratuites et l’état de l’abonnement mensuel par compte.
+- [x] Rendre la connexion obligatoire hors introduction, biographie et hommages, avec vérification 12+ et profils prénom/nom/âge.
+- [x] Relier mineurs et parents, protéger le PIN parental et les réglages de temps d’écran/progrès.
+- [x] Relier le bannissement au compte et vérifier les protections des traitements texte/image/audio.
+- [ ] Relier les paiements réels et leur expiration au compte — prestataire non activé sur demande.
+
+# Compatibilité multi-plateforme
+- [x] Ajouter les balises Apple et viewport-fit cover.
+- [x] Vérifier les encoches et l’affichage téléphone, tablette et ordinateur.
+- [x] Ajouter le bandeau multi-écrans et le guide d’installation.
+- [x] Créer public/sw.js (fichier servi, non enregistré volontairement pour éviter un cache périmé dans l’aperçu).
+
+# Paiement réel 29,90 € / mois (carte, PayPal, Play Store selon le pays)
+- [ ] Activer le prestataire de paiement (carte + moyens locaux), avec renouvellement automatique.
+- [ ] Achat Google Play dans l'appli Android (nécessite la console Play de l'utilisatrice).
+- [ ] Brancher le bouton « S’abonner » sur un vrai paiement et l’écran de confirmation.
+- [ ] Enregistrer l’abonnement en base et débloquer l’application tant qu’il est actif.
+
+# PIN parental & temps d’écran
+- [x] Permettre au parent de créer et changer son PIN parental à 4 chiffres.
+- [x] Compter le temps d’écran quotidien et bloquer la lecture au-delà de la limite.
+- [x] Vérifier l’espace parental sur téléphone et ordinateur.
+
+# Bannissement définitif
+- [x] Verrouiller le compte en base dès une infraction (image ou texte) et couper tout accès.
+- [x] Afficher l’écran de verrouillage permanent avec le message clair.
+
+# Application native Android & iOS
+- [ ] Décider la voie de sortie du navigateur (reprise du TWA Android existant, ou Capacitor).
+- [ ] Vérifier l’icône baobab doré sur les deux plateformes.
+
+# Publication
+- [x] Lancer le contrôle de sécurité (aucun problème relevé).
+- [ ] Publier.
+
+- [x] Minuteur d’essai masqué (seul « Essai terminé · S’abonner » apparaît à la fin)

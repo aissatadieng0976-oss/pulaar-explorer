@@ -1,0 +1,41 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1796148481785,
+      "tag": "0000_pulaar_account_access",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1796148757302,
+      "tag": "0001_profiles_parental_bans",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1796148855943,
+      "tag": "0002_profile_lifecycle_trial",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "7",
+      "when": 1796149296042,
+      "tag": "0003_parental_pin_screen_time",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "7",
+      "when": 1796149386838,
+      "tag": "0004_permanent_account_ban",
+      "breakpoints": true
+    }
+  ]
+}
