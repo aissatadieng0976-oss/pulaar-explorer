@@ -76,3 +76,4 @@
   - [ ] Envoi refusé par l'utilisatrice (autorisation GitHub non accordée) — attendre son accord ou passer par Publier dans Lovable.
 - [x] Comparer l'URL servie par Vercel avec celle attendue par Google Play (TWA) et dire laquelle les testeurs ouvrent.
   - [x] pulaar-explorer-eight.vercel.app et pulaar-voice-heritage.lovable.app servent tous deux l'ancienne version (titre « PULAAR ») et le même assetlinks.json (package app.vercel.pulaar_explorer_eight.twa).
+- [x] assetlinks : app.lovable.pulaar_voice_heritage.twa ajoutée (ancienne appli conservée)
