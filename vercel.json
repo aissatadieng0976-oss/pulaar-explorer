@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "/(.*)",
+      "destination": "https:/pixel-perfect-replay-20529/lovable.app",
+      "permanent": false
+    }
+  ]
+}
